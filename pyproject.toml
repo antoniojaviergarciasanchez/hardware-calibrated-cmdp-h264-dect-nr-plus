@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dect-cmdp-repro"
+version = "1.0.0"
+description = "Reproducibility code for the hardware-calibrated CMDP framework for embedded H.264 video over DECT NR+."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Antonio-Javier Garcia-Sanchez"},
+  {name = "Joan Garcia-Haro"},
+  {name = "Rafael Asorey Cacheda"},
+  {name = "Laura Garcia Garcia"},
+  {name = "Maria Dolores Perez Guirao"},
+]
+dependencies = [
+  "matplotlib>=3.8,<4",
+  "numpy>=1.26,<3",
+]
+
+[project.scripts]
+dect-cmdp-reproduce = "dect_cmdp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

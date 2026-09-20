@@ -1,0 +1,11 @@
+{
+  "fa_latency_r_squared": 0.8309844441017415,
+  "fa_latency_slope_ms_per_kbps": 0.5146927871772039,
+  "fa_psnr_r_squared": 0.26139502241272783,
+  "fa_psnr_slope_db_per_kbps": -0.006500445235975061,
+  "latency_sensitivity_reduction_percent": 61.822985468956404,
+  "psnr_sensitivity_magnitude_reduction_percent": 77.25856697819314,
+  "ro_latency_r_squared": 0.9451387764455501,
+  "ro_latency_slope_ms_per_kbps": 1.348174532502226,
+  "ro_psnr_slope_db_per_kbps": -0.02858414959928759
+}

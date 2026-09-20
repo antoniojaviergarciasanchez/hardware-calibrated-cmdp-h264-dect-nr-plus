@@ -1,0 +1,4 @@
+scenario,decoded_fps,bitrate_kbps,psnr_y_db,latency_ms,provenance
+static,8.1,170.2,38.2,472.0,model_scenario_aggregate
+dynamic,8.2,256.9,32.8,489.0,model_scenario_aggregate
+

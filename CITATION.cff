@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper and this repository."
+title: "Reproducibility Package for A Hardware-Calibrated CMDP Framework for Embedded H.264 Video over DECT NR+"
+type: software
+version: 1.0.0
+date-released: 2026-09-20
+authors:
+  - family-names: Garcia-Sanchez
+    given-names: Antonio-Javier
+  - family-names: Garcia-Haro
+    given-names: Joan
+  - family-names: Asorey Cacheda
+    given-names: Rafael
+  - family-names: Garcia Garcia
+    given-names: Laura
+  - family-names: Perez Guirao
+    given-names: Maria Dolores
+license: MIT
+repository-code: "https://github.com/antoniojaviergarciasanchez/hardware-calibrated-cmdp-h264-dect-nr-plus"
+

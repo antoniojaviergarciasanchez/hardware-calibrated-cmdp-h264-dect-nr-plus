@@ -1,0 +1,12 @@
+quantity,value,unit,source_type,source
+vqpn_frames_per_epoch,25,frames,published_architecture,Huang et al. ACM MM 2018
+vqpn_width,64,pixels,published_architecture,Huang et al. ACM MM 2018
+vqpn_height,36,pixels,published_architecture,Huang et al. ACM MM 2018
+vqpn_channels,3,channels,published_architecture,Huang et al. ACM MM 2018
+evaluation_epochs,13,epochs,matched_paper_profile,This study
+vqpn_training_time,1,hours,published_training_report,Huang et al. ACM MM 2018
+vqrl_training_time_8_agents,22,hours,published_training_report,Huang et al. ACM MM 2018
+vqrl_training_time_20_agents,5,hours,published_upper_bound,Huang et al. ACM MM 2018
+cmdp_state_components,9,components,proposed_model,This study
+cmdp_actions_per_epoch,432,candidates,proposed_model,This study
+
