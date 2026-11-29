@@ -1,0 +1,420 @@
+[
+  {
+    "perturbation_percent": -10,
+    "state": {
+      "active_gop": 10,
+      "availability_credit": -4.674038933671909e-14,
+      "decoder_reference": null,
+      "decoder_synchronized": false,
+      "frame_credit": 3.9968028886505635e-14,
+      "generated_count": 1215,
+      "gop_phase": 3,
+      "last_decoded_capture_s": 177.6,
+      "next_tick": 1800,
+      "previous_generated": 1215,
+      "radio": [
+        {
+          "aggregation": 6,
+          "capture_s": 179.8,
+          "encoded_bytes": 4438,
+          "finish_s": 180.0060657777778,
+          "image_id": 1214,
+          "is_idr": false,
+          "psnr_y_db": 38.220671786825555,
+          "records": 83,
+          "reference_id": 1213,
+          "units": 14
+        },
+        {
+          "aggregation": 6,
+          "capture_s": 179.9,
+          "encoded_bytes": 4438,
+          "finish_s": 180.10363022222225,
+          "image_id": 1215,
+          "is_idr": false,
+          "psnr_y_db": 38.220671786825555,
+          "records": 83,
+          "reference_id": 1214,
+          "units": 14
+        }
+      ],
+      "rx_reference": 1213,
+      "source": [],
+      "time_s": 180.0,
+      "uart": [
+        {
+          "aggregation": 6,
+          "capture_s": 179.6,
+          "encoded_bytes": 13313,
+          "finish_s": 180.05295662847223,
+          "image_id": 1213,
+          "is_idr": true,
+          "psnr_y_db": 38.220671786825555,
+          "records": 247,
+          "reference_id": 1212,
+          "units": 42
+        }
+      ]
+    },
+    "strategy": "FA_replay"
+  },
+  {
+    "perturbation_percent": -10,
+    "state": {
+      "active_gop": 3,
+      "availability_credit": -5.6066262743570405e-14,
+      "decoder_reference": 1458,
+      "decoder_synchronized": true,
+      "frame_credit": 0.0,
+      "generated_count": 1458,
+      "gop_phase": 0,
+      "last_decoded_capture_s": 179.9,
+      "next_tick": 1800,
+      "previous_generated": 1458,
+      "radio": [],
+      "rx_reference": 1458,
+      "source": [],
+      "time_s": 180.0,
+      "uart": []
+    },
+    "strategy": "RB"
+  },
+  {
+    "perturbation_percent": -10,
+    "state": {
+      "active_gop": 3,
+      "availability_credit": -5.6066262743570405e-14,
+      "decoder_reference": 1458,
+      "decoder_synchronized": true,
+      "frame_credit": 0.0,
+      "generated_count": 1458,
+      "gop_phase": 0,
+      "last_decoded_capture_s": 179.9,
+      "next_tick": 1800,
+      "previous_generated": 1458,
+      "radio": [],
+      "rx_reference": 1458,
+      "source": [],
+      "time_s": 180.0,
+      "uart": []
+    },
+    "strategy": "FR"
+  },
+  {
+    "perturbation_percent": -10,
+    "state": {
+      "active_gop": 10,
+      "availability_credit": 0.799999999999957,
+      "decoder_reference": 1116,
+      "decoder_synchronized": true,
+      "frame_credit": 3.9968028886505635e-14,
+      "generated_count": 1117,
+      "gop_phase": 7,
+      "last_decoded_capture_s": 179.6,
+      "next_tick": 1800,
+      "previous_generated": 1117,
+      "radio": [],
+      "rx_reference": 1117,
+      "source": [],
+      "time_s": 180.0,
+      "uart": [
+        {
+          "aggregation": 8,
+          "capture_s": 179.9,
+          "encoded_bytes": 2959,
+          "finish_s": 180.00033831597224,
+          "image_id": 1117,
+          "is_idr": false,
+          "psnr_y_db": 34.710896782498615,
+          "records": 55,
+          "reference_id": 1116,
+          "units": 7
+        }
+      ]
+    },
+    "strategy": "QF"
+  },
+  {
+    "perturbation_percent": 0,
+    "state": {
+      "active_gop": 10,
+      "availability_credit": -4.674038933671909e-14,
+      "decoder_reference": null,
+      "decoder_synchronized": false,
+      "frame_credit": 3.9968028886505635e-14,
+      "generated_count": 1215,
+      "gop_phase": 3,
+      "last_decoded_capture_s": 177.6,
+      "next_tick": 1800,
+      "previous_generated": 1215,
+      "radio": [
+        {
+          "aggregation": 6,
+          "capture_s": 179.8,
+          "encoded_bytes": 4931,
+          "finish_s": 180.0496071111111,
+          "image_id": 1214,
+          "is_idr": false,
+          "psnr_y_db": 38.220671786825555,
+          "records": 92,
+          "reference_id": 1213,
+          "units": 16
+        },
+        {
+          "aggregation": 6,
+          "capture_s": 179.9,
+          "encoded_bytes": 4931,
+          "finish_s": 180.16110933333331,
+          "image_id": 1215,
+          "is_idr": false,
+          "psnr_y_db": 38.220671786825555,
+          "records": 92,
+          "reference_id": 1214,
+          "units": 16
+        }
+      ],
+      "rx_reference": 1213,
+      "source": [],
+      "time_s": 180.0,
+      "uart": [
+        {
+          "aggregation": 6,
+          "capture_s": 179.6,
+          "encoded_bytes": 14793,
+          "finish_s": 180.09861921180556,
+          "image_id": 1213,
+          "is_idr": true,
+          "psnr_y_db": 38.220671786825555,
+          "records": 274,
+          "reference_id": 1212,
+          "units": 46
+        }
+      ]
+    },
+    "strategy": "FA_replay"
+  },
+  {
+    "perturbation_percent": 0,
+    "state": {
+      "active_gop": 3,
+      "availability_credit": -5.6066262743570405e-14,
+      "decoder_reference": 1458,
+      "decoder_synchronized": true,
+      "frame_credit": 0.0,
+      "generated_count": 1458,
+      "gop_phase": 0,
+      "last_decoded_capture_s": 179.9,
+      "next_tick": 1800,
+      "previous_generated": 1458,
+      "radio": [],
+      "rx_reference": 1458,
+      "source": [],
+      "time_s": 180.0,
+      "uart": []
+    },
+    "strategy": "RB"
+  },
+  {
+    "perturbation_percent": 0,
+    "state": {
+      "active_gop": 3,
+      "availability_credit": -5.6066262743570405e-14,
+      "decoder_reference": 1458,
+      "decoder_synchronized": true,
+      "frame_credit": 0.0,
+      "generated_count": 1458,
+      "gop_phase": 0,
+      "last_decoded_capture_s": 179.9,
+      "next_tick": 1800,
+      "previous_generated": 1458,
+      "radio": [],
+      "rx_reference": 1458,
+      "source": [],
+      "time_s": 180.0,
+      "uart": []
+    },
+    "strategy": "FR"
+  },
+  {
+    "perturbation_percent": 0,
+    "state": {
+      "active_gop": 10,
+      "availability_credit": 0.4999999999999578,
+      "decoder_reference": 1092,
+      "decoder_synchronized": true,
+      "frame_credit": 3.3306690738754696e-14,
+      "generated_count": 1093,
+      "gop_phase": 3,
+      "last_decoded_capture_s": 179.8,
+      "next_tick": 1800,
+      "previous_generated": 1093,
+      "radio": [],
+      "rx_reference": 1093,
+      "source": [],
+      "time_s": 180.0,
+      "uart": [
+        {
+          "aggregation": 10,
+          "capture_s": 179.9,
+          "encoded_bytes": 2847,
+          "finish_s": 180.00340392708333,
+          "image_id": 1093,
+          "is_idr": false,
+          "psnr_y_db": 33.465784284662085,
+          "records": 53,
+          "reference_id": 1092,
+          "units": 6
+        }
+      ]
+    },
+    "strategy": "QF"
+  },
+  {
+    "perturbation_percent": 10,
+    "state": {
+      "active_gop": 10,
+      "availability_credit": -4.674038933671909e-14,
+      "decoder_reference": null,
+      "decoder_synchronized": false,
+      "frame_credit": 3.9968028886505635e-14,
+      "generated_count": 1215,
+      "gop_phase": 3,
+      "last_decoded_capture_s": 177.6,
+      "next_tick": 1800,
+      "previous_generated": 1215,
+      "radio": [
+        {
+          "aggregation": 6,
+          "capture_s": 179.8,
+          "encoded_bytes": 5424,
+          "finish_s": 180.09321244444445,
+          "image_id": 1214,
+          "is_idr": false,
+          "psnr_y_db": 38.220671786825555,
+          "records": 101,
+          "reference_id": 1213,
+          "units": 17
+        },
+        {
+          "aggregation": 6,
+          "capture_s": 179.9,
+          "encoded_bytes": 5424,
+          "finish_s": 180.21168355555557,
+          "image_id": 1215,
+          "is_idr": false,
+          "psnr_y_db": 38.220671786825555,
+          "records": 101,
+          "reference_id": 1214,
+          "units": 17
+        }
+      ],
+      "rx_reference": 1213,
+      "source": [],
+      "time_s": 180.0,
+      "uart": [
+        {
+          "aggregation": 6,
+          "capture_s": 179.6,
+          "encoded_bytes": 16272,
+          "finish_s": 180.15130383333332,
+          "image_id": 1213,
+          "is_idr": true,
+          "psnr_y_db": 38.220671786825555,
+          "records": 302,
+          "reference_id": 1212,
+          "units": 51
+        }
+      ]
+    },
+    "strategy": "FA_replay"
+  },
+  {
+    "perturbation_percent": 10,
+    "state": {
+      "active_gop": 3,
+      "availability_credit": -5.6066262743570405e-14,
+      "decoder_reference": 1458,
+      "decoder_synchronized": true,
+      "frame_credit": 0.0,
+      "generated_count": 1458,
+      "gop_phase": 0,
+      "last_decoded_capture_s": 179.9,
+      "next_tick": 1800,
+      "previous_generated": 1458,
+      "radio": [],
+      "rx_reference": 1458,
+      "source": [],
+      "time_s": 180.0,
+      "uart": []
+    },
+    "strategy": "RB"
+  },
+  {
+    "perturbation_percent": 10,
+    "state": {
+      "active_gop": 3,
+      "availability_credit": -5.6066262743570405e-14,
+      "decoder_reference": 1458,
+      "decoder_synchronized": true,
+      "frame_credit": 0.0,
+      "generated_count": 1458,
+      "gop_phase": 0,
+      "last_decoded_capture_s": 179.9,
+      "next_tick": 1800,
+      "previous_generated": 1458,
+      "radio": [],
+      "rx_reference": 1458,
+      "source": [],
+      "time_s": 180.0,
+      "uart": []
+    },
+    "strategy": "FR"
+  },
+  {
+    "perturbation_percent": 10,
+    "state": {
+      "active_gop": 6,
+      "availability_credit": -4.674038933671909e-14,
+      "decoder_reference": 1213,
+      "decoder_synchronized": true,
+      "frame_credit": 5.284661597215745e-14,
+      "generated_count": 1215,
+      "gop_phase": 2,
+      "last_decoded_capture_s": 179.7,
+      "next_tick": 1800,
+      "previous_generated": 1215,
+      "radio": [
+        {
+          "aggregation": 4,
+          "capture_s": 179.9,
+          "encoded_bytes": 2801,
+          "finish_s": 180.05403733333335,
+          "image_id": 1215,
+          "is_idr": false,
+          "psnr_y_db": 32.5,
+          "records": 52,
+          "reference_id": 1214,
+          "units": 13
+        }
+      ],
+      "rx_reference": 1214,
+      "source": [],
+      "time_s": 180.0,
+      "uart": [
+        {
+          "aggregation": 4,
+          "capture_s": 179.8,
+          "encoded_bytes": 8403,
+          "finish_s": 180.0842023854167,
+          "image_id": 1214,
+          "is_idr": true,
+          "psnr_y_db": 32.5,
+          "records": 156,
+          "reference_id": 1213,
+          "units": 39
+        }
+      ]
+    },
+    "strategy": "QF"
+  }
+]

@@ -1,0 +1,16 @@
+perturbation_percent,strategy,mean_reference_demand_kbps,mean_normalized_queue_pressure,mean_latency_ms,mean_psnr_y_db,latency_violation_percent,evaluation_units,aggregation,source
+-10,RO,231.3,0.3186419617782042,458.81345297623125,33.480766490855544,0.0,13 instants,instant-averaged latency/quality; instant violation fraction,historical_table4_reproduced.csv
+-10,FA,231.3,NR,440.77239536954585,33.49013836564148,0.0,13 instants,instant-averaged latency/quality; instant violation fraction,historical_table4_reproduced.csv
+-10,RB,231.9,0.043619791666666664,478.8138237026323,31.66992500144231,25.0,12 windows,frame-weighted latency/quality; endpoint queue mean; window violation fraction,summary.csv
+-10,FR,231.9,0.043619791666666664,474.62272294626774,31.46155226517885,0.0,12 windows,frame-weighted latency/quality; endpoint queue mean; window violation fraction,summary.csv
+-10,QF,231.9,0.16753133138020834,481.3175061137173,35.35115880701456,0.0,12 windows,frame-weighted latency/quality; endpoint queue mean; window violation fraction,summary.csv
+0,RO,257.0,0.5053846153846157,493.46153846153845,32.74615384615385,38.46153846153846,13 instants,instant-averaged latency/quality; instant violation fraction,historical_table4_reproduced.csv
+0,FA,257.0,NR,454.0,33.323076923076925,0.0,13 instants,instant-averaged latency/quality; instant violation fraction,historical_table4_reproduced.csv
+0,RB,257.6666666666667,0.041666666666666664,472.59728706330344,30.424812503605764,8.333333333333334,12 windows,frame-weighted latency/quality; endpoint queue mean; window violation fraction,summary.csv
+0,FR,257.6666666666667,0.041666666666666664,468.94360566946114,30.21643976734231,0.0,12 windows,frame-weighted latency/quality; endpoint queue mean; window violation fraction,summary.csv
+0,QF,257.6666666666667,0.17174275716145834,480.49921303892785,34.26731238137441,0.0,12 windows,frame-weighted latency/quality; endpoint queue mean; window violation fraction,summary.csv
+10,RO,282.70000000000005,0.6921272689910272,528.1096239468457,32.011541201452154,92.3076923076923,13 instants,instant-averaged latency/quality; instant violation fraction,historical_table4_reproduced.csv
+10,FA,282.70000000000005,NR,467.22760463045415,33.156015480512366,0.0,13 instants,instant-averaged latency/quality; instant violation fraction,historical_table4_reproduced.csv
+10,RB,283.43333333333334,0.046223958333333336,482.44111750312146,30.21643976734231,8.333333333333334,12 windows,frame-weighted latency/quality; endpoint queue mean; window violation fraction,summary.csv
+10,FR,283.43333333333334,0.043619791666666664,477.9369444635697,30.00977500432691,0.0,12 windows,frame-weighted latency/quality; endpoint queue mean; window violation fraction,summary.csv
+10,QF,283.43333333333334,0.13750712076822916,484.69245393990724,33.25146786982004,0.0,12 windows,frame-weighted latency/quality; endpoint queue mean; window violation fraction,summary.csv

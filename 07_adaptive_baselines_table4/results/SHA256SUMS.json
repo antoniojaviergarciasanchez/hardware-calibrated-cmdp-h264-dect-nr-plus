@@ -1,0 +1,11 @@
+{
+  "candidate_scores.csv": "66d5d9c928a3c71afd98ed7705c330f458a736d6c8a10da1d9df6d0b32dd56bf",
+  "differences_vs_fa_replay.csv": "6a9bae686a032904a7c358874d36501c8d64ab7d804b79b8b8a17213e971c285",
+  "final_states.json": "b304de353129c8e1f3737140cd063fa12287403c0c8386fd9184b6b14db8553d",
+  "historical_table4_reproduced.csv": "c39eed3ef941833031504144c2a2de1290d422995c2f1833f1a2f7c3e9a11ca1",
+  "historical_table4_statistics.json": "4d1902f987a7dbc03457cc90441785d6ecae014911900614ac570acaa29a1bf0",
+  "protocol.json": "9bcfbcb8a86493993100dbef10da47c690968bc49f95949351b679f950c2797a",
+  "summary.csv": "a805f4e4e317bcd3f1201d1c199d8ef289ac560db6aed0412ddc4fda8403b9d0",
+  "trajectories.csv": "215c9793467d96ba2ea7579324ff22a23a7c8d7b19ea7137295dc64edf6e1be9",
+  "verification.json": "8604d5ad83e52b2575f17836aafb4e53865c9d814958fec277a35dca3ee0063f"
+}

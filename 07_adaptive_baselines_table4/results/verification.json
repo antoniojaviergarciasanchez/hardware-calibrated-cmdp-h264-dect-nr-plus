@@ -1,0 +1,234 @@
+{
+  "constant_load_regression_controls": [
+    {
+      "action_digest_match": true,
+      "numeric_fields": [
+        "decoded_images",
+        "decoded_fps",
+        "reconstructed_bitrate_kbps",
+        "frame_weighted_psnr_y_db",
+        "frame_weighted_latency_ms",
+        "peak_queue_pressure",
+        "invalid_forwarded",
+        "window_latency_violations",
+        "feasible_windows",
+        "fallback_decisions",
+        "mean_reward",
+        "action_switches_between_windows"
+      ],
+      "scene": "static",
+      "strategy": "RB"
+    },
+    {
+      "action_digest_match": true,
+      "numeric_fields": [
+        "decoded_images",
+        "decoded_fps",
+        "reconstructed_bitrate_kbps",
+        "frame_weighted_psnr_y_db",
+        "frame_weighted_latency_ms",
+        "peak_queue_pressure",
+        "invalid_forwarded",
+        "window_latency_violations",
+        "feasible_windows",
+        "fallback_decisions",
+        "mean_reward",
+        "action_switches_between_windows"
+      ],
+      "scene": "static",
+      "strategy": "FR"
+    },
+    {
+      "action_digest_match": true,
+      "numeric_fields": [
+        "decoded_images",
+        "decoded_fps",
+        "reconstructed_bitrate_kbps",
+        "frame_weighted_psnr_y_db",
+        "frame_weighted_latency_ms",
+        "peak_queue_pressure",
+        "invalid_forwarded",
+        "window_latency_violations",
+        "feasible_windows",
+        "fallback_decisions",
+        "mean_reward",
+        "action_switches_between_windows"
+      ],
+      "scene": "static",
+      "strategy": "QF"
+    },
+    {
+      "action_digest_match": true,
+      "numeric_fields": [
+        "decoded_images",
+        "decoded_fps",
+        "reconstructed_bitrate_kbps",
+        "frame_weighted_psnr_y_db",
+        "frame_weighted_latency_ms",
+        "peak_queue_pressure",
+        "invalid_forwarded",
+        "window_latency_violations",
+        "feasible_windows",
+        "fallback_decisions",
+        "mean_reward",
+        "action_switches_between_windows"
+      ],
+      "scene": "dynamic",
+      "strategy": "RB"
+    },
+    {
+      "action_digest_match": true,
+      "numeric_fields": [
+        "decoded_images",
+        "decoded_fps",
+        "reconstructed_bitrate_kbps",
+        "frame_weighted_psnr_y_db",
+        "frame_weighted_latency_ms",
+        "peak_queue_pressure",
+        "invalid_forwarded",
+        "window_latency_violations",
+        "feasible_windows",
+        "fallback_decisions",
+        "mean_reward",
+        "action_switches_between_windows"
+      ],
+      "scene": "dynamic",
+      "strategy": "FR"
+    },
+    {
+      "action_digest_match": true,
+      "numeric_fields": [
+        "decoded_images",
+        "decoded_fps",
+        "reconstructed_bitrate_kbps",
+        "frame_weighted_psnr_y_db",
+        "frame_weighted_latency_ms",
+        "peak_queue_pressure",
+        "invalid_forwarded",
+        "window_latency_violations",
+        "feasible_windows",
+        "fallback_decisions",
+        "mean_reward",
+        "action_switches_between_windows"
+      ],
+      "scene": "dynamic",
+      "strategy": "QF"
+    }
+  ],
+  "constant_load_regression_controls_skipped": false,
+  "historical_table4_reproduced": true,
+  "protected_original_files": {
+    "originals_available": 23,
+    "packaged_inputs": 22
+  },
+  "run_checks": [
+    {
+      "archived_schedule_match": true,
+      "conservation_windows": 12,
+      "end_time_s": 180.0,
+      "generated_image_conservation": true,
+      "perturbation_percent": -10,
+      "prediction_execution_matches": 0,
+      "strategy": "FA_replay"
+    },
+    {
+      "archived_schedule_match": true,
+      "conservation_windows": 12,
+      "end_time_s": 180.0,
+      "generated_image_conservation": true,
+      "perturbation_percent": -10,
+      "prediction_execution_matches": 0,
+      "strategy": "RB"
+    },
+    {
+      "archived_schedule_match": true,
+      "conservation_windows": 12,
+      "end_time_s": 180.0,
+      "generated_image_conservation": true,
+      "perturbation_percent": -10,
+      "prediction_execution_matches": 12,
+      "strategy": "FR"
+    },
+    {
+      "archived_schedule_match": true,
+      "conservation_windows": 12,
+      "end_time_s": 180.0,
+      "generated_image_conservation": true,
+      "perturbation_percent": -10,
+      "prediction_execution_matches": 12,
+      "strategy": "QF"
+    },
+    {
+      "archived_schedule_match": true,
+      "conservation_windows": 12,
+      "end_time_s": 180.0,
+      "generated_image_conservation": true,
+      "perturbation_percent": 0,
+      "prediction_execution_matches": 0,
+      "strategy": "FA_replay"
+    },
+    {
+      "archived_schedule_match": true,
+      "conservation_windows": 12,
+      "end_time_s": 180.0,
+      "generated_image_conservation": true,
+      "perturbation_percent": 0,
+      "prediction_execution_matches": 0,
+      "strategy": "RB"
+    },
+    {
+      "archived_schedule_match": true,
+      "conservation_windows": 12,
+      "end_time_s": 180.0,
+      "generated_image_conservation": true,
+      "perturbation_percent": 0,
+      "prediction_execution_matches": 12,
+      "strategy": "FR"
+    },
+    {
+      "archived_schedule_match": true,
+      "conservation_windows": 12,
+      "end_time_s": 180.0,
+      "generated_image_conservation": true,
+      "perturbation_percent": 0,
+      "prediction_execution_matches": 12,
+      "strategy": "QF"
+    },
+    {
+      "archived_schedule_match": true,
+      "conservation_windows": 12,
+      "end_time_s": 180.0,
+      "generated_image_conservation": true,
+      "perturbation_percent": 10,
+      "prediction_execution_matches": 0,
+      "strategy": "FA_replay"
+    },
+    {
+      "archived_schedule_match": true,
+      "conservation_windows": 12,
+      "end_time_s": 180.0,
+      "generated_image_conservation": true,
+      "perturbation_percent": 10,
+      "prediction_execution_matches": 0,
+      "strategy": "RB"
+    },
+    {
+      "archived_schedule_match": true,
+      "conservation_windows": 12,
+      "end_time_s": 180.0,
+      "generated_image_conservation": true,
+      "perturbation_percent": 10,
+      "prediction_execution_matches": 12,
+      "strategy": "FR"
+    },
+    {
+      "archived_schedule_match": true,
+      "conservation_windows": 12,
+      "end_time_s": 180.0,
+      "generated_image_conservation": true,
+      "perturbation_percent": 10,
+      "prediction_execution_matches": 12,
+      "strategy": "QF"
+    }
+  ]
+}

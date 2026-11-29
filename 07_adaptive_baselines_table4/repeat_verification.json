@@ -1,0 +1,20 @@
+{
+  "byte_identical_files": [
+    "SHA256SUMS.json",
+    "candidate_scores.csv",
+    "differences_vs_fa_replay.csv",
+    "final_states.json",
+    "historical_table4_reproduced.csv",
+    "historical_table4_statistics.json",
+    "protocol.json",
+    "summary.csv",
+    "trajectories.csv",
+    "verification.json"
+  ],
+  "run_checks": 12,
+  "window_conservation_checks": 144,
+  "selected_prediction_execution_matches": 72,
+  "constant_load_regression_cases": 6,
+  "historical_table4_exact_reproduction": true,
+  "original_source_files_unchanged": true
+}

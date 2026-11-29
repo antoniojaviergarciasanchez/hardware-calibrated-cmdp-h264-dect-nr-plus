@@ -111,5 +111,18 @@
     "source": "/Users/antonio/Documents/Recalibracion_independiente_conjunta_2026-11-24/recalibrate.py",
     "sha256": "c15b0a06c8845c24708c10f236555c486dd1f543e3f73eb79011001069344eb1",
     "byte_identical": true
+  },
+  "07_adaptive_baselines_table4": {
+    "source_archive": "FA_RB_FR_QF_Matched_Reevaluation.zip",
+    "sha256": "fd3200aaf6661ef9be36a28695f5ab24d1c504583db158ce940072679f44f183",
+    "archive_entries": 36,
+    "extracted_files_byte_identical": true,
+    "added_files": [
+      "README.md",
+      "export_table4.py",
+      "manuscript_table4/table4_full_precision.csv",
+      "manuscript_table4/table4_one_decimal.csv"
+    ],
+    "publication_mapping": "Original RO/FA from historical_table4_reproduced.csv; RB/FR/QF from summary.csv. FA_replay is excluded from the manuscript table."
   }
 }

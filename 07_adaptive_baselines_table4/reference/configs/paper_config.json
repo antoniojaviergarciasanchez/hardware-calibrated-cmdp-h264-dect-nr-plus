@@ -1,0 +1,56 @@
+{
+  "video": {
+    "codec": "H.264/AVC",
+    "width_px": 1008,
+    "height_px": 576,
+    "target_bitrate_kbps": 200,
+    "target_fps": 10,
+    "gop_images": 3,
+    "qp_min": 30,
+    "qp_max": 44
+  },
+  "radio": {
+    "technology": "DECT NR+",
+    "carrier_index": 1671,
+    "center_frequency_mhz": 1893.888,
+    "mcs": 4,
+    "modulation": "16-QAM",
+    "coding_rate": 0.75,
+    "information_bits_per_symbol": 3.0,
+    "transmit_power_field": 13,
+    "application_limit_bytes": 700,
+    "request_interval_ms": 2.1
+  },
+  "interfaces": {
+    "h264d_record_bytes": 64,
+    "h264d_header_bytes": 10,
+    "h264d_payload_bytes": 54,
+    "h4dx_header_bytes": 8,
+    "spi_clock_hz": 8000000,
+    "uart_baud": 921600,
+    "uart_bits_per_byte": 10
+  },
+  "queues": {
+    "h264d_records": 2048,
+    "h4dx_units": 128,
+    "uart_bytes": 16384,
+    "occupancy_threshold": 0.75
+  },
+  "constraints": {
+    "latency_max_ms": 500.0,
+    "cpu_cost_max": 1.0
+  },
+  "action_space": {
+    "bitrate_kbps": [150, 200, 250, 300],
+    "frame_rate_fps": [6, 8, 10],
+    "gop_images": [3, 6, 10],
+    "aggregation_records": [4, 6, 8, 10],
+    "recovery_mode": ["retain", "drop_old", "idr_gated"]
+  },
+  "evaluation": {
+    "static_duration_s": 60,
+    "dynamic_duration_s": 180,
+    "epochs_per_scenario": 13
+  }
+}
+

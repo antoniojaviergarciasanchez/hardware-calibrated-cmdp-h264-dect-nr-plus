@@ -6,6 +6,7 @@
     "Individual-calibration export retains only a0_control, a1_only, and a2_only rows; no numeric fields changed. Original joint-capable script retained as provenance.",
     "Portable calibration entry point uses paths relative to its location and writes to generated/, leaving archived results intact.",
     "Additional English README files and verification utilities identify study scope and reproduction steps.",
-    "Working-copy Spanish executable-reference note replaced by English README_EXECUTABLE_REFERENCE.txt; introductory README text updated to distinguish historical material from the new studies. Original documentation remains in immutable ZIP archives."
+    "Working-copy Spanish executable-reference note replaced by English README_EXECUTABLE_REFERENCE.txt; introductory README text updated to distinguish historical material from the new studies. Original documentation remains in immutable ZIP archives.",
+    "Added the 36-file FA_RB_FR_QF_Matched_Reevaluation package byte for byte, a landing README, and an exporter for the final 15-row Table 4 with full-precision and rounded metrics and per-row provenance. Existing numerical results are unchanged; FA_replay remains separate. The root evidence-scope sentence restores the qualification that the historical residual is not a uniform guarantee."
   ]
 }

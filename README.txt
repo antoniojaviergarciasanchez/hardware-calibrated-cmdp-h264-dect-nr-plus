@@ -3,7 +3,7 @@ SUPPLEMENTARY MATERIAL — FINAL MANUSCRIPT REVISION
 Manuscript: A Hardware-Calibrated CMDP Framework for Embedded H.264 Video over DECT NR+
 Prepared from the evidence accompanying Response_to_Reviewers_EN_v4.docx.
 
-This package contains five distinct studies. Numerical results are preserved from
+This package contains the distinct studies listed below. Numerical results are preserved from
 their archived sources. No new drone measurements, controller-training results,
 or resource benchmarks were generated while preparing this manuscript revision.
 
@@ -23,6 +23,12 @@ or resource benchmarks were generated while preparing this manuscript revision.
   Exact 434-action catalog, three fixed calibrations, 18 expanded simulations,
   six original-catalog controls, all decisions/paths/window results, clock checks
   and independent result-verification code.
+07_adaptive_baselines_table4
+  R2.3 and final Table 4: historical RO/FA and additional RB/FR/QF at -10%,
+  0%, and +10% load. Includes model code, inputs, full-precision results,
+  verification records, and 15-row table exports with explicit provenance.
+  Start with 07_adaptive_baselines_table4/README.md. Historical FA is retained;
+  the separate FA_replay experiment is not substituted into the manuscript table.
 provenance_archives
   Original source ZIP packages, copied byte for byte. These historical archives
   retain their original names and may include dated Spanish editorial material.
@@ -32,6 +38,10 @@ QUICK VERIFICATION
 From this directory, using Python 3.10 or newer:
   python3 verify_evidence.py
 The command reads the packaged evidence without changing it.
+
+For the final adaptive-control table (read-only):
+  python3 07_adaptive_baselines_table4/export_table4.py --check
+The package README gives the separate-output simulation reproduction command.
 
 For the original numerical tests:
   cd 01_original_432/reproducibility
@@ -69,7 +79,7 @@ redistributed. Original a0 latency is one pooled 481.4-ms observation. Predictio
 with unchanged a0 calibration, individual fitting, cross-configuration transfer,
 and adaptive simulations are distinct assessments. PSNR differences are reported
 in dB; percentages over dB values in historical exports are arithmetic diagnostics.
-The historical 2.8% residual is a uniform guarantee for all model configurations
+The historical 2.8% residual is not a uniform guarantee for all model configurations
 or adaptive sequences. Per-metric cross-configuration outputs are preserved.
 
 SOURCE_PROVENANCE.json records source locations/hashes. PACKAGING_CHANGES.json

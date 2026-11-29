@@ -1,0 +1,107 @@
+{
+  "FA_replay": "Apply exact first12 action rows of schedule_trace.csv unchanged for each perturbation. This is an open-loop replay of the archived FA sequence, NOT rerunning unavailable historical closed-loop optimizer and NOT substituting H1. Replay enumerates no candidates; full FA decision cost is unknown, not zero.",
+  "FR": "Four bitrate-only actions; original reward and deterministic feasibility filter, queue/age/change/catalog tie order.",
+  "QF": "432 joint actions, same feasibility filter; maximize predicted PSNR, ties by lower latency, queue, video age, action change, catalog order.",
+  "RB": "First a0; one bitrate rung down if previous mean latency>=500ms OR peak pressure>=.75 OR decodable fraction<1. Up if latency<=450ms AND peak pressure<=.5 AND fraction==1. Else hold; clamp150..300; other fields a0.",
+  "aggregation": "Use decoded-frame-weighted quality and latency for video-performance presentation, accompanied by delivered fps and no-decoding-window counts. Equal-window means are also exported for audit but can include model placeholders in a no-decoding window. FPS uses total decoded images/180s. Modeled feasibility checks window latency, event-level queue peak and decodability. Not historical13-epoch aggregation.",
+  "base_scene": {
+    "available_image_fraction": 0.8099999999999999,
+    "decoded_image_mean_bytes": 4035.493827160494,
+    "duration_s": 180.0,
+    "name": "dynamic",
+    "reference_psnr_y_db": 32.5
+  },
+  "calibration": "a0 parameters, reference PSNR, latency offset, availability, reward and closure parameters unchanged; no fitting to archived FA outcomes.",
+  "catalog_size": 432,
+  "cpu_proxy": "Candidate evaluations/432, not physical CPU utilization, time or energy.",
+  "decision_windows": 12,
+  "design": {
+    "action_change": {
+      "categorical_rule": "Hamming distance, zero for equal recovery modes and one otherwise",
+      "component_weights": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "numeric_rule": "absolute difference divided by catalog range"
+    },
+    "closure_assumptions": {
+      "frame_rate_size_exponent": 0.5,
+      "freshness_limit_ms": 500.0,
+      "h4dx_delivery_ratio": 1.0,
+      "idr_to_p_size_ratio": 3.0,
+      "offered_h4dx_service_bps": 450000.0,
+      "parameter_sets_present": true,
+      "provenance": "Explicit unmeasured closure assumptions. Aggregate hardware targets do not identify these quantities.",
+      "quality_gain_db_per_bitrate_doubling": 6.0,
+      "within_class_size_cv": 0.0
+    },
+    "evidence_scope": "New explicitly specified reference experiment, not recovered historical controller settings or new hardware measurements",
+    "execution": {
+      "candidate_evaluation_budget": 432,
+      "cpu_model": "432-candidate algorithmic budget only; no processor-time or energy normalization is available",
+      "empty_feasible_set": "Apply explicit recovery fallback and log feasible=false; never call fallback safe",
+      "execution_loss_seed": 20261022,
+      "latency_offset_ms": 350.4126206752743,
+      "latency_offset_rule": "Fit one shared nonnegative offset to the pooled 481.4-ms target after baseline network propagation; equal scenario weights are a stated assumption",
+      "planning_loss_seed": 20261021,
+      "tie_order": [
+        "maximum queue pressure",
+        "video age",
+        "action change",
+        "stable catalog order"
+      ]
+    },
+    "reward": {
+      "discount": 0.95,
+      "normalizers": {
+        "age_ms": 500.0,
+        "latency_ms": 500.0,
+        "quality_db": 40.0
+      },
+      "provenance": "Prespecified design preferences for the new reference experiment, not fitted or recovered historical weights",
+      "weights": {
+        "age": 0.2,
+        "change": 0.05,
+        "latency": 0.2,
+        "quality": 1.0,
+        "undecodable": 2.0
+      }
+    },
+    "version": "2.0-reference-2026-10-21"
+  },
+  "duration_s": 180,
+  "enumeration_budget": 432,
+  "fallback": "FR:(150,10,3,10,idr_gated); QF:(150,6,3,4,idr_gated); record any fallback without certifying its feasibility.",
+  "forecast": "FR and QF see current source-size factor and assume persistence for one window. They receive no future source samples or future execution outcomes.",
+  "historical_procedure": "Original Table4 is OLS fits to archived outputs at13 epochs; this script reproduces it separately before the new experiment.",
+  "historical_thirteen_epoch_mean_input_load_kbps": 257.0,
+  "limitations": [
+    "Original historical action-dependent generator unavailable.",
+    "Source load-to-size mapping is an added modeling assumption.",
+    "FA schedule replay is fixed across perturbations, whereas RB/FR/QF make new decisions.",
+    "No new measured error bound follows from this simulation.",
+    "Historical and new Table4 values must not be numerically pooled."
+  ],
+  "new_window_mean_input_load_kbps": [
+    231.90000000000003,
+    257.6666666666667,
+    283.4333333333334
+  ],
+  "no_decoding_convention": "If no image is decoded during a window, unchanged reference transition sets PSNR=0 and latency=video_age_ms, the end-window age indicator already including the calibrated offset. These are control/failure placeholders, not image-quality or transport-latency observations. They remain in raw equal-window means and reward, but carry zero weight in decoded-frame-weighted video metrics. Report no_decoding_windows explicitly. decoding_window_* means exclude those windows. window_latency_violations includes the age-substitute failures; decoding_window_latency_violations does not.",
+  "perturbations": [
+    -0.1,
+    0,
+    0.1
+  ],
+  "quality_assumption": "Original action-dependent quality law unchanged. Additional source-load scaling affects size/transport, not reference quality; no new source-complexity/quality law is inferred.",
+  "scene": "dynamic",
+  "scope": "NEW common executable-model benchmark of archived FA action replay versus RB/FR/QF. Not independent regeneration of historical FA, not original Table4 response curves, not hardware results.",
+  "script_sha256": "33b8d34cd70997561c252456f1895f0a42ee41c9b3ed1fdc2df4e598f25fab62",
+  "source_mapping": "NEW declared assumption: multiply the original calibrated dynamic mean encoded-frame size by (1+delta)*B_i/261.5, where B_i is the archived input load at the start of the window and261.5kbps is the measured a0 dynamic reconstructed bitrate. The input load is exogenous; actual generated/transmitted bitrate still depends on the selected action, GOP and queue outcomes.",
+  "state": "Empty initial queues; previous action a0. Full queues, references, phase and fractional generation credits persist. Jobs already generated retain their own size/aggregation.",
+  "time_convention": "Apply archived source demand and FA action at the left endpoint t=0,...,165. t=180 is terminal observation, not a thirteenth executed decision.",
+  "window_s": 15
+}
