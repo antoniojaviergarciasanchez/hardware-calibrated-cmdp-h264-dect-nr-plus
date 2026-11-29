@@ -1,0 +1,126 @@
+{
+  "actions": {
+    "a0": {
+      "aggregation_records": 10,
+      "bitrate_kbps": 200,
+      "frame_rate_fps": 10,
+      "gop_images": 3,
+      "recovery_mode": "idr_gated"
+    },
+    "a1": {
+      "aggregation_records": 10,
+      "bitrate_kbps": 150,
+      "frame_rate_fps": 7,
+      "gop_images": 4,
+      "recovery_mode": "idr_gated"
+    },
+    "a2": {
+      "aggregation_records": 10,
+      "bitrate_kbps": 250,
+      "frame_rate_fps": 11,
+      "gop_images": 5,
+      "recovery_mode": "idr_gated"
+    }
+  },
+  "beam_width": 8,
+  "budget": {
+    "432": 7344,
+    "434": 7378
+  },
+  "calibration_during_planning": false,
+  "calibrations": [
+    "a0_control",
+    "a1_only",
+    "a2_only"
+  ],
+  "clock": "Each5s/15sdecisionboundary is onboth10Hzand11Hzgrids;rebase next_tick=ceil(time*max(10,F)-EPS);preserveframe/availabilitycredits,queuedjobs,GOPandreferences. Notagenericnonalignedswitchingrule.",
+  "control": "Original432actions witha0calibration andsameadapter forreproduction",
+  "date": "2026-11-24",
+  "decision": "applyfirstplannedaction,truncatehorizonatend",
+  "discount": 0.95,
+  "evidence": "event-modelpredictionsnotnewdroneexperiments; noadaptivehardwareerrorresidualcanbecalculated",
+  "forecast": "samecalibratedscenepersistence,nofutureexecutionoutcomes",
+  "frozen_design": {
+    "action_change": {
+      "categorical_rule": "Hamming distance, zero for equal recovery modes and one otherwise",
+      "component_weights": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "numeric_rule": "absolute difference divided by catalog range"
+    },
+    "closure_assumptions": {
+      "frame_rate_size_exponent": 0.5,
+      "freshness_limit_ms": 500.0,
+      "h4dx_delivery_ratio": 1.0,
+      "idr_to_p_size_ratio": 3.0,
+      "offered_h4dx_service_bps": 450000.0,
+      "parameter_sets_present": true,
+      "provenance": "Explicit unmeasured closure assumptions. Aggregate hardware targets do not identify these quantities.",
+      "quality_gain_db_per_bitrate_doubling": 6.0,
+      "within_class_size_cv": 0.0
+    },
+    "evidence_scope": "New explicitly specified reference experiment, not recovered historical controller settings or new hardware measurements",
+    "execution": {
+      "candidate_evaluation_budget": 432,
+      "cpu_model": "432-candidate algorithmic budget only; no processor-time or energy normalization is available",
+      "empty_feasible_set": "Apply explicit recovery fallback and log feasible=false; never call fallback safe",
+      "execution_loss_seed": 20261022,
+      "latency_offset_ms": 350.4126206752743,
+      "latency_offset_rule": "Fit one shared nonnegative offset to the pooled 481.4-ms target after baseline network propagation; equal scenario weights are a stated assumption",
+      "planning_loss_seed": 20261021,
+      "tie_order": [
+        "maximum queue pressure",
+        "video age",
+        "action change",
+        "stable catalog order"
+      ]
+    },
+    "reward": {
+      "discount": 0.95,
+      "normalizers": {
+        "age_ms": 500.0,
+        "latency_ms": 500.0,
+        "quality_db": 40.0
+      },
+      "provenance": "Prespecified design preferences for the new reference experiment, not fitted or recovered historical weights",
+      "weights": {
+        "age": 0.2,
+        "change": 0.05,
+        "latency": 0.2,
+        "quality": 1.0,
+        "undecodable": 2.0
+      }
+    },
+    "version": "2.0-reference-2026-10-21"
+  },
+  "horizons": [
+    1,
+    2,
+    3
+  ],
+  "initialization": "emptyqueues andpreviousactiona0 inALLruns, isolatescalibrationeffects",
+  "joint_calibration_used": false,
+  "normalized_change_ranges": {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 4,
+    "gop_images": 7
+  },
+  "primary_catalog": "original432plusEXACTa1anda2;434total,not1200Cartesianproduct",
+  "reference_letter": "inputs/Carta_respuesta_revisores_ES_v1.docx",
+  "runtime": "walltimesloggedfortraceabilityonly;parallelprocesses,noresourcebenchmarkorenergymeasurement",
+  "windows": {
+    "dynamic": {
+      "count": 12,
+      "duration_s": 15
+    },
+    "static": {
+      "count": 12,
+      "duration_s": 5
+    }
+  }
+}

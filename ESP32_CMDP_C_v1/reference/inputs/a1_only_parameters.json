@@ -1,0 +1,52 @@
+{
+  "latency_fit_observations": [
+    {
+      "action": "a1",
+      "measured_ms": 425.7062,
+      "scene": "static",
+      "service_prediction_no_offset_ms": 73.89201043697382
+    },
+    {
+      "action": "a1",
+      "measured_ms": 487.1,
+      "scene": "dynamic",
+      "service_prediction_no_offset_ms": 130.7400618799576
+    }
+  ],
+  "latency_offset_ms": 353.78270132630166,
+  "moment_diagnostics": [
+    {
+      "alpha": 0.8142857142857143,
+      "beta": 2036.3154084956332,
+      "mu": 2500.7382209595494,
+      "q0": 38.44650547718379,
+      "scene": "static"
+    },
+    {
+      "alpha": 0.8,
+      "beta": 3275.811744101671,
+      "mu": 4094.764680127089,
+      "q0": 32.44650547718379,
+      "scene": "dynamic"
+    }
+  ],
+  "scenes": [
+    {
+      "available_image_fraction": 0.8142857142857143,
+      "decoded_image_mean_bytes": 2500.7382209595494,
+      "duration_s": 60.0,
+      "name": "static",
+      "reference_psnr_y_db": 38.44650547718379
+    },
+    {
+      "available_image_fraction": 0.8,
+      "decoded_image_mean_bytes": 4094.764680127089,
+      "duration_s": 180.0,
+      "name": "dynamic",
+      "reference_psnr_y_db": 32.44650547718379
+    }
+  ],
+  "training_actions": [
+    "a1"
+  ]
+}

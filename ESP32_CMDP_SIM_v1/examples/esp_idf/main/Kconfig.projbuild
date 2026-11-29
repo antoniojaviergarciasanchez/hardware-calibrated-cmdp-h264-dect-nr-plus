@@ -1,0 +1,34 @@
+menu "CMDP benchmark"
+    config CMDP_CALIBRATION
+        int "Fixed calibration (0=a0, 1=a1, 2=a2)"
+        range 0 2
+        default 0
+    config CMDP_INCLUDE_A1_A2
+        bool "Use expanded catalog (434 rather than 432 actions)"
+        default n
+    config CMDP_ALLOCATE_PSRAM
+        bool "Allocate model and planner queues in PSRAM"
+        default y
+        help
+            Requires working PSRAM configured for the actual board. There is no
+            automatic fallback to internal RAM. Disable to profile internal RAM
+            explicitly; large searches may then return CMDP_NOMEM.
+    config CMDP_REFERENCE_POWER_MW
+        int "Optional constant reference power in mW (0 disables energy estimate)"
+        range 0 1000000
+        default 0
+        help
+            An explicitly supplied scenario value, not a power measurement.
+            Default zero emits NaN for conditional reference energy. Record the
+            source, component scope, and operating conditions of any nonzero
+            value separately. It is multiplied by the timed planner duration.
+    config CMDP_YIELD_PERIOD_MS
+        int "Cooperative allocator yield period in ms (0 disables)"
+        range 0 10000
+        default 50
+        help
+            Allocation and release callbacks check elapsed time and yield one
+            RTOS tick when this interval has passed. These yields occur within
+            planner timing. They allow idle tasks to run without disabling
+            watchdogs. The check is callback-driven, not a hard time bound.
+endmenu

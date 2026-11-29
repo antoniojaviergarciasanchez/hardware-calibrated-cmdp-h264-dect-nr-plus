@@ -1,0 +1,16 @@
+scenario,parameter,value,source,status
+static,available_image_fraction,0.82,"hardware decoded_fps / nominal fps; combined throughput factor, not H4DX reliability",identified_combination_from_rounded_aggregates
+static,decoded_image_mean_bytes,2522.8658536585367,1000 * hardware bitrate_kbps / (8 * hardware decoded_fps); decoded-image mean only,identified_combination_from_rounded_aggregates
+static,reference_psnr_y_db,38.5,hardware aggregate PSNR-Y anchor; not a rate-quality response fit,identified_combination_from_rounded_aggregates
+dynamic,available_image_fraction,0.8099999999999999,"hardware decoded_fps / nominal fps; combined throughput factor, not H4DX reliability",identified_combination_from_rounded_aggregates
+dynamic,decoded_image_mean_bytes,4035.493827160494,1000 * hardware bitrate_kbps / (8 * hardware decoded_fps); decoded-image mean only,identified_combination_from_rounded_aggregates
+dynamic,reference_psnr_y_db,32.5,hardware aggregate PSNR-Y anchor; not a rate-quality response fit,identified_combination_from_rounded_aggregates
+both,offered_h4dx_service_bps,450000.0,Explicit unmeasured closure assumptions. Aggregate hardware targets do not identify these quantities.,unmeasured_design_assumption
+both,h4dx_delivery_ratio,1.0,Explicit unmeasured closure assumptions. Aggregate hardware targets do not identify these quantities.,unmeasured_design_assumption
+both,idr_to_p_size_ratio,3.0,Explicit unmeasured closure assumptions. Aggregate hardware targets do not identify these quantities.,unmeasured_design_assumption
+both,within_class_size_cv,0.0,Explicit unmeasured closure assumptions. Aggregate hardware targets do not identify these quantities.,unmeasured_design_assumption
+both,frame_rate_size_exponent,0.5,Explicit unmeasured closure assumptions. Aggregate hardware targets do not identify these quantities.,unmeasured_design_assumption
+both,quality_gain_db_per_bitrate_doubling,6.0,Explicit unmeasured closure assumptions. Aggregate hardware targets do not identify these quantities.,unmeasured_design_assumption
+both,freshness_limit_ms,500.0,Explicit unmeasured closure assumptions. Aggregate hardware targets do not identify these quantities.,unmeasured_design_assumption
+both,parameter_sets_present,True,Explicit unmeasured closure assumptions. Aggregate hardware targets do not identify these quantities.,unmeasured_design_assumption
+pooled,latency_offset_ms,350.4126206752743,"481.4 minus mean baseline service latency, conditional on stated closure assumptions",conditional_aggregate_fit_not_delay_component_identification

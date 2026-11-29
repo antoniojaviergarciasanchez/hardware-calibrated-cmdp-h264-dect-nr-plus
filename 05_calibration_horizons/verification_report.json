@@ -1,0 +1,275 @@
+{
+  "audit": "Independent post-run verification without modifying simulations or their outputs",
+  "status": "PASS",
+  "source_manifest_files_verified": 25,
+  "inputs_and_source_files_unchanged": true,
+  "episode_count": 24,
+  "executed_window_count": 288,
+  "aggregate_metrics_recomputed_from_window_outputs": true,
+  "path_depths_and_exact_catalog_membership_verified": true,
+  "action_digests_recomputed_from_planned_first_actions": true,
+  "original_432_control_reproduces_archived_summary_and_window_outputs": true,
+  "a0_432_vs_434_outputs_and_paths_equal_except_candidate_counts": true,
+  "per_run": {
+    "a0_control_catalog432": {
+      "episodes": 6,
+      "executed_windows": 72,
+      "all_12_windows_feasible_every_episode": true,
+      "fallbacks": 0,
+      "actual_counts_equal_catalog_beam_bounds": true,
+      "applied_new_actions": {
+        "a1": 0,
+        "a2": 0
+      },
+      "planned_new_action_occurrences": {
+        "a1": 0,
+        "a2": 0
+      },
+      "future_planned_new_action_occurrences": {
+        "a1": 0,
+        "a2": 0
+      },
+      "rows": [
+        {
+          "scenario": "static",
+          "horizon": 1,
+          "candidate_evaluations": 5184,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        },
+        {
+          "scenario": "static",
+          "horizon": 2,
+          "candidate_evaluations": 43200,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        },
+        {
+          "scenario": "static",
+          "horizon": 3,
+          "candidate_evaluations": 77760,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        },
+        {
+          "scenario": "dynamic",
+          "horizon": 1,
+          "candidate_evaluations": 5184,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        },
+        {
+          "scenario": "dynamic",
+          "horizon": 2,
+          "candidate_evaluations": 43200,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        },
+        {
+          "scenario": "dynamic",
+          "horizon": 3,
+          "candidate_evaluations": 77760,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        }
+      ]
+    },
+    "a0_control_catalog434": {
+      "episodes": 6,
+      "executed_windows": 72,
+      "all_12_windows_feasible_every_episode": true,
+      "fallbacks": 0,
+      "actual_counts_equal_catalog_beam_bounds": true,
+      "applied_new_actions": {
+        "a1": 0,
+        "a2": 0
+      },
+      "planned_new_action_occurrences": {
+        "a1": 0,
+        "a2": 0
+      },
+      "future_planned_new_action_occurrences": {
+        "a1": 0,
+        "a2": 0
+      },
+      "rows": [
+        {
+          "scenario": "static",
+          "horizon": 1,
+          "candidate_evaluations": 5208,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        },
+        {
+          "scenario": "static",
+          "horizon": 2,
+          "candidate_evaluations": 43400,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        },
+        {
+          "scenario": "static",
+          "horizon": 3,
+          "candidate_evaluations": 78120,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        },
+        {
+          "scenario": "dynamic",
+          "horizon": 1,
+          "candidate_evaluations": 5208,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        },
+        {
+          "scenario": "dynamic",
+          "horizon": 2,
+          "candidate_evaluations": 43400,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        },
+        {
+          "scenario": "dynamic",
+          "horizon": 3,
+          "candidate_evaluations": 78120,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        }
+      ]
+    },
+    "a1_only_catalog434": {
+      "episodes": 6,
+      "executed_windows": 72,
+      "all_12_windows_feasible_every_episode": true,
+      "fallbacks": 0,
+      "actual_counts_equal_catalog_beam_bounds": true,
+      "applied_new_actions": {
+        "a1": 0,
+        "a2": 0
+      },
+      "planned_new_action_occurrences": {
+        "a1": 0,
+        "a2": 0
+      },
+      "future_planned_new_action_occurrences": {
+        "a1": 0,
+        "a2": 0
+      },
+      "rows": [
+        {
+          "scenario": "static",
+          "horizon": 1,
+          "candidate_evaluations": 5208,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        },
+        {
+          "scenario": "static",
+          "horizon": 2,
+          "candidate_evaluations": 43400,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        },
+        {
+          "scenario": "static",
+          "horizon": 3,
+          "candidate_evaluations": 78120,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        },
+        {
+          "scenario": "dynamic",
+          "horizon": 1,
+          "candidate_evaluations": 5208,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        },
+        {
+          "scenario": "dynamic",
+          "horizon": 2,
+          "candidate_evaluations": 43400,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        },
+        {
+          "scenario": "dynamic",
+          "horizon": 3,
+          "candidate_evaluations": 78120,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        }
+      ]
+    },
+    "a2_only_catalog434": {
+      "episodes": 6,
+      "executed_windows": 72,
+      "all_12_windows_feasible_every_episode": true,
+      "fallbacks": 0,
+      "actual_counts_equal_catalog_beam_bounds": true,
+      "applied_new_actions": {
+        "a1": 0,
+        "a2": 0
+      },
+      "planned_new_action_occurrences": {
+        "a1": 0,
+        "a2": 0
+      },
+      "future_planned_new_action_occurrences": {
+        "a1": 0,
+        "a2": 0
+      },
+      "rows": [
+        {
+          "scenario": "static",
+          "horizon": 1,
+          "candidate_evaluations": 5208,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        },
+        {
+          "scenario": "static",
+          "horizon": 2,
+          "candidate_evaluations": 43400,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        },
+        {
+          "scenario": "static",
+          "horizon": 3,
+          "candidate_evaluations": 78120,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        },
+        {
+          "scenario": "dynamic",
+          "horizon": 1,
+          "candidate_evaluations": 5208,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        },
+        {
+          "scenario": "dynamic",
+          "horizon": 2,
+          "candidate_evaluations": 43400,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        },
+        {
+          "scenario": "dynamic",
+          "horizon": 3,
+          "candidate_evaluations": 78120,
+          "selected_a1_windows": 0,
+          "selected_a2_windows": 0
+        }
+      ]
+    }
+  },
+  "export_issues": [],
+  "export_corrections_verified": {
+    "selected_target_bitrate_kbps_matches_first_planned_action_all_rows": true,
+    "reconstructed_bitrate_metric_retained": true,
+    "cpu_cost_kind_and_common_budget_columns_correct": true,
+    "exported_window_count": 288
+  },
+  "interpretation": "Within-fit horizon differences isolate planner horizon; between-fit differences are sensitivity to individual calibrations. Outputs are simulations, not new hardware outcomes or new adaptive-controller prediction residuals."
+}

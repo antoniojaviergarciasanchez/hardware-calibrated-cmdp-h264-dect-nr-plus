@@ -1,0 +1,5 @@
+duration_s,decoded_images,decoded_fps,bitrate_kbps,psnr_y_db,latency_ms,peak_queue_pressure,invalid_forwarded,window_latency_violations,provenance,scenario,strategy,candidate_evaluations,fallback_decisions,pending_at_end
+60.0,492,8.2,165.5088,38.5,444.1571838245512,0.36956787109375,0,0,new_reference_model_output_not_hardware,static,fixed,0,0,0
+60.0,311,5.183333333333334,127.81866666666667,42.712083055732144,462.80826679888975,0.61981201171875,0,0,new_reference_model_output_not_hardware,static,full_action,5184,0,0
+180.0,1457,8.094444444444445,261.382,32.5,518.6428161754486,0.59112548828125,0,12,new_reference_model_output_not_hardware,dynamic,fixed,0,0,1
+180.0,1263,7.016666666666667,171.85764444444445,32.928895878156474,464.7689888352963,0.660888671875,0,0,new_reference_model_output_not_hardware,dynamic,full_action,5184,0,0

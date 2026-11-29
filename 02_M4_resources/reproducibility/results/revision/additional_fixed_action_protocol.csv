@@ -1,0 +1,8 @@
+action_id,bitrate_kbps,frame_rate_fps,gop_images,aggregation_records,recovery_mode,evidence,purpose
+a0,200,10,3,10,idr_gated,reported_hardware_aggregates,reference
+aRminus,150,10,3,10,idr_gated,not_measured,bitrate only
+aRplus,250,10,3,10,idr_gated,not_measured,bitrate only
+aF,200,8,3,10,idr_gated,not_measured,frame rate only
+aG,200,10,6,10,idr_gated,not_measured,IDR period only
+aA,200,10,3,6,idr_gated,not_measured,aggregation only
+aD,200,10,3,10,drop_old,not_measured,recovery only

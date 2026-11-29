@@ -1,0 +1,38 @@
+{
+  "status": "pass",
+  "date": "2026-11-25",
+  "scope": "Cross-compilation and link only. No device flashed or run. Build settings are not measurements of the drone.",
+  "idf_version": "v6.1-dev-2938-g12f36a021f",
+  "compiler": "riscv32-esp-elf-gcc (crosstool-NG esp-15.2.0_20251204) 15.2.0",
+  "target": "esp32p4",
+  "build_configuration": {
+    "CONFIG_ESP32P4_REV_MIN_FULL": "100",
+    "CONFIG_ESP32P4_REV_MAX_FULL": "199",
+    "CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ": "360",
+    "CONFIG_SPIRAM_SPEED": "200",
+    "CONFIG_SPIRAM_MODE_HEX": "y",
+    "CONFIG_ESPTOOLPY_FLASHSIZE": "\"2MB\"",
+    "CONFIG_FREERTOS_HZ": "1000",
+    "CONFIG_CMDP_CALIBRATION": "0",
+    "CONFIG_CMDP_ALLOCATE_PSRAM": "y",
+    "CONFIG_CMDP_REFERENCE_POWER_MW": "0",
+    "CONFIG_CMDP_YIELD_PERIOD_MS": "50"
+  },
+  "silicon_revision_basis": "ESP32P4_SELECTS_REV_LESS_V3=y and ESP32P4_REV_MIN_100=y, matching the archived standard firmware sdkconfig.defaults. This does not identify a physical board revision.",
+  "source_sha256": {
+    "examples/esp_idf/main/benchmark_main.c": "d441f81c9f6be642652f5077037ffc42aebc02c256cb1db5f574c9ebe63955b9",
+    "src/cmdp_transition.c": "c17da986f19c8909d43ad190b5058e0557a8357c63473a3d593ba32d2b45b48d",
+    "src/cmdp_planner.c": "be2be58b160533920b0c1b7e99b846f19c91bf4feabe14c4ee928687e00e4189",
+    "src/cmdp_config.c": "455925974d64fa1a11132f35d449ac71a5eab1ba13d08a36119e2827679d2e07",
+    "src/cmdp_calibrations.c": "8bccaa49793043b2d67f1dadfa65db47a48c77e4de7d3507046fd85be4755de4"
+  },
+  "compile_options_checked": [
+    "-fno-fast-math",
+    "-ffp-contract=off"
+  ],
+  "application_binary_bytes": 219024,
+  "application_binary_sha256": "b1167185a0725596d435d2fcea60b138190bdcba1e689e2d36710e981c2fe0a7",
+  "size_tool_warning": null,
+  "target_runtime_statistics": null,
+  "target_energy_measurements": null
+}

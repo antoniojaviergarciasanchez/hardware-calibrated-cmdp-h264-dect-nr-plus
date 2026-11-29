@@ -1,0 +1,6 @@
+{
+  "measured_equal_scene_mean_ms": 456.4031,
+  "predicted_equal_scene_mean_ms": 451.1927277967112,
+  "signed_residual_ms": -5.2103722032887845,
+  "absolute_relative_percent": 1.1416163043784726
+}

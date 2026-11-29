@@ -1,0 +1,1 @@
+[WARN  periph::radio::ble_hci] BLE: no read_mac_wrapper in the ELF; Read_BD_ADDR returns zeros

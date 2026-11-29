@@ -1,0 +1,6 @@
+{
+  "executed_script_sha256": "fb2058e194e9545d3048bbcf92c020c107831420bb09040bb16cfd6b5d9ac8db",
+  "current_reproducible_script_sha256": "ff32ff55b9abf66c7d91db2d59e3cfe578c111101ce932c5925f8cb5068725c9",
+  "simulation_values_changed": false,
+  "correction": "Explicit selected target bitrate and actual common budget in exports; from stored paths, no rerun required"
+}

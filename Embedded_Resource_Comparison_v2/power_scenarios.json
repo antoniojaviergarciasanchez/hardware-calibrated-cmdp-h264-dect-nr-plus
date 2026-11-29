@@ -1,0 +1,12 @@
+{
+  "OV2710_constructed_reference_W": 0.441,
+  "ESP32P4_highest_listed_typical_scenario_W": 0.4059,
+  "nRF9151_TX_reference_W": 0.8694999999999999,
+  "simultaneous_reference_subtotal_W": 1.7164000000000001,
+  "all_TX_energy_60s_J": 102.98400000000001,
+  "all_TX_energy_180s_J": 308.952,
+  "full_bundle_PHY_airtime_s": 0.0016666666666666668,
+  "continuous_full_bundle_train_duty": 0.7936507936507937,
+  "NOT_a_guaranteed_maximum": true,
+  "excludes": "regulator losses, additional board circuitry, external-memory activity beyond chip reference, target planner execution; sensor supply rails assumed"
+}

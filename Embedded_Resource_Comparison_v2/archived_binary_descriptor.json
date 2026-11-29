@@ -1,0 +1,12 @@
+{
+  "path": "archived_binary/esp32_p4_eye_h264_spi_app.bin",
+  "size_bytes": 318688,
+  "descriptor_offset": 32,
+  "project_name": "esp32_p4_h264_spi",
+  "version": "f289f42-dirty",
+  "time": "17:21:33",
+  "date": "Jun  9 2026",
+  "idf_ver": "v6.0.1",
+  "sha256": "2a19a8fdb7b7f51eea9d06a8e778481b67cdb45b53a8fca61199d9a5137cd4e6",
+  "scope": "identifies archived binary, not the flashed unit or experimental recording"
+}

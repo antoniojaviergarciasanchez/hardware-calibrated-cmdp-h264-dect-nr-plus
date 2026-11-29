@@ -1,0 +1,151 @@
+SIMULACIÓN FUNCIONAL DE RECURSOS DEL TRANSMISOR DE VÍDEO
+25 de noviembre de 2026
+
+Alcance
+
+Se localizó firmware de la cadena OV2710 → ESP32-P4-EYE → SPI → nRF9151 → DECT NR+ en Downloads/camara_coche/DECTmo-main/dectmo/experimental/h264_dect. Se analizan la variante estándar, descrita como camino de producción, y DMA_Enabled. Su correspondencia exacta con los binarios y las grabaciones del artículo sigue pendiente de confirmación.
+
+El estudio incluye extracción de reservas de memoria, pruebas nativas del paquete C H264D original y simulación por eventos de seis cargas sintéticas. No es una emulación del conjunto de instrucciones de los microcontroladores ni una ejecución física del codificador o del planificador. No se han modificado la carta ni el manuscrito.
+
+Memoria derivada del código
+
+ESP32-P4:
+• Tres buffers de captura ISP YUV422/UYVY a 1280 × 720: 3 × 1 843 200 = 5 529 600 bytes.
+• Entrada del codificador a 1008 × 576 y 1,5 bytes/píxel: 870 912 bytes.
+• Salida H.264 reservada: 870 912 bytes.
+• Buffer packet_scratch: 870 912 bytes.
+• Cola H264D en PSRAM: 2048 × 64 = 131 072 bytes.
+• Subtotal de buffers explícitos en PSRAM: 8 273 408 bytes = 7,89013671875 MiB.
+• Dos buffers SPI internos: 128 bytes.
+• Pilas principal y SPI configuradas: 8192 + 4096 = 12 288 bytes.
+• Subtotal seleccionado: 8 285 824 bytes = 7,9019775390625 MiB, repartidos entre PSRAM y memoria interna.
+
+nRF9151 transmisor:
+• Estructura de agregado: uint16_t len + uint8_t data[700] = 702 bytes.
+• Almacenamiento de la cola TX: 128 × 702 = 89 856 bytes = 87,75 KiB.
+• Agregado pendiente: 702 bytes; dos buffers SPI: 128 bytes.
+• Subtotal de estos buffers persistentes: 90 686 bytes.
+• Pilas TX/SPI: 8192 bytes; principal: 8192; workqueue: 4096; heap: 4096.
+• Subtotal seleccionado: 115 262 bytes = 112,560546875 KiB.
+
+El agregado local del hilo TX reside en su pila y no se suma otra vez. El anillo UART de 16 KiB corresponde al receptor terrestre. Los 81 KiB citados anteriormente representan capacidad lógica de datos H4DX; los 87,75 KiB representan el almacenamiento reservado por la cola de estructuras C.
+
+Son subtotales de reservas explícitas, no memoria máxima total del firmware. Faltan asignaciones internas del codificador, CSI/ISP, controladores, metadatos RTOS, alineamientos, memoria compartida y librerías del módem, firmware seguro y otras reservas del build. No se dispone de un mapa de enlace completo. Las memorias de los dos procesadores no son intercambiables.
+
+DMA_Enabled conserva los tamaños explícitos anteriores, pero activa DMA y aumenta de uno a dos la cola del controlador SPI. La memoria adicional del controlador no está cuantificada. memory_budget_results.json conserva las fórmulas, las líneas de código y los hashes de las fuentes.
+
+Condiciones de operación
+
+El sensor está configurado para RAW10 a 1280 × 720 y 25 imágenes/s. La salida ISP utiliza dos bytes por píxel. En la variante estándar, el perfil codificado predeterminado es 1008 × 576, 10 imágenes/s, 200 kbit/s y GOP 3. DMA_Enabled utiliza 300 kbit/s y GOP 5, conservando la resolución y la tasa de imágenes. La comparación específica se presenta en Comparacion_estandar_DMA_ES.txt.
+
+SPI transporta registros de 64 bytes, con 54 bytes útiles, a 8 MHz. La simulación principal utiliza 174 µs por registro: 64 µs de transferencia más 110 µs de esperas explícitas en el código. Se excluyen el coste del controlador, los cambios de contexto y el jitter.
+
+El nRF9151 activa LOW_LATENCY, MCS 4 y código de potencia 13, equivalente a 19 dBm. Agrupa hasta diez registros con ocho bytes de cabecera: 648 bytes por agregado completo. La cola tiene 128 elementos, el timeout de agrupación es 10 ms y el hilo TX espera al menos 2100 µs entre solicitudes.
+
+La tabla TBS asigna 648 bytes al índice 7. packet_length_type = 0 significa subslots; el paquete ocupa ocho subslots, es decir, 8 × 10 ms / 48 = 1,6666667 ms con μ = 1. Los 450 kbit/s del modelo del artículo no se interpretan como tiempo físico de radio. El intervalo de 2,1 ms entre solicitudes tampoco equivale a la duración de transmisión.
+
+Escenario eléctrico de referencia
+
+Se calcula el siguiente escenario de actividad simultánea:
+• OV2710: 0,090 A × 3,3 V + (0,060 + 0,020) A × 1,8 V = 0,441 W.
+• ESP32-P4: 0,123 A × 3,3 V = 0,4059 W.
+• nRF9151 durante TX: 0,235 A × 3,7 V = 0,8695 W.
+• Subtotal: 1,7164 W. Sostenido durante 60 o 180 s, correspondería a 102,984 o 308,952 J.
+
+Este subtotal NO es un máximo garantizado del dron o de la placa completa. Para la cámara se usan las columnas máximas de corriente analógica e I/O y el incremento MIPI de 20 mA, a tensiones nominales asumidas. Ese incremento no está acreditado como máximo independiente y las tensiones del módulo experimental no están verificadas. Para el ESP se usa el mayor consumo activo TÍPICO listado: dos núcleos accediendo a datos de 32 bits a 360 MHz, con relojes periféricos habilitados. La actividad de flash y PSRAM puede elevar el consumo. Para Nordic se usa su referencia típica de mínima latencia, a 19 dBm, 3,7 V y 25 °C.
+
+El subtotal excluye pérdidas de regulación, otros circuitos de las placas, transitorios y la ejecución del planificador. No acredita autonomía ni consumo experimental. Tampoco es un consumo por horizonte H = 1, 2 o 3.
+
+En el modelo temporal se asignan 869,5 mW al airtime TX y 136,9 mW a la espera LOW_LATENCY. El rol TX no programa recepción ni ACK. Se supone éxito de todas las solicitudes y transmisiones; se omiten la latencia y la energía de arranque y cierre de operaciones.
+
+Cargas simuladas
+
+Las seis simulaciones utilizan las calibraciones individuales y las acciones fijas:
+a₀ = (200, 10, 3, 10, IDR gated)
+a₁ = (150, 7, 4, 10, IDR gated)
+a₂ = (250, 11, 5, 10, IDR gated)
+Duración: 60 s en la escena estática y 180 s en la dinámica.
+
+Las llegadas son imágenes disponibles del modelo calibrado, no todas las capturas RAW ni todos los intentos nominales de codificación. Por tanto, no identifican el tráfico completo transmitido en los ensayos. Se representa cada imagen mediante un NAL y se añaden dos registros cortos SPS/PPS por IDR. Esta hipótesis no procede de una traza NAL recuperada; tampoco se conoce la atribución exacta de los bytes de parámetros en los datos agregados.
+
+Se modelan fragmentación, agrupación, colas y duración PHY. Se supone codificación instantánea y un timeout ideal de 10 ms. La temporización real del RTOS y sus relojes cuantizados no se reproduce ciclo a ciclo.
+
+Resultados del escenario principal
+
+a0_control_static_fixed
+  Airtime TX: 6.6056% del intervalo.
+  Potencia Nordic de referencia: 0.185292 W.
+  Subtotal medio de los tres componentes: 1.032192 W.
+  Energía del subtotal: 61.931538 J.
+  Pico de contenido en cola ESP/Nordic: 5568 / 1404 bytes.
+
+a0_control_dynamic_fixed
+  Airtime TX: 10.3500% del intervalo.
+  Potencia Nordic de referencia: 0.212724 W.
+  Subtotal medio de los tres componentes: 1.059624 W.
+  Energía del subtotal: 190.732338 J.
+  Pico de contenido en cola ESP/Nordic: 8768 / 2106 bytes.
+
+a1_only_static_fixed
+  Airtime TX: 3.7181% del intervalo.
+  Potencia Nordic de referencia: 0.164138 W.
+  Subtotal medio de los tres componentes: 1.011038 W.
+  Energía del subtotal: 60.662308 J.
+  Pico de contenido en cola ESP/Nordic: 4928 / 1404 bytes.
+
+a1_only_dynamic_fixed
+  Airtime TX: 5.9208% del intervalo.
+  Potencia Nordic de referencia: 0.180276 W.
+  Subtotal medio de los tres componentes: 1.027176 W.
+  Energía del subtotal: 184.891684 J.
+  Pico de contenido en cola ESP/Nordic: 8000 / 1404 bytes.
+
+a2_only_static_fixed
+  Airtime TX: 7.1431% del intervalo.
+  Potencia Nordic de referencia: 0.189230 W.
+  Subtotal medio de los tres componentes: 1.036130 W.
+  Energía del subtotal: 62.167801 J.
+  Pico de contenido en cola ESP/Nordic: 6400 / 1404 bytes.
+
+a2_only_dynamic_fixed
+  Airtime TX: 11.2500% del intervalo.
+  Potencia Nordic de referencia: 0.219317 W.
+  Subtotal medio de los tres componentes: 1.066217 W.
+  Energía del subtotal: 191.919150 J.
+  Pico de contenido en cola ESP/Nordic: 10240 / 2106 bytes.
+
+Los picos de contenido no representan RAM liberada: las colas siguen reservando 131 072 bytes en el ESP y 89 856 bytes en el Nordic. No se suman otra vez esos picos al presupuesto de memoria. No hubo descartes en estos seis casos bajo las hipótesis indicadas.
+
+Los promedios calculados, aproximadamente 1,01–1,07 W, son resultados del escenario sintético, NO estimaciones validadas del consumo medio real. El flujo sintético puede omitir tráfico anterior a las pérdidas representadas en los agregados de hardware.
+
+Verificación y reproducción
+
+Se superaron la prueba C original h264d_packet_self_test y 432 comprobaciones de construcción, lectura y rechazo de CRC corrupto, con reconstrucción del payload. El tamaño de la estructura de agregado se verificó como 702 bytes. Las transiciones instrumentadas y originales del modelo resultaron idénticas en las 72 ventanas fijas. Los intervalos TX no se solapan y el airtime se recorta a cada intervalo de observación.
+
+La sensibilidad adicional utiliza 64 µs por registro SPI, correspondientes solo a la transferencia física. Produce mayor ocupación de cola Nordic al inyectar más rápido; no representa una medición de otra implementación real.
+
+Desde este directorio:
+  python3 memory_budget.py
+  python3 simulate_pipeline.py
+
+Se requiere Python 3.9+ y clang para las pruebas C. No se requieren placas ni toolchains ESP/Zephyr. Se incluyen los datos sintéticos y las fuentes mínimas. Regenerar synthetic_inputs.json requiere la carpeta original 05_calibration_horizons indicada en el script; la ejecución normal utiliza los datos incluidos.
+
+Aplicación al artículo
+
+Estos resultados permiten presentar un presupuesto parcial de memoria derivado del código y una simulación energética con hipótesis explícitas. Para obtener memoria total y picos del planificador se requieren su implementación embebida, el mapa de enlace y telemetría de heap/pilas. El firmware analizado implementa captura y transporte con perfiles fijos; no contiene el planificador CMDP embarcado. El consumo eléctrico real requiere mediciones sincronizadas o una caracterización completa de la placa.
+
+Fuentes
+
+Firmware: firmware_source/ y memory_budget_results.json.
+OV2710, tabla 8-3:
+https://datasheet.lcsc.com/datasheet/pdf/150dd16379e14e79a1cf4a66dac6cfbc.pdf?productCode=C114923
+ESP32-P4 original, tabla 5-7:
+https://documentation.espressif.com/esp32-p4-chip-revision-v1.3_datasheet_en.pdf
+Nordic DECT, corrientes:
+https://docs.nordicsemi.com/r/bundle/ps_nrf9151/page/_tmp/alta.nrf9151/autodita/application.current/parameters.id_current_dect_nr.html
+Nordic, condiciones:
+https://docs.nordicsemi.com/r/bundle/ps_nrf9151/page/chapters/current_consumption/doc/frontpage.html
+Nordic, duración PHY:
+https://nrfconnectdocs.nordicsemi.com/ncs/latest/nrfxlib/nrf_modem/doc/dectphy.html#transmission-length
+ETSI TS 103 636-3 V1.5.1, apartados 4.3, 4.4 y 5.1:
+https://www.etsi.org/deliver/etsi_ts/103600_103699/10363603/01.05.01_60/ts_10363603v010501p.pdf

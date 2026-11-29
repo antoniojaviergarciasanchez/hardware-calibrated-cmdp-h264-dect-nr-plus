@@ -1,0 +1,117 @@
+COMPARACIÓN DE LAS VARIANTES ESTÁNDAR Y DMA DEL TRANSMISOR
+25 de noviembre de 2026
+
+Resultado principal
+
+Las dos variantes comparten la captura, el codificador, el packetizer y los tamaños explícitos de los buffers. DMA_Enabled cambia tanto el transporte SPI como el perfil de vídeo predeterminado. Por tanto, comparar sus perfiles originales no aísla el efecto del DMA. El binario archivado se identifica como el proyecto estándar; no permite confirmar qué imagen estaba instalada durante cada ensayo del artículo.
+
+1. Diferencias verificadas en las fuentes
+
+Característica                           Estándar                  DMA_Enabled
+Captura del sensor                       1280×720 RAW10, 25 fps    Igual
+Resolución codificada                    1008×576                  Igual
+Tasa nominal codificada                  10 imágenes/s             Igual
+Tasa de bits predeterminada              200 kbit/s                300 kbit/s
+Longitud del GOP                         3 imágenes                5 imágenes
+SPI DMA                                  Desactivado               Automático
+Espera por transferencia                 Indefinida                500 ms
+Capacidad de cola del controlador SPI    1 transacción             2 transacciones
+Buffers SPI explícitos                   64 B TX + 64 B RX         Igual
+Pila de la tarea SPI                     4096 B                    Igual
+Cola de registros H264D                  2048 × 64 B               Igual
+Sincronización explícita de caché        No                        Antes de TX y después de RX
+Firmware de radio comparado              nrf9151_dect_video TX     El mismo
+Código de potencia Nordic               13 = 19 dBm               El mismo
+
+La comparación recursiva identifica cinco diferencias: CMakeLists.txt, README.md, main/camera_h264_stream.h, main/h264d_spi_transport.c y el manifiesto main/idf_component.yml, presente solo en la variante estándar. DMA reutiliza los componentes gestionados del proyecto estándar. Los hashes se conservan en variant_source_differences.json y se incluyen copias completas, sin cambios, de ambos árboles de firmware.
+
+La cola SPI de capacidad dos no implica que el código mantenga dos transferencias simultáneas. El bucle encola una transferencia e inmediatamente espera su resultado antes de preparar la siguiente. Ambas variantes siguen copiando y limpiando los buffers por registro. DMA añade operaciones de sincronización de caché. El código no demuestra una reducción cuantificada de tiempo de CPU ni de energía.
+
+La variante DMA incluye un timeout cuya recuperación merece revisión antes de usarla como sustitución de producción: si vence la espera por el resultado, el siguiente intento reutiliza el descriptor y los buffers sin recuperar primero la transferencia pendiente. Esta observación procede del análisis estático; no se ha observado un fallo en una placa. No se ha modificado el código.
+
+2. Memoria identificable
+
+En ambas variantes del ESP32-P4:
+• Tres buffers ISP: 3 × 1280 × 720 × 2 = 5 529 600 B.
+• Entrada del codificador: 1008 × 576 × 1,5 = 870 912 B.
+• Salida H.264 reservada: 870 912 B.
+• Buffer packet_scratch: 870 912 B.
+• Cola H264D: 2048 × 64 = 131 072 B.
+• Subtotal explícito en PSRAM: 8 273 408 B = 7,89013671875 MiB.
+• Buffers SPI internos: 128 B; pilas principal y SPI: 12 288 B.
+• Subtotal seleccionado de buffers y pilas: 8 285 824 B = 7,9019775390625 MiB.
+
+En el nRF9151 transmisor, común a ambos casos:
+• Cola: 128 estructuras de 702 B = 89 856 B = 87,75 KiB.
+• Agregado pendiente y buffers SPI: 702 + 128 B.
+• Buffers persistentes seleccionados: 90 686 B.
+• Pilas y heap configurados seleccionados: 24 576 B.
+• Subtotal seleccionado: 115 262 B = 112,560546875 KiB.
+
+Estos valores son reservas parciales derivadas del código, no medidas de memoria máxima total. Se excluyen estructuras internas del codificador, controladores, RTOS, módem, alineamiento y otras reservas del build. La variante DMA puede incorporar descriptores adicionales no cuantificados. Las memorias del ESP y del Nordic son independientes y no se suman como si fueran un único espacio. La ocupación de una cola no reduce su capacidad de RAM reservada.
+
+3. Carga de transmisión simulada con los perfiles predeterminados
+
+Se ha mantenido la misma calibración a₀ para ambos perfiles. El estándar utiliza (200 kbit/s, 10 imágenes/s, GOP 3, agregación 10); el perfil predeterminado DMA utiliza (300 kbit/s, 10 imágenes/s, GOP 5, agregación 10). Este último no es la configuración medida a₂, que utiliza (250 kbit/s, 11 imágenes/s, GOP 5, agregación 10).
+
+Las entradas sintéticas corresponden a las imágenes disponibles del modelo, no a una traza de todos los intentos de captura, codificación o transmisión del hardware. Se mantienen 492 imágenes en 60 s para la escena estática y 1458 en 180 s para la dinámica. Los bytes cambian según el perfil. La simulación utiliza el packetizer C original, 174 µs por registro SPI, agrupación de diez registros, timeout ideal de 10 ms, MCS 4 y transmisiones sin errores. No reproduce ciclos de CPU ni tiempos del codificador. Se representa un NAL por imagen y dos registros SPS/PPS por IDR; no se dispone de la traza NAL real. El residuo histórico del 2,8% no es una cota de error de esta simulación de recursos.
+
+Perfil / escena      Tiempo en TX   Potencia Nordic    Subtotal medio de tres componentes
+Estándar / estática      6,6056%       0,185292 W                  1,032192 W
+Estándar / dinámica     10,3500%       0,212724 W                  1,059624 W
+DMA / estática          8,3167%       0,197828 W                  1,044728 W
+DMA / dinámica         12,9650%       0,231882 W                  1,078782 W
+
+El subtotal suma referencias constantes de 0,441 W para la cámara y 0,4059 W para el ESP, más la referencia del Nordic ponderada por el tiempo simulado en TX y espera. Estos son resultados condicionales del escenario; no son consumos medidos ni predicciones validadas del consumo real del dron. La precisión decimal permite reproducir la aritmética, no expresa precisión experimental.
+
+Los picos de contenido de cola ESP/Nordic son, respectivamente: 5568/1404 B y 8768/2106 B para el estándar estático/dinámico; 8256/1404 B y 13056/2808 B para el perfil DMA estático/dinámico. No se producen descartes en los cuatro casos simulados bajo estas hipótesis. Esto no garantiza ausencia de descartes en hardware.
+
+El incremento del subtotal de potencia entre estos perfiles procede de la distinta carga codificada y de radio. No mide el coste ni el ahorro del DMA. Al mantener exactamente las mismas entradas y el mismo transporte ideal, el simulador produce los mismos resultados, porque no incorpora un término de coste de CPU/DMA. matched_input_check.json registra esta identidad del modelo, no un ensayo independiente de los dos firmwares.
+
+4. Escenario de actividad simultánea
+
+OV2710: 0,090 A × 3,3 V + (0,060 + 0,020) A × 1,8 V = 0,441 W.
+ESP32-P4: 0,123 A × 3,3 V = 0,4059 W.
+nRF9151 en TX a 19 dBm: 0,235 A × 3,7 V = 0,8695 W.
+Subtotal de referencia: 1,7164 W.
+
+Este valor no es un máximo garantizado del sistema cámara + placa ESP32-P4-EYE + Nordic. El consumo ESP usado es típico, el incremento MIPI de cámara no está especificado como máximo independiente y se asumen tensiones nominales. Faltan pérdidas de alimentación, circuitos auxiliares, contribuciones adicionales de flash/PSRAM, transitorios y el coste del planificador. Las referencias de Nordic corresponden a mínima latencia, 3,7 V y 25 °C: 235 mA en TX y 37 mA en espera. Los valores de RX no se aplican al escenario TX sin recepción programada.
+
+5. Identificación del binario archivado
+
+Archivo: esp32_p4_eye_h264_spi_app.bin
+Proyecto: esp32_p4_h264_spi
+Versión: f289f42-dirty
+Fecha de compilación: Jun 9 2026, 17:21:33
+ESP-IDF: v6.0.1
+Tamaño del archivo: 318 688 B; no equivale a RAM de ejecución.
+SHA-256: 2a19a8fdb7b7f51eea9d06a8e778481b67cdb45b53a8fca61199d9a5137cd4e6
+
+El descriptor esp_app_desc_t identifica el proyecto estándar; el CMake de la alternativa declara esp32_p4_h264_spi_dma. El marcador dirty indica un árbol con modificaciones al compilar. Estos datos no prueban que el binario coincida exactamente con las fuentes actuales ni que se usara en una grabación concreta. Se incluye una copia del binario para reproducir la lectura del descriptor.
+
+6. Reproducción y alcance para el artículo
+
+Desde el directorio de este paquete:
+  python3 memory_budget.py
+  python3 simulate_pipeline.py
+  python3 compare_variants.py
+
+Se requieren Python 3.9+ y clang. Los datos sintéticos se incluyen y permiten repetir los cálculos sin disponer del estudio original. Su regeneración requiere 05_calibration_horizons, cuya ruta está en simulate_pipeline.py. Se conservan los resultados del estudio previo de seis acciones/escenas en Informe_recursos_embebidos_ES.txt; la comparación nueva de cuatro casos se guarda por separado en variant_load_results.json.
+
+Las fuentes originales, el manuscrito y la carta permanecen sin cambios. El firmware analizado realiza captura y transporte con un perfil fijo; no contiene una implementación embebida del planificador H = 1/2/3. Las cifras de este informe sustentan una caracterización parcial de memoria y escenarios de carga/energía explícitos. No acreditan tiempo de ejecución, memoria total o energía del planificador en el dron.
+
+Fuentes verificables
+
+Código: firmware_source/esp32_p4_h264_spi, firmware_source/DMA_Enabled y firmware_source/nrf9151_dect_video. Las referencias a líneas y fórmulas de memoria están en memory_budget_results.json.
+ESP-IDF, propiedad y recuperación de transacciones SPI:
+https://docs.espressif.com/projects/esp-idf/en/v6.0.1/esp32p4/api-reference/peripherals/spi_slave.html
+OV2710, datasheet del fabricante, tabla 8-3:
+https://datasheet.lcsc.com/datasheet/pdf/150dd16379e14e79a1cf4a66dac6cfbc.pdf?productCode=C114923
+ESP32-P4 original, tabla 5-7:
+https://documentation.espressif.com/esp32-p4-chip-revision-v1.3_datasheet_en.pdf
+nRF9151, corrientes DECT NR+:
+https://docs.nordicsemi.com/r/bundle/ps_nrf9151/page/_tmp/alta.nrf9151/autodita/application.current/parameters.id_current_dect_nr.html
+Nordic, condiciones de referencia:
+https://docs.nordicsemi.com/r/bundle/ps_nrf9151/page/chapters/current_consumption/doc/frontpage.html
+Nordic, duración PHY:
+https://nrfconnectdocs.nordicsemi.com/ncs/latest/nrfxlib/nrf_modem/doc/dectphy.html#transmission-length

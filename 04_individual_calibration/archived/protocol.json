@@ -1,0 +1,44 @@
+{
+  "clock": "Previously disclosed fixed-action extension max(10,F) supports F11; no change during an individual trajectory.",
+  "date": "2026-11-24",
+  "equations": {
+    "Q0_s": "argmin sum_a [(Q0_s+6log2(c_a)-Q_hw)/Q_hw]^2",
+    "alpha_s": "argmin sum_a [(alpha_s*F_a-f_hw)/f_hw]^2, constrained0<alpha<=1",
+    "beta_s": "argmin sum_a [(beta_s*phi_a-B_hw)/B_hw]^2, beta>0",
+    "c_a": "(R/200)*sqrt(10/F)",
+    "g_a": "(1+2/G)/(1+2/3)",
+    "mu_s": "beta_s/alpha_s",
+    "offset": "After exact event simulation with offset0: max(0,sum_i[(L_hw-service_i)/L_hw^2]/sum_i[1/L_hw^2]).",
+    "phi_a": "(8/1000)*F*c_a*g_a"
+  },
+  "fitted_parameters": "7 shared-across-actions parameters: alpha_static/dynamic, nominal mean encoded size mu_static/dynamic, Q0_static/dynamic, one common nonnegative latency offset.",
+  "frozen_closures": {
+    "frame_rate_size_exponent": 0.5,
+    "freshness_limit_ms": 500.0,
+    "h4dx_delivery_ratio": 1.0,
+    "idr_to_p_size_ratio": 3.0,
+    "offered_h4dx_service_bps": 450000.0,
+    "parameter_sets_present": true,
+    "provenance": "Explicit unmeasured closure assumptions. Aggregate hardware targets do not identify these quantities.",
+    "quality_gain_db_per_bitrate_doubling": 6.0,
+    "within_class_size_cv": 0.0
+  },
+  "held_out": "All actions evaluated after every fit; only actions outside training subset are cross-configuration tests. Joint fit has no held-out actions.",
+  "historical_2_8": "Archived historical calibration outputs remain separate. a0 control here is current executable moment closure; not recreation of old model trajectory.",
+  "latency_observations": "a0 pooled latency once, compared to equal-scene average as in original calibration; a1/a2 per-scene latencies once each. Their pooled means not fitted separately.",
+  "method": "Separable aggregate moment calibration. Relative least squares with equal weights per normalized observation, not statistical inverse-variance weighting.",
+  "metrics": "signed model-minus-measurement; PSNR reported in dB. Relative PSNR normalization only retained for historical J arithmetic; max linear relative error also reported.",
+  "scope": "Not a global minimizer of the full discrete-event simulator. Moment equations approximate steady mean rates; final residuals come from actual 12-window event simulations including integer sizes, GOP boundary and pending frames.",
+  "source": "Latest explicit user-supplied corrected aggregates in current conversation; a0 archived hardware aggregates. No raw measurement files available.",
+  "training_sets": {
+    "a0_control": [
+      "a0"
+    ],
+    "a1_only": [
+      "a1"
+    ],
+    "a2_only": [
+      "a2"
+    ]
+  }
+}

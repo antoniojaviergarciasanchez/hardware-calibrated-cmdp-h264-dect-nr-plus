@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-24",
+  "source": "Explicit user instruction in current chat",
+  "previous_values_in_this_chat": {
+    "static_fps": 5.4,
+    "dynamic_fps": 5.2,
+    "dynamic_latency_ms": 497.0938
+  },
+  "replacement_values": {
+    "static_fps": 5.7,
+    "dynamic_fps": 5.6,
+    "dynamic_latency_ms": 487.1
+  },
+  "measurement_logs_modified": false,
+  "model_parameters_modified": false,
+  "note": "User-supplied corrections to aggregate observations; no new hardware acquisition performed."
+}

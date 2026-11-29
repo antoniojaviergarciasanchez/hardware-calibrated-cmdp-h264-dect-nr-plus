@@ -1,0 +1,15 @@
+time_s,encoded_bitrate_demand_kbps,fixed_queue_pressure,fixed_latency_ms,fixed_psnr_y_db,target_bitrate_kbps,target_fps,gop_images,aggregation_records,recovery_mode,schedule_latency_ms,schedule_psnr_y_db,provenance
+0,232,0.34,458,33.5,250,10,3,10,idr_gated,448,33.2,model_derived_epoch
+15,246,0.40,478,33.0,250,10,6,10,idr_gated,450,33.4,model_derived_epoch
+30,258,0.48,493,32.7,250,8,6,8,idr_gated,455,33.5,model_derived_epoch
+45,272,0.58,510,32.3,300,8,10,8,drop_old,462,33.1,model_derived_epoch
+60,248,0.42,474,33.1,250,10,6,10,idr_gated,446,33.4,model_derived_epoch
+75,252,0.47,486,32.9,250,8,6,8,idr_gated,451,33.3,model_derived_epoch
+90,266,0.55,501,32.6,300,8,10,8,drop_old,458,33.5,model_derived_epoch
+105,280,0.67,522,32.2,300,6,10,6,drop_old,469,33.1,model_derived_epoch
+120,245,0.44,482,33.0,250,10,6,10,idr_gated,444,33.5,model_derived_epoch
+135,256,0.50,492,32.8,250,8,6,8,idr_gated,449,33.4,model_derived_epoch
+150,262,0.57,506,32.5,250,8,6,8,drop_old,454,33.3,model_derived_epoch
+165,275,0.69,524,32.1,300,6,10,6,drop_old,466,33.0,model_derived_epoch
+180,249,0.46,489,33.0,250,8,6,8,idr_gated,450,33.5,model_derived_epoch
+

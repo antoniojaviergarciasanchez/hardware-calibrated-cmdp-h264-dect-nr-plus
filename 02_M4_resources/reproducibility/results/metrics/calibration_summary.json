@@ -1,0 +1,8 @@
+{
+  "hardware_scope": "scenario-level aggregate measurements",
+  "j_cal": 0.0021935087819062366,
+  "max_absolute_residual": 0.02839879154078543,
+  "max_absolute_residual_percent": 2.839879154078543,
+  "max_residual_metric": "bitrate_kbps",
+  "max_residual_scenario": "static"
+}

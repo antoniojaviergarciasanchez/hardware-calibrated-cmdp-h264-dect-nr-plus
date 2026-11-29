@@ -1,0 +1,32 @@
+[
+  {
+    "case": "a0_control_static_fixed",
+    "instrumented_and_original_transitions_identical": true,
+    "archived_video_metrics_reproduced": "not applicable to fixed-load generation"
+  },
+  {
+    "case": "a0_control_dynamic_fixed",
+    "instrumented_and_original_transitions_identical": true,
+    "archived_video_metrics_reproduced": "not applicable to fixed-load generation"
+  },
+  {
+    "case": "a1_only_static_fixed",
+    "instrumented_and_original_transitions_identical": true,
+    "archived_video_metrics_reproduced": "not applicable to fixed-load generation"
+  },
+  {
+    "case": "a1_only_dynamic_fixed",
+    "instrumented_and_original_transitions_identical": true,
+    "archived_video_metrics_reproduced": "not applicable to fixed-load generation"
+  },
+  {
+    "case": "a2_only_static_fixed",
+    "instrumented_and_original_transitions_identical": true,
+    "archived_video_metrics_reproduced": "not applicable to fixed-load generation"
+  },
+  {
+    "case": "a2_only_dynamic_fixed",
+    "instrumented_and_original_transitions_identical": true,
+    "archived_video_metrics_reproduced": "not applicable to fixed-load generation"
+  }
+]

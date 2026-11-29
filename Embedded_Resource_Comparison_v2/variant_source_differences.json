@@ -1,0 +1,27 @@
+[
+  {
+    "file": "CMakeLists.txt",
+    "standard_sha256": "35432a384f2ae7be3103053d921f7d5effb375b37be85eadda227d1e397b909f",
+    "dma_sha256": "ab2fff45d12c1d461ecf3d4f3a1c159d3a81117bce54eb0f6878ca7e3fb539d1"
+  },
+  {
+    "file": "README.md",
+    "standard_sha256": "9b8f13c3214b1685cce4d02e43602836e65a8ac08c451b5853f9aaf8350ec43e",
+    "dma_sha256": "478bd8a2966dbc7fe5c3a76bc0f4b5afbf0dd33477985f8a854abbb933911a90"
+  },
+  {
+    "file": "main/camera_h264_stream.h",
+    "standard_sha256": "d1c07ccf95544e6d072ba6e64632ae3effe7f3a8b12c79a8b531baa21779e799",
+    "dma_sha256": "810213271bf1b244063745e345491dc48deb9e96ae0306914b3c844838d94397"
+  },
+  {
+    "file": "main/h264d_spi_transport.c",
+    "standard_sha256": "8a54a0709e9e2387fc66bcc4be09e0e8f1d46efc16ea5e2390453c6707537373",
+    "dma_sha256": "12b3cb24bfdb50c2988121913070c023d610b496a2f03598e0d99eee0b85bdfd"
+  },
+  {
+    "file": "main/idf_component.yml",
+    "standard_sha256": "ea22ddff12173a108a8b279849de431ee596dfc6fe77caaa14bad66131cc5d5f",
+    "dma_sha256": null
+  }
+]

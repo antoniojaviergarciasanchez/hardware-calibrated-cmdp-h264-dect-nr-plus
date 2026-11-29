@@ -1,0 +1,73 @@
+{
+  "status": "pass",
+  "date": "2026-11-25",
+  "test_source": "tests/safety.c",
+  "test_source_sha256": "91c1e90b087438d2a0332eaea52fcd9044cf076d15780c3bb7ac260248704589",
+  "scope": "Native host software safety validation; not ESP32 timing, peak-memory, power, or deployment validation.",
+  "compiler": {
+    "path": "/usr/bin/cc",
+    "version": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+    "build_type": "Debug",
+    "target": "arm64 native macOS"
+  },
+  "checks": {
+    "allocator_failure_sweeps": {
+      "H2_injected_failpoints": 47,
+      "H3_injected_failpoints": 141,
+      "total_injected_failpoints": 188,
+      "all_failures_return_CMDP_NOMEM": true,
+      "caller_state_and_all_queue_bytes_unchanged": true,
+      "zero_live_tracked_allocations_after_each_call": true,
+      "unknown_or_duplicate_free_rejected": true,
+      "success_after_last_failpoint_matches_baseline_plan": true,
+      "fixture": "Three actions (200/150/250 kbit/s; other fields baseline), a0 static calibration, 1-second windows, valid populated input with one job in each of three queues."
+    },
+    "duplicate_action_ties": {
+      "horizons": [
+        1,
+        2,
+        3
+      ],
+      "first_index_at_every_depth": 0,
+      "complete_paths_checked": true
+    },
+    "horizon_truncation": "H3 with one or two remaining windows equals H1/H2 respectively, including path, score, evaluations and retained count.",
+    "invalid_inputs": "NULL arguments; empty/oversized catalogs; zero/nonfinite window; unsupported horizon/width; insufficient or zero enumeration budget; incomplete allocator; invalid discount/reward normalization/change weights; zero remaining windows.",
+    "status_distinction": [
+      "CMDP_INVALID",
+      "CMDP_NO_FEASIBLE",
+      "CMDP_NOMEM",
+      "CMDP_UNSUPPORTED"
+    ],
+    "cpu_fraction_before_feasibility": "With a 0.5 instantaneous limit, H2 accepts 12/36 and H3 rejects 36/36; zero limit also rejects positive-cost searches.",
+    "catalog_and_bounds": "Catalog size queries, insufficient-capacity no-write behavior, published 432/434 evaluation bounds, small catalog, invalid dimensions and arithmetic overflow.",
+    "state_free_idempotent": true
+  },
+  "native_build": {
+    "directory": "build-safety",
+    "core_compile_flags": "-g -std=gnu11 -arch arm64 -Wall -Wextra -Wpedantic -fno-fast-math -ffp-contract=off",
+    "test_compile_flags": "-g -std=gnu11 -arch arm64",
+    "ctest_passed": true,
+    "log": "validation/safety_native_ctest.log"
+  },
+  "sanitized_build": {
+    "directory": "build-safety-sanitized",
+    "core_compile_flags": "-fsanitize=address,undefined -fno-omit-frame-pointer -g -g -std=gnu11 -arch arm64 -Wall -Wextra -Wpedantic -fno-fast-math -ffp-contract=off",
+    "test_compile_flags": "-fsanitize=address,undefined -fno-omit-frame-pointer -g -g -std=gnu11 -arch arm64",
+    "link_flags": "-fsanitize=address,undefined",
+    "environment": {
+      "ASAN_OPTIONS": "detect_leaks=0:halt_on_error=1",
+      "UBSAN_OPTIONS": "halt_on_error=1"
+    },
+    "address_sanitizer_enabled": true,
+    "undefined_behavior_sanitizer_enabled": true,
+    "leak_sanitizer_enabled": false,
+    "custom_allocation_tracking_enabled": true,
+    "ctest_passed": true,
+    "log": "validation/safety_asan_ubsan_ctest.log"
+  },
+  "strict_test_source_syntax_check": {
+    "passed": true,
+    "flags": "clang -std=c11 -Wall -Wextra -Werror -pedantic -I include -fsyntax-only tests/safety.c"
+  }
+}

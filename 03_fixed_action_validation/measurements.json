@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-24",
+  "source": "Values explicitly supplied by user in this conversation, including definitive a2F11, latest measured bitrates, and explicit a1 corrections: static FPS5.7, dynamic FPS5.6, dynamic latency487.1 ms. Correction supplied by user; raw measurement logs not inspected. Another local a1 revision is not used.",
+  "actions": {
+    "a1": [
+      150,
+      7,
+      4,
+      10,
+      "idr_gated"
+    ],
+    "a2": [
+      250,
+      11,
+      5,
+      10,
+      "idr_gated"
+    ]
+  },
+  "measurements": {
+    "a1": {
+      "static": {
+        "decoded_fps": 5.7,
+        "psnr_y_db": 37.5,
+        "latency_ms": 425.7062,
+        "bitrate_kbps": 92
+      },
+      "dynamic": {
+        "decoded_fps": 5.6,
+        "psnr_y_db": 31.5,
+        "latency_ms": 487.1,
+        "bitrate_kbps": 148
+      }
+    },
+    "a2": {
+      "static": {
+        "decoded_fps": 9.1,
+        "psnr_y_db": 39.9,
+        "latency_ms": 453.2934,
+        "bitrate_kbps": 179
+      },
+      "dynamic": {
+        "decoded_fps": 9.0,
+        "psnr_y_db": 33.8,
+        "latency_ms": 529.3066,
+        "bitrate_kbps": 285
+      }
+    }
+  }
+}

@@ -1,0 +1,210 @@
+memory_budget.py
+{
+  "output": "/Users/antonio/Documents/Embedded_Variant_Comparison_2026-11-25/memory_budget_results.json",
+  "ESP_explicit_PSRAM_bytes": 8273408,
+  "ESP_selected_buffers_and_configured_stacks_bytes": 8285824,
+  "Nordic_selected_buffers_bytes": 90686,
+  "Nordic_selected_buffers_and_configured_stacks_heap_bytes": 115262,
+  "semantic_checks": "passed"
+}
+
+
+simulate_pipeline.py
+{
+  "cases": 6,
+  "packetizer_checks": {
+    "original_c_self_test_passed": true,
+    "packet_roundtrip_and_corruption_checks": 432,
+    "bundle_size_bytes": 702,
+    "compiler": "host clang; not a target firmware build"
+  },
+  "power": {
+    "OV2710_constructed_reference_W": 0.441,
+    "ESP32P4_highest_listed_typical_scenario_W": 0.4059,
+    "nRF9151_TX_reference_W": 0.8694999999999999,
+    "simultaneous_reference_subtotal_W": 1.7164000000000001,
+    "all_TX_energy_60s_J": 102.98400000000001,
+    "all_TX_energy_180s_J": 308.952,
+    "full_bundle_PHY_airtime_s": 0.0016666666666666668,
+    "continuous_full_bundle_train_duty": 0.7936507936507937,
+    "NOT_a_guaranteed_maximum": true,
+    "excludes": "regulator losses, additional board circuitry, external-memory activity beyond chip reference, target planner execution; sensor supply rails assumed"
+  },
+  "fixed_cases": [
+    {
+      "case": "a0_control_static_fixed",
+      "duration_s": 60.0,
+      "synthetic_frames": 492,
+      "encoded_load_bytes": 1241316,
+      "spi_packets": 23780,
+      "dect_bundles_including_tail": 2460,
+      "peak_esp_queued_records": 87,
+      "peak_esp_queue_data_bytes": 5568,
+      "peak_nrf_queued_bundles": 2,
+      "peak_nrf_queue_struct_bytes": 1404,
+      "frame_skips": 0,
+      "packet_drops": 0,
+      "radio_queue_drops": 0,
+      "tx_airtime_in_observation_s": 3.9633333333308074,
+      "tx_duty_fraction": 0.06605555555551346,
+      "nrf_reference_energy_J": 11.117537999998149,
+      "nrf_reference_average_W": 0.18529229999996916,
+      "three_component_reference_energy_J": 61.93153799999815,
+      "three_component_reference_average_W": 1.032192299999969,
+      "spi_record_time_assumption_us": 174.0,
+      "evidence": "synthetic source-informed simulation; not firmware execution or measured energy; no full-board or planner-power claim"
+    },
+    {
+      "case": "a0_control_dynamic_fixed",
+      "duration_s": 180.0,
+      "synthetic_frames": 1458,
+      "encoded_load_bytes": 5883516,
+      "spi_packets": 110322,
+      "dect_bundles_including_tail": 11664,
+      "peak_esp_queued_records": 137,
+      "peak_esp_queue_data_bytes": 8768,
+      "peak_nrf_queued_bundles": 3,
+      "peak_nrf_queue_struct_bytes": 2106,
+      "frame_skips": 0,
+      "packet_drops": 0,
+      "radio_queue_drops": 0,
+      "tx_airtime_in_observation_s": 18.62999999998877,
+      "tx_duty_fraction": 0.1034999999999376,
+      "nrf_reference_energy_J": 38.29033799999177,
+      "nrf_reference_average_W": 0.21272409999995429,
+      "three_component_reference_energy_J": 190.73233799999178,
+      "three_component_reference_average_W": 1.0596240999999544,
+      "spi_record_time_assumption_us": 174.0,
+      "evidence": "synthetic source-informed simulation; not firmware execution or measured energy; no full-board or planner-power claim"
+    },
+    {
+      "case": "a1_only_static_fixed",
+      "duration_s": 60.0,
+      "synthetic_frames": 342,
+      "encoded_load_bytes": 691330,
+      "spi_packets": 13022,
+      "dect_bundles_including_tail": 1456,
+      "peak_esp_queued_records": 77,
+      "peak_esp_queue_data_bytes": 4928,
+      "peak_nrf_queued_bundles": 2,
+      "peak_nrf_queue_struct_bytes": 1404,
+      "frame_skips": 0,
+      "packet_drops": 0,
+      "radio_queue_drops": 0,
+      "tx_airtime_in_observation_s": 2.230833333331931,
+      "tx_duty_fraction": 0.03718055555553219,
+      "nrf_reference_energy_J": 9.848308499998973,
+      "nrf_reference_average_W": 0.16413847499998288,
+      "three_component_reference_energy_J": 60.66230849999897,
+      "three_component_reference_average_W": 1.0110384749999828,
+      "spi_record_time_assumption_us": 174.0,
+      "evidence": "synthetic source-informed simulation; not firmware execution or measured energy; no full-board or planner-power claim"
+    },
+    {
+      "case": "a1_only_dynamic_fixed",
+      "duration_s": 180.0,
+      "synthetic_frames": 1008,
+      "encoded_load_bytes": 3329676,
+      "spi_packets": 62496,
+      "dect_bundles_including_tail": 7056,
+      "peak_esp_queued_records": 125,
+      "peak_esp_queue_data_bytes": 8000,
+      "peak_nrf_queued_bundles": 2,
+      "peak_nrf_queue_struct_bytes": 1404,
+      "frame_skips": 0,
+      "packet_drops": 0,
+      "radio_queue_drops": 0,
+      "tx_airtime_in_observation_s": 10.657499999992297,
+      "tx_duty_fraction": 0.059208333333290536,
+      "nrf_reference_energy_J": 32.449684499994355,
+      "nrf_reference_average_W": 0.18027602499996864,
+      "three_component_reference_energy_J": 184.89168449999437,
+      "three_component_reference_average_W": 1.0271760249999686,
+      "spi_record_time_assumption_us": 174.0,
+      "evidence": "synthetic source-informed simulation; not firmware execution or measured energy; no full-board or planner-power claim"
+    },
+    {
+      "case": "a2_only_static_fixed",
+      "duration_s": 60.0,
+      "synthetic_frames": 546,
+      "encoded_load_bytes": 1345206,
+      "spi_packets": 25388,
+      "dect_bundles_including_tail": 2844,
+      "peak_esp_queued_records": 100,
+      "peak_esp_queue_data_bytes": 6400,
+      "peak_nrf_queued_bundles": 2,
+      "peak_nrf_queue_struct_bytes": 1404,
+      "frame_skips": 0,
+      "packet_drops": 0,
+      "radio_queue_drops": 0,
+      "tx_airtime_in_observation_s": 4.285833333330554,
+      "tx_duty_fraction": 0.07143055555550923,
+      "nrf_reference_energy_J": 11.353801499997964,
+      "nrf_reference_average_W": 0.18923002499996605,
+      "three_component_reference_energy_J": 62.167801499997964,
+      "three_component_reference_average_W": 1.036130024999966,
+      "spi_record_time_assumption_us": 174.0,
+      "evidence": "synthetic source-informed simulation; not firmware execution or measured energy; no full-board or planner-power claim"
+    },
+    {
+      "case": "a2_only_dynamic_fixed",
+      "duration_s": 180.0,
+      "synthetic_frames": 1620,
+      "encoded_load_bytes": 6411960,
+      "spi_packets": 120528,
+      "dect_bundles_including_tail": 12960,
+      "peak_esp_queued_records": 160,
+      "peak_esp_queue_data_bytes": 10240,
+      "peak_nrf_queued_bundles": 3,
+      "peak_nrf_queue_struct_bytes": 2106,
+      "frame_skips": 0,
+      "packet_drops": 0,
+      "radio_queue_drops": 0,
+      "tx_airtime_in_observation_s": 20.249999999988706,
+      "tx_duty_fraction": 0.11249999999993726,
+      "nrf_reference_energy_J": 39.477149999991724,
+      "nrf_reference_average_W": 0.21931749999995404,
+      "three_component_reference_energy_J": 191.91914999999173,
+      "three_component_reference_average_W": 1.066217499999954,
+      "spi_record_time_assumption_us": 174.0,
+      "evidence": "synthetic source-informed simulation; not firmware execution or measured energy; no full-board or planner-power claim"
+    }
+  ]
+}
+
+
+compare_variants.py
+[
+  {
+    "case": "standard_defaults_static",
+    "tx_duty_fraction": 0.06605555555551346,
+    "nrf_reference_average_W": 0.18529229999996916,
+    "three_component_reference_average_W": 1.032192299999969,
+    "peak_esp_queue_data_bytes": 5568,
+    "peak_nrf_queue_struct_bytes": 1404
+  },
+  {
+    "case": "standard_defaults_dynamic",
+    "tx_duty_fraction": 0.1034999999999376,
+    "nrf_reference_average_W": 0.21272409999995429,
+    "three_component_reference_average_W": 1.0596240999999544,
+    "peak_esp_queue_data_bytes": 8768,
+    "peak_nrf_queue_struct_bytes": 2106
+  },
+  {
+    "case": "dma_defaults_static",
+    "tx_duty_fraction": 0.08316666666661318,
+    "nrf_reference_average_W": 0.1978278999999608,
+    "three_component_reference_average_W": 1.044727899999961,
+    "peak_esp_queue_data_bytes": 8256,
+    "peak_nrf_queue_struct_bytes": 1404
+  },
+  {
+    "case": "dma_defaults_dynamic",
+    "tx_duty_fraction": 0.12965046296288332,
+    "nrf_reference_average_W": 0.23188192916660835,
+    "three_component_reference_average_W": 1.0787819291666083,
+    "peak_esp_queue_data_bytes": 13056,
+    "peak_nrf_queue_struct_bytes": 2808
+  }
+]

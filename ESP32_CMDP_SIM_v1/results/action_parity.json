@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-25T23:05:39.255017+00:00",
+  "status": "pass",
+  "calibration": "a0_control",
+  "catalog_size": 432,
+  "expected_cases": 6,
+  "expected_decisions": 72,
+  "compared_decisions": 72,
+  "absolute_tolerance": 1e-06,
+  "relative_tolerance": 0,
+  "scope": "Applied actions, evaluation counts, decoded frames, video metrics and run summaries only",
+  "excluded": [
+    "Unapplied planned paths",
+    "Timing accuracy",
+    "CPU-use accuracy",
+    "Energy accuracy",
+    "Physical camera or radio measurements"
+  ],
+  "reference_sha256": {
+    "reference/results/a0_control_catalog432/decisions.csv": "7d678c3d0f31df8312e49ab587355665d1b9137555a5083554d2d1ef0067a998",
+    "reference/results/a0_control_catalog432/trajectories.csv": "be506e99207eaa8840f807c70e00962d01d853e40fe033affeed96266b048d70",
+    "reference/results/a0_control_catalog432/summary.csv": "4b720f7b20cf279f25cf83b7792ab4ad5f2bf8d44976033a910f0ab31f857ad6",
+    "reference/catalog_434.json": "7477d533731df84804bf2b59e6ed65f6bf57779f8c577fb9d5a3d816886f067d"
+  },
+  "cases": [
+    {
+      "scene": "static",
+      "horizon": 1,
+      "serial_file": "/Users/antonio/Documents/ESP32_CMDP_SIM_v1/logs/static_H1_serial.txt",
+      "status": "pass",
+      "decision_count": 12,
+      "compared_decisions": 12,
+      "differences": [],
+      "pending_reasons": [],
+      "max_absolute_differences": {
+        "frames_s": 3.33333360913457e-10,
+        "bitrate_kbps": 3.333298081997782e-10,
+        "estimated_psnr_y_db": 2.6785329509948497e-10,
+        "mean_model_latency_ms": 4.986873136658687e-10
+      },
+      "serial_sha256": "9356100f6873c5146228aa267f398828cf2c0b610ceb57da5ec3e74ed2e4bb0b"
+    },
+    {
+      "scene": "static",
+      "horizon": 2,
+      "serial_file": "/Users/antonio/Documents/ESP32_CMDP_SIM_v1/logs/static_H2_serial.txt",
+      "status": "pass",
+      "decision_count": 12,
+      "compared_decisions": 12,
+      "differences": [],
+      "pending_reasons": [],
+      "max_absolute_differences": {
+        "frames_s": 0.0,
+        "bitrate_kbps": 3.333298081997782e-10,
+        "estimated_psnr_y_db": 2.397939624643186e-10,
+        "mean_model_latency_ms": 4.163780431554187e-10
+      },
+      "serial_sha256": "7f132183d0c936a27f1e3d1d9a3cb051d4c6ef43006fa3c112ed993d1ee99941"
+    },
+    {
+      "scene": "static",
+      "horizon": 3,
+      "serial_file": "/Users/antonio/Documents/ESP32_CMDP_SIM_v1/logs/static_H3_serial.txt",
+      "status": "pass",
+      "decision_count": 12,
+      "compared_decisions": 12,
+      "differences": [],
+      "pending_reasons": [],
+      "max_absolute_differences": {
+        "frames_s": 0.0,
+        "bitrate_kbps": 3.333298081997782e-10,
+        "estimated_psnr_y_db": 2.397939624643186e-10,
+        "mean_model_latency_ms": 3.7141489883651957e-10
+      },
+      "serial_sha256": "7aa65d088471b28ac6c5ff8e055b4f1880dd7cace41a9781745f7ea32ee6a999"
+    },
+    {
+      "scene": "dynamic",
+      "horizon": 1,
+      "serial_file": "/Users/antonio/Documents/ESP32_CMDP_SIM_v1/logs/dynamic_H1_serial.txt",
+      "status": "pass",
+      "decision_count": 12,
+      "compared_decisions": 12,
+      "differences": [],
+      "pending_reasons": [],
+      "max_absolute_differences": {
+        "frames_s": 3.33333360913457e-10,
+        "bitrate_kbps": 4.4445869207265787e-10,
+        "estimated_psnr_y_db": 3.3785596542657004e-10,
+        "mean_model_latency_ms": 4.825437827093992e-10
+      },
+      "serial_sha256": "643b00f96af6fa0b30f77aa5a6be70c2fac9fc5e5462d9614babbc87d0d4667a"
+    },
+    {
+      "scene": "dynamic",
+      "horizon": 2,
+      "serial_file": "/Users/antonio/Documents/ESP32_CMDP_SIM_v1/logs/dynamic_H2_serial.txt",
+      "status": "pass",
+      "decision_count": 12,
+      "compared_decisions": 12,
+      "differences": [],
+      "pending_reasons": [],
+      "max_absolute_differences": {
+        "frames_s": 3.33333360913457e-10,
+        "bitrate_kbps": 4.4445869207265787e-10,
+        "estimated_psnr_y_db": 3.857749675262312e-10,
+        "mean_model_latency_ms": 3.8903635868337005e-10
+      },
+      "serial_sha256": "2aa8a2de55b58193e2d71a74e21b072adf9ec6ee8c1598fb05787bd3cbdf6b74"
+    },
+    {
+      "scene": "dynamic",
+      "horizon": 3,
+      "serial_file": "/Users/antonio/Documents/ESP32_CMDP_SIM_v1/logs/dynamic_H3_serial.txt",
+      "status": "pass",
+      "decision_count": 12,
+      "compared_decisions": 12,
+      "differences": [],
+      "pending_reasons": [],
+      "max_absolute_differences": {
+        "frames_s": 3.33333360913457e-10,
+        "bitrate_kbps": 3.333298081997782e-10,
+        "estimated_psnr_y_db": 3.8834002680232516e-10,
+        "mean_model_latency_ms": 4.2808778744074516e-10
+      },
+      "serial_sha256": "87852a4e5fba5c3632c7f1b6d90224e87cfc8285700bf6121f16ffc188be4773"
+    }
+  ]
+}

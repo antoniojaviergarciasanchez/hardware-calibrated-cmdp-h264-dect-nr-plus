@@ -1,0 +1,23 @@
+Start testing: Nov 25 23:38 CET
+----------------------------------------------------------
+1/1 Testing: ownership_allocation_and_errors
+1/1 Test: ownership_allocation_and_errors
+Command: "/Users/antonio/Documents/ESP32_CMDP_C_v1/build-safety/cmdp_safety"
+Directory: /Users/antonio/Documents/ESP32_CMDP_C_v1/build-safety
+"ownership_allocation_and_errors" start time: Nov 25 23:38 CET
+Output:
+----------------------------------------------------------
+H2 allocation sweep: 47 failpoints, input unchanged, no leaks; native tracked peak 12256 bytes
+H3 allocation sweep: 141 failpoints, input unchanged, no leaks; native tracked peak 16416 bytes
+Duplicate-action ties: lexicographic path 0/0/0; truncation matches H1/H2
+Invalid/budget, NO_FEASIBLE, NOMEM, and UNSUPPORTED status checks passed
+All native safety tests passed
+<end of output>
+Test time =   0.16 sec
+----------------------------------------------------------
+Test Passed.
+"ownership_allocation_and_errors" end time: Nov 25 23:38 CET
+"ownership_allocation_and_errors" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 25 23:38 CET

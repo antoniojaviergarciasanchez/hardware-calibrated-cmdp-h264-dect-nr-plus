@@ -1,0 +1,85 @@
+{
+  "status": "pass",
+  "cases": [
+    {
+      "scene": "static",
+      "horizon": 1,
+      "windows": 12,
+      "states_and_outcomes_identical_with_and_without_trace": true,
+      "window_outcomes_match_archived_csv": true,
+      "summary_matches_archived_csv": true,
+      "all_generated_jobs_decoded": true,
+      "jobs": 311
+    },
+    {
+      "scene": "static",
+      "horizon": 2,
+      "windows": 12,
+      "states_and_outcomes_identical_with_and_without_trace": true,
+      "window_outcomes_match_archived_csv": true,
+      "summary_matches_archived_csv": true,
+      "all_generated_jobs_decoded": true,
+      "jobs": 369
+    },
+    {
+      "scene": "static",
+      "horizon": 3,
+      "windows": 12,
+      "states_and_outcomes_identical_with_and_without_trace": true,
+      "window_outcomes_match_archived_csv": true,
+      "summary_matches_archived_csv": true,
+      "all_generated_jobs_decoded": true,
+      "jobs": 369
+    },
+    {
+      "scene": "dynamic",
+      "horizon": 1,
+      "windows": 12,
+      "states_and_outcomes_identical_with_and_without_trace": true,
+      "window_outcomes_match_archived_csv": true,
+      "summary_matches_archived_csv": true,
+      "all_generated_jobs_decoded": true,
+      "jobs": 1263
+    },
+    {
+      "scene": "dynamic",
+      "horizon": 2,
+      "windows": 12,
+      "states_and_outcomes_identical_with_and_without_trace": true,
+      "window_outcomes_match_archived_csv": true,
+      "summary_matches_archived_csv": true,
+      "all_generated_jobs_decoded": true,
+      "jobs": 1093
+    },
+    {
+      "scene": "dynamic",
+      "horizon": 3,
+      "windows": 12,
+      "states_and_outcomes_identical_with_and_without_trace": true,
+      "window_outcomes_match_archived_csv": true,
+      "summary_matches_archived_csv": true,
+      "all_generated_jobs_decoded": true,
+      "jobs": 1190
+    }
+  ],
+  "transitions_replayed": 72,
+  "instrumented_and_plain_transition_calls": 144,
+  "source_files_modified": false,
+  "planner_executed": false,
+  "float_absolute_tolerance": 1e-08,
+  "maximum_absolute_csv_difference": 2.2737367544323206e-13,
+  "reference_sha256": {
+    "reproducibility/configs/paper_config.json": "8375679c14de8f02c3f7c98c1c3bba7f77cd08f3bb42fdbc1116f8f7c688345e",
+    "inputs/resolved_design.json": "8ce3d944bd6bd9ad8cd918fc93436640a09fba89511cbd64804193e75a7a49f1",
+    "reproducibility/data/hardware/aggregate_measurements.csv": "fe7f1bc5e6dc06d7ff40eae4ac7e60ae03d374ca4ef0fe6ff72e4d7d21b78363",
+    "catalog_434.json": "7477d533731df84804bf2b59e6ed65f6bf57779f8c577fb9d5a3d816886f067d",
+    "results/a0_control_catalog432/trajectories.csv": "be506e99207eaa8840f807c70e00962d01d853e40fe033affeed96266b048d70",
+    "results/a0_control_catalog432/decisions.csv": "7d678c3d0f31df8312e49ab587355665d1b9137555a5083554d2d1ef0067a998",
+    "results/a0_control_catalog432/summary.csv": "4b720f7b20cf279f25cf83b7792ab4ad5f2bf8d44976033a910f0ab31f857ad6",
+    "reproducibility/src/dect_cmdp/reference_dynamics_fixed_extension.py": "e0799c2547dca6dc672ac7534441d4a62e4a59114722aa94245133ff047cd76b",
+    "reproducibility/src/dect_cmdp/model.py": "9420cd9a807fc1ab4993eb1c3fefd6311394d843e8d490b9524a24c5e3be5dea",
+    "reproducibility/src/dect_cmdp/reference_reward.py": "4a97ba9008639d44f14ee51052f44cc937dc336ad5e11dfa65bc889d7d3142b6"
+  },
+  "scope": "Reproduction of archived selected-action transitions and synthetic image arrivals; no new hardware observations",
+  "synthetic_inputs_sha256": "878c5b0a0f56aca4012c4c0be8c3c3042348363745871a3fb206722bfa356bac"
+}

@@ -1,0 +1,86 @@
+ESP32-P4: EJECUCIÓN VIRTUAL DE LOS PLANIFICADORES H = 1, 2 Y 3
+
+Se compiló el código C con ESP-IDF v6.1-dev-2938-g12f36a021f y GCC 15.2.0
+para ESP32-P4, manteniendo la compatibilidad de revisión 1.0–1.99 del proyecto
+estándar archivado. Se ejecutó el firmware en esp-emu 1.2.0, con ROM rev0 y
+eFuse virtual de revisión 1.0, CPU configurada a 360 MHz y 32 MiB de PSRAM
+emulada con configuración de 200 MHz. No se programó una placa física.
+
+Los valores temporales pertenecen al reloj virtual del emulador. No constituyen
+una predicción temporal calibrada del chip real ni mediciones en el dron. El
+emulador no aporta aquí un modelo eléctrico validado ni una garantía documentada
+de reproducción de los costes físicos de instrucciones, cachés y memoria.
+
+PROTOCOLO
+Calibración a0 fija; catálogo de 432 acciones; anchura de búsqueda ocho;
+H1 exacto para la recompensa inmediata; H2/H3 aproximados. Cada combinación
+escena/horizonte tuvo un arranque virtual independiente y doce decisiones.
+Las ventanas del modelo son de 5 s en estático y 15 s en dinámico. El horizonte
+se trunca al final y solo se aplica la primera acción. Se conservaron sin
+cambios las fuentes C del modelo, los planificadores y las calibraciones.
+El campo cpu_cost del modelo conserva su presupuesto normalizado de candidatas;
+la contabilización CPU de este informe procede de contadores de la tarea.
+
+Las estadísticas describen doce decisiones en una ejecución por caso. Los
+extremos no son extremos entre repeticiones; el p95 es descriptivo de esas doce
+llamadas. Las seis instancias se ejecutaron en paralelo en el ordenador; su
+duración de anfitrión se guarda solo como diagnóstico y no se usa en las tablas.
+
+RESULTADOS POR DECISIÓN (tiempos virtuales)
+Escena	H	Tiempo mediano (ms)	CPU mediana (ms)	CPU0 durante llamadas (%)	E chip de referencia (J)
+Estática	1	703,537	697,615	98,89	0,213594
+Estática	2	6340,972	6266,643	98,82	1,925119
+Estática	3	11953,573	11816,023	98,83	3,629105
+Dinámica	1	2037,334	2020,698	99,08	0,618535
+Dinámica	2	18347,905	18187,092	99,10	5,570424
+Dinámica	3	34625,348	34321,216	99,10	10,512256
+
+Tiempo mediano: esp_timer_get_time() alrededor de la llamada al planificador,
+incluyendo instrumentación de memoria y cesiones cooperativas. El avance del
+estado del modelo y la escritura de registros quedan fuera de esa llamada.
+
+CPU mediana: tiempo que FreeRTOS atribuye a la tarea del planificador en una
+ventana ligeramente más amplia para forzar y leer su contabilización. Se
+excluye el tiempo bloqueado; se incluye la sobrecarga de lectura y las
+interrupciones atribuidas mientras la tarea es la actual. La tarea está fijada
+al núcleo 0. CPU0 (%) = 100 × suma de tiempos de tarea / suma de ventanas
+instrumentadas. No es utilización media sobre toda la escena ni del conjunto
+de ambos núcleos. No se resta una línea base ni se recortan los porcentajes.
+
+ENERGÍA CONDICIONADA
+La columna principal usa E_ref = 0,3036 W × tiempo virtual en segundos.
+0,3036 W corresponde al escenario declarado de 3,3 V × 92 mA: la tabla 5-7
+del datasheet de ESP32-P4 revisión v1.3 enumera 92 mA típicos a 360 MHz para
+CoreMark en un núcleo, el otro inactivo y todos los relojes periféricos
+habilitados. Es una carga de referencia del fabricante, distinta de este
+planificador. El voltaje de 3,3 V es una hipótesis de conversión, no una
+condición de medición explícita de esa sección del documento.
+
+Se conservan por separado escenarios de 0,2310 y 0,4059 W. No son un intervalo
+de confianza ni límites del consumo. Las estimaciones asignan energía al chip
+durante cada llamada, sin aislar la CPU ni incluir placa completa, cámara,
+módem o reguladores. Los accesos a flash/PSRAM pueden aumentar el consumo.
+Sin validar el tiempo virtual y el modelo de potencia en hardware, estos
+julios no son una estimación calibrada de energía física. Véase POWER_REFERENCE.md.
+
+DATOS COMPLETOS
+summary.csv / summary.json: mediana, mínimo, máximo, p95, tiempo de CPU,
+porcentajes, memoria solicitada y tres escenarios energéticos.
+decisions.csv: las 72 llamadas individuales.
+action_parity.json: comprobación de acciones aplicadas, recuentos y resultados
+de vídeo frente a los archivos de la referencia; no valida precisión temporal.
+logs/*_serial.txt: salidas directas del firmware emulado, con contadores absolutos.
+execution_manifest.json: comandos, versiones y sumas de comprobación.
+
+La columna de demanda equivalente con periodos de 5/15 s en el CSV es una
+razón de referencia que supone una llamada por ventana. No establece el
+cumplimiento físico de plazos del sistema de comunicaciones.
+
+FUENTES
+https://github.com/espressif/esp-emulator/releases/tag/v1.2.0
+https://github.com/espressif/esp-emulator/blob/main/docs/guides/CLI.md
+https://github.com/espressif/esp-emulator/blob/main/docs/guides/HOST-INTERFACES.md
+https://documentation.espressif.com/esp32-p4-chip-revision-v1.3_datasheet_en.pdf
+
+Los archivos originales del manuscrito, las cartas y ESP32_CMDP_C_v1 no se
+han modificado. El informe describe únicamente el banco de pruebas virtual.

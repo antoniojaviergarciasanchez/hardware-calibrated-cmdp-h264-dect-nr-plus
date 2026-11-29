@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "target": "esp32p4",
+  "idf": "v6.1-dev-2938-g12f36a021f",
+  "silicon_target_range": [
+    "100",
+    "199"
+  ],
+  "compiler": "/Users/antonio/Documents/ESP32_CMDP_C_v1/.idf-tools/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/riscv32-esp-elf-gcc",
+  "source_sha256": {
+    "src/cmdp_calibrations.c": "8bccaa49793043b2d67f1dadfa65db47a48c77e4de7d3507046fd85be4755de4",
+    "src/cmdp_config.c": "455925974d64fa1a11132f35d449ac71a5eab1ba13d08a36119e2827679d2e07",
+    "src/cmdp_planner.c": "be2be58b160533920b0c1b7e99b846f19c91bf4feabe14c4ee928687e00e4189",
+    "src/cmdp_transition.c": "c17da986f19c8909d43ad190b5058e0557a8357c63473a3d593ba32d2b45b48d",
+    "include/cmdp.h": "176d928b04f8b89f8f234651d615c1cb83b3266c9f30fb46aefe94a671eb2f17",
+    "examples/esp_idf/main/benchmark_main.c": "2bebaa2b62db3f7a1c0ae70c67a68b03af3ef1c4cbfd3e0b253c787a3c427e16",
+    "examples/esp_idf/sdkconfig.defaults": "fc600a12a5b67f4bfa202b56374c1df993ad5a469532eefa9e0ddf14acc061a7"
+  },
+  "core_sources_unchanged_from_v1": true,
+  "runtime_cpu_counter": "64-bit ESP timer; main task pinned CPU0; forced scheduler accounting boundaries",
+  "source_model": "a0 calibration; 432 actions; beam8; H1/2/3; 12windows; no parameter fitting",
+  "physical_board_connected_or_flashed": false
+}

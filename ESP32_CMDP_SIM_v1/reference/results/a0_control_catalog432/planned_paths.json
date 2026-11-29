@@ -1,0 +1,1602 @@
+[
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 6,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 1
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 6,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 2
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 6,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 3
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 6,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 4
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 5
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 6
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 7
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 8
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 9
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 10
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 11
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 12
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 1
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 2
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 3
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 4
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 5
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 6
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 7
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 8
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 6,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 9
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 10
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 11
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 10,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 12
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 1
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 2
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 3
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 4
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 5
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 6
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 7
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 6,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 8
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 9
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 250,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 10
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 11
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 300,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "static",
+    "window": 12
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 1
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 2
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 150,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 3
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 4
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 10,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 5
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 10,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 6
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 7
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 10,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 8
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 10,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 9
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 10,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 10
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 11
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 1,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 12
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 1
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 150,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 2
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 150,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 3
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 150,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 4
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 5
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 10,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 6
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 150,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 7
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 150,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 8
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 9
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 10,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 10
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 10,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 11
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 2,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 12
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 150,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 1
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 150,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 2
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 150,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 10,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 3
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 150,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 4
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 10,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 5
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 150,
+        "frame_rate_fps": 6,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 6
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 10,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 10,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 7
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 10,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 10,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 8
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 10,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 9
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 10
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      },
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 11
+  },
+  {
+    "calibration": "a0_control",
+    "catalog_size": 432,
+    "horizon": 3,
+    "path": [
+      {
+        "aggregation_records": 8,
+        "bitrate_kbps": 200,
+        "frame_rate_fps": 8,
+        "gop_images": 10,
+        "recovery_mode": "idr_gated"
+      }
+    ],
+    "scenario": "dynamic",
+    "window": 12
+  }
+]

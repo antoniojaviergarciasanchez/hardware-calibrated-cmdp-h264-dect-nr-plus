@@ -1,0 +1,16 @@
+{
+  "fresh_directory_replay": true,
+  "scripts": [
+    "memory_budget.py",
+    "simulate_pipeline.py",
+    "compare_variants.py"
+  ],
+  "identical_outputs": [
+    "pipeline_results.json",
+    "variant_load_results.json",
+    "variant_source_differences.json",
+    "archived_binary_descriptor.json",
+    "matched_input_check.json"
+  ],
+  "scope": "Reproduces calculations and source audit; not a firmware execution benchmark."
+}

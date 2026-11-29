@@ -1,0 +1,24 @@
+{
+  "a1": {
+    "max_absolute_relative_residual_percent": 1.8831162591207835,
+    "worst_metric": "latency_ms",
+    "worst_scenario": "dynamic",
+    "max_bitrate_relative_error_percent": 1.4799999999999953,
+    "sum_squared_relative_residuals": 0.0007697975868875423,
+    "number_of_scene_metric_comparisons": 8
+  },
+  "a2": {
+    "max_absolute_relative_residual_percent": 1.5883798882681541,
+    "worst_metric": "bitrate_kbps",
+    "worst_scenario": "static",
+    "max_bitrate_relative_error_percent": 1.5883798882681541,
+    "sum_squared_relative_residuals": 0.0006726253245576376,
+    "number_of_scene_metric_comparisons": 8
+  },
+  "overall_max_percent": 1.8831162591207835,
+  "scope": "Off-calibration validation: predictions and calibration parameters unchanged. Max relative residual uses all four metrics and both scenes; percentage PSNR is only the historical arithmetic convention; report PSNR primarily in dB. No pooled latency duplicated.",
+  "source_prediction_sha256": {
+    "model_summary.csv": "20eb22770b828ca445a4ab0f2a3f69ed4689912b0bf61815d41a52b956cdad3a",
+    "a2_definitiva_R250_F11_G5/predictions.csv": "aa8e27a8b710b6a7f80c9a422794f139412ec920019e5acf28017472b3994073"
+  }
+}

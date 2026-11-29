@@ -1,0 +1,26 @@
+{
+  "beam_width": 8,
+  "common_candidate_budget": 7344,
+  "constraints": "Same 500-ms latency, 0.75 queue and decodability tests; common enlarged enumeration budget, not measured CPU time",
+  "cpu": "Apple M4",
+  "discount": 0.95,
+  "forecast": "Persistence of the same calibrated scene/service parameters; no future event samples or execution losses are read",
+  "hardware_validation": "Only a0 has hardware aggregates; no off-action prediction error is measured",
+  "horizon_boundary": "Truncated to the remaining transition windows",
+  "horizons": [
+    1
+  ],
+  "input_sha256": {
+    "configs/paper_config.json": "8375679c14de8f02c3f7c98c1c3bba7f77cd08f3bb42fdbc1116f8f7c688345e",
+    "data/hardware/aggregate_measurements.csv": "fe7f1bc5e6dc06d7ff40eae4ac7e60ae03d374ca4ef0fe6ff72e4d7d21b78363",
+    "results/documented_reference_v2/resolved_design.json": "8ce3d944bd6bd9ad8cd918fc93436640a09fba89511cbd64804193e75a7a49f1",
+    "scripts/run_reviewer2_comparisons.py": "c37e9d923138c1789fe463b0e0078f24d3bfb148fb2f2e12315b45dc7da89cae",
+    "src/dect_cmdp/bounded_planning.py": "f085e8514c266413f420d96cecbeed8e9f0fffff599f8658e46d3aed5d16fe55",
+    "src/dect_cmdp/reference_dynamics.py": "08eb1c19aafe93cfb5def0d2ccf590892a90538304003c99d6ea97b516775a76",
+    "src/dect_cmdp/reference_reward.py": "4a97ba9008639d44f14ee51052f44cc937dc336ad5e11dfa65bc889d7d3142b6"
+  },
+  "platform": "macOS-15.5-arm64-arm-64bit",
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "scope": "H=1 is exact immediate-reward selection; H=2/3 are beam-limited, not exhaustive optima",
+  "timing": "One sequential local run; median/p95/max across 12 decisions, not independent timing repetitions or drone measurements"
+}

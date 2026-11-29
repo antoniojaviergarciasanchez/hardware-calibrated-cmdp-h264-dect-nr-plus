@@ -1,0 +1,12 @@
+{
+  "closure_assumptions_identical_all_runs": true,
+  "no_model_equations_changed": true,
+  "original_a0_parameter_calibration_recovered": true,
+  "shared_scene_params_across_actions": true,
+  "source_sha256": {
+    "configs/paper_config.json": "8375679c14de8f02c3f7c98c1c3bba7f77cd08f3bb42fdbc1116f8f7c688345e",
+    "results/documented_reference_v2/resolved_design.json": "8ce3d944bd6bd9ad8cd918fc93436640a09fba89511cbd64804193e75a7a49f1",
+    "src/dect_cmdp/reference_dynamics_fixed_extension.py": "e0799c2547dca6dc672ac7534441d4a62e4a59114722aa94245133ff047cd76b"
+  },
+  "training_subset_only_used_for_each_fit": true
+}

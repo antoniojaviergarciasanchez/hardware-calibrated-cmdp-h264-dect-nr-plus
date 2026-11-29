@@ -1,0 +1,26 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "camera_h264_stream.c"
+        "camera_probe.c"
+        "h264d_packet.c"
+        "h264d_spi_transport.c"
+    INCLUDE_DIRS
+        "."
+    PRIV_REQUIRES
+        esp_common
+        esp_driver_cam
+        esp_driver_gpio
+        esp_driver_i2c
+        esp_driver_isp
+        esp_driver_spi
+        esp_hw_support
+        esp_mm
+        esp_timer
+        espressif__esp_cam_sensor
+        espressif__esp_h264
+        espressif__esp_sccb_intf
+        freertos
+        heap
+        log
+)

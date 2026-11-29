@@ -1,0 +1,95 @@
+{
+  "scene": "dynamic",
+  "horizon": 3,
+  "runs": 1,
+  "decisions": [
+    {
+      "window": 1,
+      "before_energy_nj": 132768809,
+      "after_energy_nj": 36034871985,
+      "estimated_cpu_energy_J": 35.902103176,
+      "planner_wall_s": 5.629419083008543
+    },
+    {
+      "window": 2,
+      "before_energy_nj": 36040041790,
+      "after_energy_nj": 72054253202,
+      "estimated_cpu_energy_J": 36.014211412,
+      "planner_wall_s": 5.647625332989264
+    },
+    {
+      "window": 3,
+      "before_energy_nj": 72059940968,
+      "after_energy_nj": 108201682670,
+      "estimated_cpu_energy_J": 36.141741702,
+      "planner_wall_s": 5.668371959007345
+    },
+    {
+      "window": 4,
+      "before_energy_nj": 108206159045,
+      "after_energy_nj": 144254392151,
+      "estimated_cpu_energy_J": 36.048233106,
+      "planner_wall_s": 5.656099707994144
+    },
+    {
+      "window": 5,
+      "before_energy_nj": 144258832997,
+      "after_energy_nj": 180318629430,
+      "estimated_cpu_energy_J": 36.059796433,
+      "planner_wall_s": 5.652781541983131
+    },
+    {
+      "window": 6,
+      "before_energy_nj": 180324043683,
+      "after_energy_nj": 216449325785,
+      "estimated_cpu_energy_J": 36.125282102,
+      "planner_wall_s": 5.679911000013817
+    },
+    {
+      "window": 7,
+      "before_energy_nj": 216454931605,
+      "after_energy_nj": 252558011103,
+      "estimated_cpu_energy_J": 36.103079498,
+      "planner_wall_s": 5.6662792499992065
+    },
+    {
+      "window": 8,
+      "before_energy_nj": 252564804671,
+      "after_energy_nj": 288703573869,
+      "estimated_cpu_energy_J": 36.138769198,
+      "planner_wall_s": 5.6605785000137985
+    },
+    {
+      "window": 9,
+      "before_energy_nj": 288709684369,
+      "after_energy_nj": 324793688500,
+      "estimated_cpu_energy_J": 36.084004131,
+      "planner_wall_s": 5.654494709044229
+    },
+    {
+      "window": 10,
+      "before_energy_nj": 324800708752,
+      "after_energy_nj": 360944973229,
+      "estimated_cpu_energy_J": 36.144264477,
+      "planner_wall_s": 5.676265874993987
+    },
+    {
+      "window": 11,
+      "before_energy_nj": 360950469752,
+      "after_energy_nj": 380099433824,
+      "estimated_cpu_energy_J": 19.148964072,
+      "planner_wall_s": 3.002886333037168
+    },
+    {
+      "window": 12,
+      "before_energy_nj": 380105510388,
+      "after_energy_nj": 382236901191,
+      "estimated_cpu_energy_J": 2.131390803,
+      "planner_wall_s": 0.3345133750117384
+    }
+  ],
+  "median_estimated_cpu_energy_J": 36.071900282,
+  "sum_estimated_cpu_energy_J": 382.04184011,
+  "scope": "OS-attributed CPU energy estimate from process ri_energy_nj deltas around planner call, including counter boundary overhead and 1 ms post-call scheduler yield; not whole-machine electricity, not direct power-meter measurement; no idle baseline subtraction",
+  "counter": "proc_pid_rusage RUSAGE_INFO_V6 ri_energy_nj; nJ divided by 1e9"
+}

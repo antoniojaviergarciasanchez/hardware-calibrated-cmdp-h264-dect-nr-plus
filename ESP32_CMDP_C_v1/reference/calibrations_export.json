@@ -1,0 +1,62 @@
+[
+  {
+    "fit": "a0_control",
+    "offset_ms": 350.4126206752743,
+    "scenes": [
+      {
+        "name": "static",
+        "duration_s": 60.0,
+        "available_image_fraction": 0.82,
+        "decoded_image_mean_bytes": 2522.8658536585367,
+        "reference_psnr_y_db": 38.5
+      },
+      {
+        "name": "dynamic",
+        "duration_s": 180.0,
+        "available_image_fraction": 0.8099999999999999,
+        "decoded_image_mean_bytes": 4035.493827160494,
+        "reference_psnr_y_db": 32.5
+      }
+    ]
+  },
+  {
+    "fit": "a1_only",
+    "offset_ms": 353.78270132630166,
+    "scenes": [
+      {
+        "name": "static",
+        "duration_s": 60.0,
+        "available_image_fraction": 0.8142857142857143,
+        "decoded_image_mean_bytes": 2500.7382209595494,
+        "reference_psnr_y_db": 38.44650547718379
+      },
+      {
+        "name": "dynamic",
+        "duration_s": 180.0,
+        "available_image_fraction": 0.8,
+        "decoded_image_mean_bytes": 4094.764680127089,
+        "reference_psnr_y_db": 32.44650547718379
+      }
+    ]
+  },
+  {
+    "fit": "a2_only",
+    "offset_ms": 356.72296337400877,
+    "scenes": [
+      {
+        "name": "static",
+        "duration_s": 60.0,
+        "available_image_fraction": 0.8272727272727272,
+        "decoded_image_mean_bytes": 2456.0018815078124,
+        "reference_psnr_y_db": 38.380942001925625
+      },
+      {
+        "name": "dynamic",
+        "duration_s": 180.0,
+        "available_image_fraction": 0.8181818181818181,
+        "decoded_image_mean_bytes": 3953.8428800065244,
+        "reference_psnr_y_db": 32.280942001925624
+      }
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+PROPOSED ADDITION TO REVIEWER 1 COMMENT 1
+21 October 2026
+
+We have now supplied a separately versioned, fully executable reference
+instantiation of the action-conditioned model. It specifies numerical reward
+weights and scales, a range-normalized numeric and Hamming categorical measure
+of action changes, deterministic tie-breaking, explicit empty-feasible-set
+handling, and all 432 candidate transitions. The implementation generates new
+trajectories from the hardware aggregate inputs and declared closure assumptions;
+it does not read the archived model-output trajectories to select actions.
+
+The provenance record distinguishes quantities identifiable from the existing
+rounded hardware aggregates from unmeasured design assumptions. In particular,
+the delivered-to-nominal image-rate fractions are 0.82 and 0.81, and mean encoded
+bytes per decoded image are 2522.865854 and 4035.493827 for the static and dynamic
+scenes, respectively. These are not separate IDR/P size moments or application-unit
+delivery probabilities. The quality anchors are 38.5 and 32.5 dB. A shared
+nonnegative latency offset is conditionally matched to the single pooled
+481.4-ms target with explicit equal-scenario pooling weights.
+
+For this new reference experiment, the dimensionless reward weights for quality,
+latency, age, undecodability, and action change are 1, 0.2, 0.2, 2, and 0.05.
+Quality, latency, and age are scaled by 40 dB, 500 ms, and 500 ms. Numeric action
+differences are divided by their catalog ranges and averaged with a categorical
+recovery-mode mismatch indicator, yielding a distance in [0,1]. These values are
+declared design preferences; they are not asserted to be recovered historical
+weights or experimentally optimal choices.
+
+The numerical specification, exact input/source hashes, candidate-score tables,
+new trajectories, and automated transition tests accompany the implementation.
+The new experiment is kept separate from historical paper results. It does not
+establish regeneration of the original action sequence or the original 2.8%
+residual, independently identify unavailable event-level parameters, or provide
+new hardware prediction errors. The manuscript and its existing response should
+not claim those remaining empirical requirements are resolved solely by this
+addition. A final response must cite the actual revised sections and results
+after any approved manuscript integration.

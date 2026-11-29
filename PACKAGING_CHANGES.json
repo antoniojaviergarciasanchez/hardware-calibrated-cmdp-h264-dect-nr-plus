@@ -1,0 +1,11 @@
+{
+  "scientific_results_changed": false,
+  "changes": [
+    "Original 432-action, M4, and integration ZIP archives preserved byte for byte in provenance_archives.",
+    "Working integration copy excludes Spanish letter/Word-authoring files; its input manifest retains every available scientific input unchanged. Original manifests retained in provenance.",
+    "Individual-calibration export retains only a0_control, a1_only, and a2_only rows; no numeric fields changed. Original joint-capable script retained as provenance.",
+    "Portable calibration entry point uses paths relative to its location and writes to generated/, leaving archived results intact.",
+    "Additional English README files and verification utilities identify study scope and reproduction steps.",
+    "Working-copy Spanish executable-reference note replaced by English README_EXECUTABLE_REFERENCE.txt; introductory README text updated to distinguish historical material from the new studies. Original documentation remains in immutable ZIP archives."
+  ]
+}

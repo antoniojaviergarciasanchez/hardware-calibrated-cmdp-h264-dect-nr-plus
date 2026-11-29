@@ -1,0 +1,115 @@
+{
+  "01_original_432": {
+    "source_archive": "/Users/antonio/Library/Mobile Documents/com~apple~CloudDocs/Sincronizacion/Investigaciones Ultimas/OJ-COMS/REBUTTAL/Revision/CMDP_Reproducibility_With_Reviewer2_Experiments.zip",
+    "sha256": "444e89dec3dc52ebafcf57ba7534d2894255ecb041300b3c88cc48597488a779",
+    "archive_entries": 109
+  },
+  "02_M4_resources": {
+    "source_archive": "/Users/antonio/Library/Mobile Documents/com~apple~CloudDocs/Sincronizacion/Investigaciones Ultimas/OJ-COMS/REBUTTAL/Revision/version4/M4_Resource_Benchmark.zip",
+    "sha256": "698954adf668922cc2e93c581661dd7073221c3a927b84978846d37eb5e6287c",
+    "archive_entries": 264
+  },
+  "05_calibration_horizons": {
+    "source_archive": "/Users/antonio/Documents/Integracion_horizontes_a1_a2_2026-11-24/Integracion_Horizontes_a1_a2_Reproducibilidad.zip",
+    "sha256": "fc7331815587a109501ade9e78bda494d547d401a08ec19b833ac0d1f541a232",
+    "archive_entries": 64
+  },
+  "provenance_archives/CMDP_Reproducibility_With_Reviewer2_Experiments.zip": {
+    "source": "/Users/antonio/Library/Mobile Documents/com~apple~CloudDocs/Sincronizacion/Investigaciones Ultimas/OJ-COMS/REBUTTAL/Revision/CMDP_Reproducibility_With_Reviewer2_Experiments.zip",
+    "sha256": "444e89dec3dc52ebafcf57ba7534d2894255ecb041300b3c88cc48597488a779",
+    "byte_identical": true
+  },
+  "provenance_archives/M4_Resource_Benchmark.zip": {
+    "source": "/Users/antonio/Library/Mobile Documents/com~apple~CloudDocs/Sincronizacion/Investigaciones Ultimas/OJ-COMS/REBUTTAL/Revision/version4/M4_Resource_Benchmark.zip",
+    "sha256": "698954adf668922cc2e93c581661dd7073221c3a927b84978846d37eb5e6287c",
+    "byte_identical": true
+  },
+  "provenance_archives/Integracion_Horizontes_a1_a2_Reproducibilidad.zip": {
+    "source": "/Users/antonio/Documents/Integracion_horizontes_a1_a2_2026-11-24/Integracion_Horizontes_a1_a2_Reproducibilidad.zip",
+    "sha256": "fc7331815587a109501ade9e78bda494d547d401a08ec19b833ac0d1f541a232",
+    "byte_identical": true
+  },
+  "05_calibration_horizons/provenance/original_inputs_sha256.json": {
+    "source_archive": "provenance_archives/Integracion_Horizontes_a1_a2_Reproducibilidad.zip",
+    "archive_member": "inputs_sha256.json",
+    "sha256": "193244b562515d1048f19544484b877eee1ca0cd655c0bfc2da18f8b3b732133",
+    "byte_identical": true
+  },
+  "03_fixed_action_validation/measurements.json": {
+    "source": "/Users/antonio/Documents/Evaluacion_a1_a2_2026-11-23/Validacion_medidas_corregidas_2026-11-24/measurements.json",
+    "sha256": "802b99f499f9df1a71762e9719844b1490bed00b82feae9124abc4f966d8d03f",
+    "byte_identical": true
+  },
+  "03_fixed_action_validation/residuals.csv": {
+    "source": "/Users/antonio/Documents/Evaluacion_a1_a2_2026-11-23/Validacion_medidas_corregidas_2026-11-24/residuals.csv",
+    "sha256": "115a273e2b75486a338199aff580b1578f4698c523c365645ae9d8f43731e545",
+    "byte_identical": true
+  },
+  "03_fixed_action_validation/summary.json": {
+    "source": "/Users/antonio/Documents/Evaluacion_a1_a2_2026-11-23/Validacion_medidas_corregidas_2026-11-24/summary.json",
+    "sha256": "d9def23d892c13a2854ca2471afae09c76f9473bf7fac4e8761faa95e9932403",
+    "byte_identical": true
+  },
+  "03_fixed_action_validation/updated_a1_mean_latency.json": {
+    "source": "/Users/antonio/Documents/Evaluacion_a1_a2_2026-11-23/Validacion_medidas_corregidas_2026-11-24/updated_a1_mean_latency.json",
+    "sha256": "caa372e2e75865337701f28b31358ae71e313fd285db8d9a24f03cd3a7eae92e",
+    "byte_identical": true
+  },
+  "03_fixed_action_validation/correction_record.json": {
+    "source": "/Users/antonio/Documents/Evaluacion_a1_a2_2026-11-23/Validacion_medidas_corregidas_2026-11-24/correction_record.json",
+    "sha256": "d47a8b5e7e3c167b169d6408b9d2163b55ef2ed7474b0f2c8f0fbcf33ced6605",
+    "byte_identical": true
+  },
+  "03_fixed_action_validation/provenance/calculate_residuals_original.py": {
+    "source": "/Users/antonio/Documents/Evaluacion_a1_a2_2026-11-23/Validacion_medidas_corregidas_2026-11-24/calculate_residuals.py",
+    "sha256": "03d3d3fb2b6649ebe66b45a9438f6a9724ec6a3e435e139e764c2a051310f19b",
+    "byte_identical": true
+  },
+  "04_individual_calibration/reproducibility/results/documented_reference_v2/resolved_design.json": {
+    "source": "/Users/antonio/Documents/Recalibracion_independiente_conjunta_2026-11-24/reproducibility/results/documented_reference_v2/resolved_design.json",
+    "sha256": "8ce3d944bd6bd9ad8cd918fc93436640a09fba89511cbd64804193e75a7a49f1",
+    "byte_identical": true
+  },
+  "04_individual_calibration/archived/measurements.json": {
+    "source": "/Users/antonio/Documents/Recalibracion_independiente_conjunta_2026-11-24/measurements.json",
+    "sha256": "1538d77a8003bfcb8b7145cbb15175290afb8b3fe52331f406efb90638adb2e5",
+    "byte_identical": true
+  },
+  "04_individual_calibration/archived/a0_control_parameters.json": {
+    "source": "/Users/antonio/Documents/Recalibracion_independiente_conjunta_2026-11-24/a0_control_parameters.json",
+    "sha256": "d0342786da3d917d8ce81f792041ce12d2dbc32c263a9bf4317ce381a3b88b30",
+    "byte_identical": true
+  },
+  "04_individual_calibration/archived/a1_only_parameters.json": {
+    "source": "/Users/antonio/Documents/Recalibracion_independiente_conjunta_2026-11-24/a1_only_parameters.json",
+    "sha256": "02111d67c7fbb719b6ffcc2065cb4a74cf3451bbd7d0169b67f59f788809e5d4",
+    "byte_identical": true
+  },
+  "04_individual_calibration/archived/a2_only_parameters.json": {
+    "source": "/Users/antonio/Documents/Recalibracion_independiente_conjunta_2026-11-24/a2_only_parameters.json",
+    "sha256": "62f622cb48e11c7421a9c4d37706074ccc58a17a5895f98c93ed313f971a7b23",
+    "byte_identical": true
+  },
+  "04_individual_calibration/archived/verification.json": {
+    "source": "/Users/antonio/Documents/Recalibracion_independiente_conjunta_2026-11-24/verification.json",
+    "sha256": "b3008eb5a509bca29d24568a17d1442fdc510209bd8094aa7f14fc149b674c57",
+    "byte_identical": true
+  },
+  "04_individual_calibration/archived/predictions.csv": {
+    "source": "/Users/antonio/Documents/Recalibracion_independiente_conjunta_2026-11-24/predictions.csv",
+    "operation": "retain a0_control, a1_only, a2_only rows without changing any field value; exclude joint fit"
+  },
+  "04_individual_calibration/archived/residuals.csv": {
+    "source": "/Users/antonio/Documents/Recalibracion_independiente_conjunta_2026-11-24/residuals.csv",
+    "operation": "retain a0_control, a1_only, a2_only rows without changing any field value; exclude joint fit"
+  },
+  "04_individual_calibration/archived/window_trajectories.csv": {
+    "source": "/Users/antonio/Documents/Recalibracion_independiente_conjunta_2026-11-24/window_trajectories.csv",
+    "operation": "retain a0_control, a1_only, a2_only rows without changing any field value; exclude joint fit"
+  },
+  "04_individual_calibration/provenance/recalibrate_original.py": {
+    "source": "/Users/antonio/Documents/Recalibracion_independiente_conjunta_2026-11-24/recalibrate.py",
+    "sha256": "c15b0a06c8845c24708c10f236555c486dd1f543e3f73eb79011001069344eb1",
+    "byte_identical": true
+  }
+}

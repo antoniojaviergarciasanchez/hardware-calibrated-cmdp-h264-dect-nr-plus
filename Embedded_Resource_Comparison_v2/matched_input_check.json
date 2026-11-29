@@ -1,0 +1,12 @@
+[
+  {
+    "scene": "static",
+    "same_input_same_ideal_transport_result": true,
+    "dma_saving_quantified": false
+  },
+  {
+    "scene": "dynamic",
+    "same_input_same_ideal_transport_result": true,
+    "dma_saving_quantified": false
+  }
+]

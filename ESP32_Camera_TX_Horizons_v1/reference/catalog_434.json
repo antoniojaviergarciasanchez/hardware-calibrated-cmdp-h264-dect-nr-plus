@@ -1,0 +1,3040 @@
+[
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 200,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 6,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 8,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 3,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 6,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 4,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 6,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 8,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "retain"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "drop_old"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 300,
+    "frame_rate_fps": 10,
+    "gop_images": 10,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 150,
+    "frame_rate_fps": 7,
+    "gop_images": 4,
+    "recovery_mode": "idr_gated"
+  },
+  {
+    "aggregation_records": 10,
+    "bitrate_kbps": 250,
+    "frame_rate_fps": 11,
+    "gop_images": 5,
+    "recovery_mode": "idr_gated"
+  }
+]

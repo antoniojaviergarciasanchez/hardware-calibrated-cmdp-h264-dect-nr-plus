@@ -1,0 +1,4 @@
+scenario,duration_s,decoded_fps,bitrate_kbps,psnr_y_db,latency_ms,gaps_gt_500ms,provenance
+static,60,8.2,165.5,38.5,481.4,0,measured_hardware_aggregate
+dynamic,180,8.1,261.5,32.5,481.4,0,measured_hardware_aggregate
+

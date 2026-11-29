@@ -1,0 +1,76 @@
+menu "H264D DECT video"
+
+choice H264D_DECT_ROLE
+	prompt "Firmware role"
+	default H264D_DECT_ROLE_TX
+
+config H264D_DECT_ROLE_TX
+	bool "TX: ESP32 SPI to DECT NR+"
+
+config H264D_DECT_ROLE_RX
+	bool "RX: DECT NR+ to host UART"
+
+endchoice
+
+config H264D_DECT_NETWORK_ID
+	int "DECT short network ID"
+	default 91
+
+config H264D_DECT_VIDEO_TX_CARRIER
+	int "DECT video TX carrier"
+	default 1669
+
+config H264D_DECT_VIDEO_RX_CARRIER
+	int "DECT video RX carrier"
+	default 1669
+
+config H264D_DECT_MCS
+	int "DECT MCS"
+	default 4
+	range 0 4
+
+config H264D_DECT_TX_POWER
+	int "DECT TX power field"
+	default 13
+	range 0 15
+
+config H264D_DECT_BUNDLE_PACKETS
+	int "64-byte H264D packets per DECT PDU"
+	default 10
+	range 1 10
+
+config H264D_DECT_BUNDLE_FLUSH_US
+	int "Maximum SPI-to-DECT bundle latency in microseconds"
+	default 10000
+
+config H264D_DECT_TX_QUEUE_LEN
+	int "TX DECT bundle queue length"
+	default 128
+
+config H264D_DECT_TX_INTERVAL_US
+	int "Minimum interval between DECT TX operations in microseconds"
+	default 2100
+
+config H264D_DECT_RX_QUEUE_LEN
+	int "RX DECT bundle queue length"
+	default 16
+
+config H264D_DECT_RX_DURATION_S
+	int "Continuous RX operation duration in seconds"
+	default 60
+
+config H264D_DECT_RX_FILTER_SHORT_NETWORK_ID
+	bool "Filter RX by short network ID"
+	default n
+
+config H264D_DECT_SPI_FREQUENCY_HZ
+	int "ESP32 SPI clock"
+	default 8000000
+
+config H264D_DECT_DEBUG_UART
+	bool "Emit debug counters on UART"
+	default n
+
+endmenu
+
+source "Kconfig.zephyr"

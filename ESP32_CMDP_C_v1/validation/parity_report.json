@@ -1,0 +1,228 @@
+{
+  "status": "pass",
+  "transition_cases": 2682,
+  "archived_runs": 24,
+  "archived_decisions_and_full_paths": 288,
+  "scalar_comparisons": 142172,
+  "maximum_absolute_float_difference": 4.440892098500626e-16,
+  "tolerance": {
+    "rel": 2e-11,
+    "abs": 2e-08
+  },
+  "compiler_command": [
+    "cc",
+    "-std=c11",
+    "-O2",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-fPIC",
+    "-shared",
+    "-I/Users/antonio/Documents/ESP32_CMDP_C_v1/include",
+    "/Users/antonio/Documents/ESP32_CMDP_C_v1/src/cmdp_calibrations.c",
+    "/Users/antonio/Documents/ESP32_CMDP_C_v1/src/cmdp_config.c",
+    "/Users/antonio/Documents/ESP32_CMDP_C_v1/src/cmdp_planner.c",
+    "/Users/antonio/Documents/ESP32_CMDP_C_v1/src/cmdp_transition.c",
+    "/Users/antonio/Documents/ESP32_CMDP_C_v1/tests/abi.c",
+    "-lm",
+    "-o",
+    "/Users/antonio/Documents/ESP32_CMDP_C_v1/build/libcmdp.dylib"
+  ],
+  "scope": "Native host C functional equivalence; not ESP timing, energy, or deployment validation.",
+  "runs": [
+    {
+      "fit": "a0_control",
+      "scene": "static",
+      "catalog": 432,
+      "horizon": 1,
+      "evaluations": 5184,
+      "decisions": 12
+    },
+    {
+      "fit": "a0_control",
+      "scene": "static",
+      "catalog": 432,
+      "horizon": 2,
+      "evaluations": 43200,
+      "decisions": 12
+    },
+    {
+      "fit": "a0_control",
+      "scene": "static",
+      "catalog": 432,
+      "horizon": 3,
+      "evaluations": 77760,
+      "decisions": 12
+    },
+    {
+      "fit": "a0_control",
+      "scene": "dynamic",
+      "catalog": 432,
+      "horizon": 1,
+      "evaluations": 5184,
+      "decisions": 12
+    },
+    {
+      "fit": "a0_control",
+      "scene": "dynamic",
+      "catalog": 432,
+      "horizon": 2,
+      "evaluations": 43200,
+      "decisions": 12
+    },
+    {
+      "fit": "a0_control",
+      "scene": "dynamic",
+      "catalog": 432,
+      "horizon": 3,
+      "evaluations": 77760,
+      "decisions": 12
+    },
+    {
+      "fit": "a0_control",
+      "scene": "static",
+      "catalog": 434,
+      "horizon": 1,
+      "evaluations": 5208,
+      "decisions": 12
+    },
+    {
+      "fit": "a0_control",
+      "scene": "static",
+      "catalog": 434,
+      "horizon": 2,
+      "evaluations": 43400,
+      "decisions": 12
+    },
+    {
+      "fit": "a0_control",
+      "scene": "static",
+      "catalog": 434,
+      "horizon": 3,
+      "evaluations": 78120,
+      "decisions": 12
+    },
+    {
+      "fit": "a0_control",
+      "scene": "dynamic",
+      "catalog": 434,
+      "horizon": 1,
+      "evaluations": 5208,
+      "decisions": 12
+    },
+    {
+      "fit": "a0_control",
+      "scene": "dynamic",
+      "catalog": 434,
+      "horizon": 2,
+      "evaluations": 43400,
+      "decisions": 12
+    },
+    {
+      "fit": "a0_control",
+      "scene": "dynamic",
+      "catalog": 434,
+      "horizon": 3,
+      "evaluations": 78120,
+      "decisions": 12
+    },
+    {
+      "fit": "a1_only",
+      "scene": "static",
+      "catalog": 434,
+      "horizon": 1,
+      "evaluations": 5208,
+      "decisions": 12
+    },
+    {
+      "fit": "a1_only",
+      "scene": "static",
+      "catalog": 434,
+      "horizon": 2,
+      "evaluations": 43400,
+      "decisions": 12
+    },
+    {
+      "fit": "a1_only",
+      "scene": "static",
+      "catalog": 434,
+      "horizon": 3,
+      "evaluations": 78120,
+      "decisions": 12
+    },
+    {
+      "fit": "a1_only",
+      "scene": "dynamic",
+      "catalog": 434,
+      "horizon": 1,
+      "evaluations": 5208,
+      "decisions": 12
+    },
+    {
+      "fit": "a1_only",
+      "scene": "dynamic",
+      "catalog": 434,
+      "horizon": 2,
+      "evaluations": 43400,
+      "decisions": 12
+    },
+    {
+      "fit": "a1_only",
+      "scene": "dynamic",
+      "catalog": 434,
+      "horizon": 3,
+      "evaluations": 78120,
+      "decisions": 12
+    },
+    {
+      "fit": "a2_only",
+      "scene": "static",
+      "catalog": 434,
+      "horizon": 1,
+      "evaluations": 5208,
+      "decisions": 12
+    },
+    {
+      "fit": "a2_only",
+      "scene": "static",
+      "catalog": 434,
+      "horizon": 2,
+      "evaluations": 43400,
+      "decisions": 12
+    },
+    {
+      "fit": "a2_only",
+      "scene": "static",
+      "catalog": 434,
+      "horizon": 3,
+      "evaluations": 78120,
+      "decisions": 12
+    },
+    {
+      "fit": "a2_only",
+      "scene": "dynamic",
+      "catalog": 434,
+      "horizon": 1,
+      "evaluations": 5208,
+      "decisions": 12
+    },
+    {
+      "fit": "a2_only",
+      "scene": "dynamic",
+      "catalog": 434,
+      "horizon": 2,
+      "evaluations": 43400,
+      "decisions": 12
+    },
+    {
+      "fit": "a2_only",
+      "scene": "dynamic",
+      "catalog": 434,
+      "horizon": 3,
+      "evaluations": 78120,
+      "decisions": 12
+    }
+  ]
+}

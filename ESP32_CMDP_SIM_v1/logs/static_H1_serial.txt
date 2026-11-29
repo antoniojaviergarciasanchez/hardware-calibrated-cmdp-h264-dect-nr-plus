@@ -1,0 +1,121 @@
+ESP-ROM:esp32p4-20230811
+Build:Aug 11 2023
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPI mode:DIO, clock div:1
+load:0x4ff33ce0,len:0x15e0
+load:0x4ff29ed0,len:0xe1c
+load:0x4ff2cbd0,len:0x359c
+entry 0x4ff29eda
+I (6) boot: ESP-IDF v6.1-dev-2938-g12f36a021f 2nd stage bootloader
+I (6) boot: compile time Nov 25 2026 23:50:42
+I (6) boot: Multicore bootloader
+I (6) boot: chip revision: v1.0
+I (6) boot: efuse block revision: v0.0
+I (6) boot.esp32p4: SPI Speed      : 80MHz
+I (6) boot.esp32p4: SPI Mode       : DIO
+I (6) boot.esp32p4: SPI Flash Size : 2MB
+I (6) boot: Enabling RNG early entropy source...
+I (6) boot: Partition Table:
+I (6) boot: ## Label            Usage          Type ST Offset   Length
+I (6) boot:  0              nvs        WiFi data 01 02 00009000 00006000
+I (6) boot:  1         phy_init          RF data 01 01 0000f000 00001000
+I (6) boot:  2          factory      factory app 00 00 00010000 00100000
+I (6) boot: End of partition table
+I (6) esp_image: segment 0: paddr=00010020 vaddr=40020020 size=0a68ch ( 42636) map
+I (10) esp_image: segment 1: paddr=0001a6b4 vaddr=30100000 size=00090h (   144) load
+I (10) esp_image: segment 2: paddr=0001a74c vaddr=4ff00000 size=058cch ( 22732) load
+I (12) esp_image: segment 3: paddr=00020020 vaddr=40000020 size=1c160h (115040) map
+I (20) esp_image: segment 4: paddr=0003c188 vaddr=4ff058cc size=084cch ( 33996) load
+I (23) esp_image: segment 5: paddr=0004465c vaddr=4ff0de00 size=02e38h ( 11832) load
+I (26) boot: Loaded app from partition at offset 0x10000
+I (26) boot: Disabling RNG early entropy source...
+W (27) pmu_pvt: blk_version is less than 2, pvt auto dbias init not supported in efuse.
+I (28) hex_psram: vendor id    : 0x0d (AP)
+I (28) hex_psram: Latency      : 0x01 (Fixed)
+I (28) hex_psram: DriveStr.    : 0x00 (25 Ohm)
+I (28) hex_psram: dev id       : 0x01 (generation 2)
+I (28) hex_psram: density      : 0x07 (256 Mbit)
+I (28) hex_psram: good-die     : 0x06 (Pass)
+I (28) hex_psram: SRF          : 0x00 (Slow Refresh)
+I (28) hex_psram: BurstType    : 0x00 ( Wrap)
+I (28) hex_psram: BurstLen     : 0x03 (2048 Byte)
+I (28) hex_psram: BitMode      : 0x01 (X16 Mode)
+I (28) hex_psram: Readlatency  : 0x04 (14 cycles@Fixed)
+I (28) hex_psram: DriveStrength: 0x00 (1/1)
+I (28) MSPI Timing: Enter psram timing tuning
+I (115) esp_psram: Found 32MB PSRAM device
+I (115) esp_psram: Speed: 200MHz
+I (115) hex_psram: psram CS IO is dedicated
+I (115) cpu_start: Multicore app
+I (244) esp_psram: SPI SRAM memory test OK
+I (226) cpu_start: GPIO 38 and 37 are used as console UART I/O pins
+I (226) cpu_start: Pro cpu start user code
+I (226) cpu_start: cpu freq: 360000000 Hz
+I (226) app_init: Application information:
+I (226) app_init: Project name:     cmdp_planner_benchmark
+I (226) app_init: App version:      1
+I (226) app_init: Compile time:     Nov 25 2026 23:50:36
+I (226) app_init: ELF file SHA256:  3b42fdff6...
+I (226) app_init: ESP-IDF:          v6.1-dev-2938-g12f36a021f
+I (226) efuse_init: Min chip rev:     v1.0
+I (226) efuse_init: Max chip rev:     v1.99 
+I (226) efuse_init: Chip rev:         v1.0
+I (226) heap_init: Initializing. RAM available for dynamic allocation:
+I (226) heap_init: At 4FF146D0 len 000268F0 (154 KiB): RETENT_RAM
+I (226) heap_init: At 4FF3AFC0 len 00004BE4 (18 KiB): RAM
+I (226) heap_init: At 4FF40000 len 00060000 (384 KiB): RAM
+I (226) heap_init: At 50108080 len 00007F80 (31 KiB): RTCRAM
+I (226) heap_init: At 30100090 len 00001F70 (7 KiB): TCM
+I (227) esp_psram: Adding pool of 32768K of PSRAM memory to heap allocator
+I (227) spi_flash: detected chip: gd
+I (227) spi_flash: flash io: dio
+I (227) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (227) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (227) main_task: Started on CPU0
+I (227) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations
+I (227) main_task: Calling app_main()
+META,idf,v6.1-dev-2938-g12f36a021f,target,esp32p4,cpu_config_mhz,360,allocator,psram,calibration,0,catalog,432,repetitions,1,decisions,12,beam_width,8,reference_power_mW,0,cooperative_yield_period_ms,50,runs_per_instance,1
+NOTE,standalone_model_benchmark_no_camera_or_radio_commands
+NOTE,emulated_times_not_cycle_accurate_hardware_times
+NOTE,SIM_CPU_is_scheduler_attributed_task_time_including_interrupt_time_while_current
+NOTE,SIM_CPU_window_includes_forced_yield_and_counter_read_overhead_excludes_blocked_task_time
+NOTE,conditional_reference_energy_uses_explicit_reference_power_not_measured_energy_nan_when_disabled
+HEAP_HEADER,phase,repetition,scene,horizon,region,total_bytes,free_bytes,boot_region_low_watermark_sum_bytes,largest_free_block_bytes
+DECISION_HEADER,calibration,repetition,scene,horizon,step,catalog,action_id,fallback,planner_status,planner_ms,evaluations,peak_requested_in_call_bytes,additional_peak_above_input_state_bytes,planner_cooperative_yields,decoded_frames,frames_s,bitrate_kbps,estimated_psnr_y_db,mean_model_latency_ms
+SUMMARY_HEADER,calibration,repetition,scene,horizon,catalog,completed_decisions,status,median_ms,p95_ms,max_ms,sum_planner_ms,evaluations,run_peak_requested_bytes,max_additional_planner_bytes,allocations,allocation_failures,planner_cooperative_yields,run_cooperative_yields,fallback_count,feasible_windows,frames_s,bitrate_kbps,estimated_psnr_y_db,mean_model_latency_ms,conditional_reference_energy_J
+SIM_CPU_HEADER,calibration,repetition,scene,horizon,step,planner_start_us,planner_end_us,measurement_start_us,measurement_end_us,task_counter_start_us,task_counter_end_us,task_cpu_us,measurement_elapsed_us,task_cpu_one_core_pct
+SIM_CPU_SUMMARY_HEADER,calibration,repetition,scene,horizon,completed_decisions,sum_planner_us,sum_measurement_elapsed_us,sum_task_cpu_us,task_cpu_one_core_pct
+SIM_READY
+SIM_SELECTED,0,1
+HEAP,before_run,1,0,1,internal,644035,579719,579719,385024
+HEAP,before_run,1,0,1,psram,33554432,33551716,33551716,33030144
+DECISION,0,1,0,1,0,432,383,0,0,683.348000,432,11128,11128,13,32,6.400000000,178.736000000,42.975559289,483.945043201
+SIM_CPU,0,1,0,1,0,263285,946633,263281,946637,1389,676691,675302,683356,98.821404949
+DECISION,0,1,0,1,1,432,383,0,0,707.974000,432,11896,11128,14,33,6.600000000,174.675200000,42.975559289,477.229422443
+SIM_CPU,0,1,0,1,1,949113,1657087,949109,1657091,678508,1377583,699075,707982,98.741917167
+DECISION,0,1,0,1,2,432,239,0,0,707.902000,432,11896,11128,13,25,5.000000000,128.984000000,42.642465352,470.572481092
+SIM_CPU,0,1,0,1,2,1659113,2367015,1659109,2367019,1379473,2078306,698833,707910,98.717774858
+DECISION,0,1,0,1,3,432,239,0,0,701.967000,432,11896,11128,13,24,4.800000000,125.075200000,42.642465352,464.539140930
+SIM_CPU,0,1,0,1,3,2370113,3072080,2370109,3072084,2079854,2773478,693624,701975,98.810356494
+DECISION,0,1,0,1,4,432,251,0,0,707.968000,432,11896,11128,14,25,5.000000000,121.168000000,42.642465352,456.958344286
+SIM_CPU,0,1,0,1,4,3074113,3782081,3074109,3782084,2774977,3475018,700041,707975,98.879338960
+DECISION,0,1,0,1,5,432,251,0,0,709.020000,432,11896,11128,14,25,5.000000000,113.352000000,42.642465352,454.018674147
+SIM_CPU,0,1,0,1,5,3784113,4493133,3784109,4493136,3476561,4175787,699226,709027,98.617683107
+DECISION,0,1,0,1,6,432,251,0,0,694.967000,432,11896,11128,14,24,4.800000000,117.259200000,42.642465352,468.889808609
+SIM_CPU,0,1,0,1,6,4495113,5190080,4495109,5190084,4177323,4864975,687652,694975,98.946293032
+DECISION,0,1,0,1,7,432,251,0,0,705.046000,432,11896,11128,13,25,5.000000000,113.352000000,42.642465352,450.460518592
+SIM_CPU,0,1,0,1,7,5192113,5897159,5192109,5897162,4866476,5564682,698206,705053,99.028867333
+DECISION,0,1,0,1,8,432,251,0,0,699.972000,432,11896,11128,14,24,4.800000000,117.259200000,42.642465352,457.770572498
+SIM_CPU,0,1,0,1,8,5899113,6599085,5899109,6599089,5566213,6258676,692463,699980,98.926112175
+DECISION,0,1,0,1,9,432,251,0,0,707.002000,432,11896,11128,14,25,5.000000000,113.352000000,42.642465352,450.460518592
+SIM_CPU,0,1,0,1,9,6601113,7308115,6601109,7308119,6260173,6958345,698172,707010,98.749946960
+DECISION,0,1,0,1,10,432,251,0,0,702.028000,432,11896,11128,14,25,5.000000000,121.168000000,42.642465352,456.958344286
+SIM_CPU,0,1,0,1,10,7310113,8012141,7310109,8012145,6959878,7656936,697058,702036,99.290919554
+DECISION,0,1,0,1,11,432,251,0,0,691.972000,432,11896,11128,13,24,4.800000000,109.443200000,42.642465352,451.002004066
+SIM_CPU,0,1,0,1,11,8014113,8706085,8014109,8706089,7658472,8344819,686347,691980,99.185959132
+SUMMARY,0,1,0,1,432,12,0,703.537000,708.444700,709.020000,8419.166000,5184,11896,11128,15600,0,163,164,0,12,5.183333333,127.818666667,42.712083056,462.808266799,nan
+SIM_CPU_SUMMARY,0,1,0,1,12,8419166,8419259,8325999,98.892301567
+HEAP,after_run,1,0,1,internal,644035,579719,579719,385024
+HEAP,after_run,1,0,1,psram,33554432,33551716,33538696,33030144
+SIM_DONE,0,1,1_run_12_decisions
+I (8683) main_task: Returned from app_main()

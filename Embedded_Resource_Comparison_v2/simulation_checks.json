@@ -1,0 +1,23 @@
+{
+  "packetizer": {
+    "original_c_self_test_passed": true,
+    "packet_roundtrip_and_corruption_checks": 432,
+    "bundle_size_bytes": 702,
+    "compiler": "host clang; not a target firmware build"
+  },
+  "cases": 6,
+  "within_capacity": true,
+  "no_drops_in_reported_simulations": true,
+  "all_radio_intervals_nonoverlapping": true,
+  "no_mcu_cycle_emulation": true,
+  "assumptions": [
+    "standard production source; correspondence to experimental binary not verified",
+    "one synthetic NAL per encoded-image job; two parameter records per IDR",
+    "instantaneous encoding and packet enqueue; actual CPU cost excluded",
+    "ideal SPI174us includes only wire and explicit source delays",
+    "ideal10ms bundle timeout; real RTOS time quantization/latency excluded",
+    "all modem requests and RF transmissions successful; no retries; start/stop transition latency and energy excluded",
+    "no planner execution or H-specific compute energy is simulated",
+    "sensor25fpsRAW capture buffers budgeted; transport arrivals are only model-available image jobs, not every raw capture or nominal encoding attempt; original NAL trace and parameter-byte attribution unavailable"
+  ]
+}

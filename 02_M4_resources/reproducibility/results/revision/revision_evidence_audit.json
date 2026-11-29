@@ -1,0 +1,32 @@
+{
+  "revision_date": "2026-10-20",
+  "earlier_manuscript": "OJCOMS-07363-2026",
+  "catalog_size": 432,
+  "calibration": {
+    "j_cal": 0.0021935087819062366,
+    "max_absolute_residual": 0.02839879154078543,
+    "max_absolute_residual_percent": 2.839879154078543,
+    "max_residual_scenario": "static",
+    "max_residual_metric": "bitrate_kbps",
+    "hardware_scope": "scenario-level aggregate measurements"
+  },
+  "missing_for_full_regeneration": [
+    "event-level encoder, H4DX, decoder, and synchronized queue records",
+    "numeric class-conditional encoded-size moments",
+    "numeric per-window H4DX reliability and service estimates",
+    "complete action-conditioned transition and decoded-quality response",
+    "numeric reward weights and action-change normalization",
+    "numeric cost-budget and decision-runtime measurements",
+    "held-out hardware runs at additional fixed actions"
+  ],
+  "new_hardware_experiments": false,
+  "new_video_horizon_performance_evaluations": false,
+  "planning_solver_status": "executable generic solver; domain transition must be supplied",
+  "source_policy": "retained reported numbers; no fabricated traces or fitted reward weights",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+    "platform": "macOS-15.5-arm64-arm-64bit",
+    "machine": "arm64",
+    "logical_cpu_count": 10
+  }
+}

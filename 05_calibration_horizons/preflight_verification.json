@@ -1,0 +1,10 @@
+{
+  "all_434_squared_action_change_pairs_bounded": true,
+  "bidirectional_clock_switches_valid": true,
+  "fixed_trajectories_and_states_bit_identical": true,
+  "fixed_trajectory_window_checks": 216,
+  "image_conservation_checks_pass": true,
+  "max_action_change": 1.0,
+  "original_action_sequences_match_original_transition": true,
+  "original_reward_normalization_preserved": true
+}

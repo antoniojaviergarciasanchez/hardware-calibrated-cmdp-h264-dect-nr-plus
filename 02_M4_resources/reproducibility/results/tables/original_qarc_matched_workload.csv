@@ -1,0 +1,13 @@
+quantity,value
+epochs,13
+qarc_visual_values_per_epoch,172800
+qarc_visual_values_per_trace,2246400
+qarc_vqpn_forward_passes,13
+qarc_vqrl_actor_passes,13
+cmdp_state_values_per_trace,117
+cmdp_candidate_evaluations_per_trace,5616
+visual_to_state_input_count_ratio,19200.0
+qarc_training_hours_8_agents,23.0
+qarc_training_hours_20_agents_upper_bound,6.0
+cmdp_neural_policy_training_hours,0.0
+comparison_scope,algorithmic input counts and published QARC training reports; not processor-normalized runtime

@@ -1,0 +1,17 @@
+{
+  "historical_model_csvs_used": false,
+  "input_sha256": {
+    "configs/documented_reference_v2.json": "d3f71c8ed192bc6ef8c324fc187e849acbfb5844d4fd63daffa290255be10b47",
+    "configs/paper_config.json": "8375679c14de8f02c3f7c98c1c3bba7f77cd08f3bb42fdbc1116f8f7c688345e",
+    "data/hardware/aggregate_measurements.csv": "fe7f1bc5e6dc06d7ff40eae4ac7e60ae03d374ca4ef0fe6ff72e4d7d21b78363",
+    "scripts/run_documented_reference.py": "9e775d654b8a5094d63a0787dea5962daae7b7c8c95483200154c73fe3b0420a",
+    "src/dect_cmdp/reference_dynamics.py": "08eb1c19aafe93cfb5def0d2ccf590892a90538304003c99d6ea97b516775a76",
+    "src/dect_cmdp/reference_reward.py": "4a97ba9008639d44f14ee51052f44cc937dc336ad5e11dfa65bc889d7d3142b6"
+  },
+  "new_hardware_measurements": false,
+  "platform": "macOS-15.5-arm64-arm-64bit",
+  "python": "3.12.14",
+  "stochastic_forecast_rule": "Independent fixed planning and execution seeds; no future execution loss outcomes supplied to candidate evaluation",
+  "version": "2.0-reference-2026-10-21",
+  "windows": "12 half-open simulation windows per scenario; 13 endpoints, not 13 full transition intervals"
+}

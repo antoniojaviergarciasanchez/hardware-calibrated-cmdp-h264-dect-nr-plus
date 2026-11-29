@@ -1,0 +1,15 @@
+{"scene": 0, "horizon": 1, "returncode": 0, "completed": true, "host_wall_seconds_diagnostic_only": 25.932274291990325}
+{"scene": 1, "horizon": 1, "returncode": 0, "completed": true, "host_wall_seconds_diagnostic_only": 70.7564279580256}
+{"scene": 0, "horizon": 2, "returncode": 0, "completed": true, "host_wall_seconds_diagnostic_only": 184.26075620797928}
+{"scene": 0, "horizon": 3, "returncode": 0, "completed": true, "host_wall_seconds_diagnostic_only": 318.4382469999837}
+{"scene": 1, "horizon": 2, "returncode": 0, "completed": true, "host_wall_seconds_diagnostic_only": 497.0236988749821}
+{"scene": 1, "horizon": 3, "returncode": 0, "completed": true, "host_wall_seconds_diagnostic_only": 869.613827250083}
+
+    ╻ ╻ ╻ ╻
+   ┏┻━┻━┻━┻┓    ┏━╸┏━┓┏━┓   ┏━╸┏┳┓╻ ╻
+  ━┫       ┣━   ┣╸ ┗━┓┣━┛╺━╸┣╸ ┃┃┃┃ ┃
+  ━┫ ESP32 ┣━   ┗━╸┗━┛╹     ┗━╸╹ ╹┗━┛
+  ━┫       ┣━
+   ┗┳━┳━┳━┳┛    ESP32 series emulator · v1.2.0
+    ╹ ╹ ╹ ╹     https://github.com/espressif/esp-emulator
+

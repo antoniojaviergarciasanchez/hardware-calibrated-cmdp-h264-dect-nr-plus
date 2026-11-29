@@ -1,0 +1,513 @@
+{
+  "analysis": "Partial source-derived allocation budget for the available airborne firmware",
+  "source_root": "/Users/antonio/Documents/Embedded_Variant_Comparison_2026-11-25/firmware_source",
+  "scope": "Selected explicit buffers and configured task stacks/heap. Not a compiled linker map, measured high-water mark, complete firmware footprint, or planner-memory benchmark.",
+  "excluded_overhead": [
+    "ESP32-P4 encoder library internal allocations and reference frames",
+    "CSI, ISP, SPI driver state and DMA descriptors",
+    "RTOS queue control structures, thread objects, task allocation alignment and other tasks",
+    "Other static variables, allocation metadata, allocator fragmentation and code/data placed in PSRAM",
+    "Nordic modem-library shared memory, secure firmware, interrupt stacks and other SDK reservations",
+    "Planning H=1/2/3: no planner implementation is present in these fixed-profile firmware sources"
+  ],
+  "experimental_provenance_limit": "This source matches the documented pipeline and defaults, but the exact source-to-binary-to-recording correspondence has not been independently established.",
+  "esp32_standard": {
+    "variant": "esp32_p4_h264_spi",
+    "configuration": {
+      "capture_width": 1280,
+      "capture_height": 720,
+      "width": 1008,
+      "height": 576,
+      "fps": 10,
+      "bitrate": 200000,
+      "gop": 3
+    },
+    "spi_dma_mode": "SPI_DMA_DISABLED",
+    "spi_driver_transaction_queue_size": 1,
+    "known_allocations": {
+      "capture_buffers": {
+        "count": 3,
+        "each": {
+          "bytes": 1843200,
+          "KiB": 1800.0,
+          "MiB": 1.7578125
+        },
+        "combined": {
+          "bytes": 5529600,
+          "KiB": 5400.0,
+          "MiB": 5.2734375
+        },
+        "format": "1280x720 ISP output YUV422/UYVY, 2 bytes/pixel"
+      },
+      "encoder_input": {
+        "bytes": 870912,
+        "KiB": 850.5,
+        "MiB": 0.83056640625
+      },
+      "h264_output_reserved": {
+        "bytes": 870912,
+        "KiB": 850.5,
+        "MiB": 0.83056640625
+      },
+      "packet_scratch": {
+        "bytes": 870912,
+        "KiB": 850.5,
+        "MiB": 0.83056640625
+      },
+      "h264d_queue_data": {
+        "elements": 2048,
+        "bytes_per_element": 64,
+        "bytes": 131072,
+        "KiB": 128.0,
+        "MiB": 0.125
+      },
+      "explicit_psram_buffers_subtotal": {
+        "bytes": 8273408,
+        "KiB": 8079.5,
+        "MiB": 7.89013671875
+      },
+      "internal_spi_tx_rx_buffers": {
+        "count": 2,
+        "each_bytes": 64,
+        "bytes": 128,
+        "KiB": 0.125,
+        "MiB": 0.0001220703125
+      },
+      "configured_main_and_spi_task_stacks": {
+        "main_bytes": 8192,
+        "spi_bytes": 4096,
+        "bytes": 12288,
+        "KiB": 12.0,
+        "MiB": 0.01171875
+      },
+      "selected_buffers_and_configured_stacks_subtotal": {
+        "bytes": 8285824,
+        "KiB": 8091.625,
+        "MiB": 7.9019775390625
+      }
+    },
+    "source_citations": [
+      {
+        "file": "esp32_p4_h264_spi/main/camera_h264_stream.h",
+        "line": 23,
+        "excerpt": "#define CAMERA_H264_STREAM_DEFAULT_CONFIG() \\\n    {                                      \\\n        .capture_width = 1280,             \\\n        .capture_height = 720,             \\\n        .width = 1008,                     \\\n        .height = 576,                     \\\n        .fps = 10,                         \\\n        .bitrate = 200000,                 \\\n        .gop = 3,                          \\\n        .frame_count = 0,                  \\\n        .qp_min = 30,                      \\\n        .qp_max = 44,                      \\\n    }"
+      },
+      {
+        "file": "esp32_p4_h264_spi/main/camera_h264_stream.c",
+        "line": 39,
+        "excerpt": "#define CAMERA_BUFFER_COUNT 3"
+      },
+      {
+        "file": "esp32_p4_h264_spi/main/camera_h264_stream.c",
+        "line": 233,
+        "excerpt": "ctx->camera_buffer_len = align_cache((size_t)width * height * 2U);"
+      },
+      {
+        "file": "esp32_p4_h264_spi/main/camera_h264_stream.c",
+        "line": 254,
+        "excerpt": "for (size_t i = 0; i < CAMERA_BUFFER_COUNT; i++) {\n        ctx->camera_buffers[i] = esp_cam_ctlr_alloc_buffer(\n            ctx->cam_ctlr,\n            ctx->camera_buffer_len,\n            MALLOC_CAP_SPIRAM | MALLOC_CAP_DMA | MALLOC_CAP_8BIT\n        );\n        ESP_RETURN_ON_FALSE(ctx->camera_buffers[i] != NULL, ESP_ERR_NO_MEM, TAG, \"camera buffer allocation failed\");"
+      },
+      {
+        "file": "esp32_p4_h264_spi/main/camera_h264_stream.c",
+        "line": 342,
+        "excerpt": "ctx->encoder_input_len = align_cache((size_t)width * height * 3U / 2U);\n    ctx->h264_buffer_len = ctx->encoder_input_len;"
+      },
+      {
+        "file": "esp32_p4_h264_spi/main/camera_h264_stream.c",
+        "line": 345,
+        "excerpt": "ctx->encoder_input = heap_caps_aligned_alloc(\n        CACHE_LINE_SIZE,\n        ctx->encoder_input_len,\n        MALLOC_CAP_SPIRAM | MALLOC_CAP_8BIT\n    );"
+      },
+      {
+        "file": "esp32_p4_h264_spi/main/camera_h264_stream.c",
+        "line": 352,
+        "excerpt": "ctx->h264_buffer = heap_caps_aligned_alloc(\n        CACHE_LINE_SIZE,\n        ctx->h264_buffer_len,\n        MALLOC_CAP_SPIRAM | MALLOC_CAP_8BIT\n    );"
+      },
+      {
+        "file": "esp32_p4_h264_spi/main/camera_h264_stream.c",
+        "line": 359,
+        "excerpt": "ctx->packet_scratch = heap_caps_aligned_alloc(\n        CACHE_LINE_SIZE,\n        ctx->h264_buffer_len,\n        MALLOC_CAP_SPIRAM | MALLOC_CAP_8BIT\n    );"
+      },
+      {
+        "file": "esp32_p4_h264_spi/main/h264d_spi_transport.c",
+        "line": 167,
+        "excerpt": "s_queue = xQueueCreateWithCaps(\n        config->queue_len,\n        sizeof(h264d_spi_packet_t),\n        MALLOC_CAP_SPIRAM | MALLOC_CAP_8BIT\n    );"
+      },
+      {
+        "file": "esp32_p4_h264_spi/main/h264d_spi_transport.h",
+        "line": 30,
+        "excerpt": ".queue_len = 2048"
+      },
+      {
+        "file": "esp32_p4_h264_spi/main/h264d_spi_transport.c",
+        "line": 121,
+        "excerpt": "s_tx_dma = heap_caps_aligned_calloc(\n        64,\n        H264D_PACKET_SIZE,\n        sizeof(uint8_t),\n        MALLOC_CAP_DMA | MALLOC_CAP_INTERNAL\n    );"
+      },
+      {
+        "file": "esp32_p4_h264_spi/main/h264d_spi_transport.c",
+        "line": 127,
+        "excerpt": "s_rx_dma = heap_caps_aligned_calloc(\n        64,\n        H264D_PACKET_SIZE,\n        sizeof(uint8_t),\n        MALLOC_CAP_DMA | MALLOC_CAP_INTERNAL\n    );"
+      },
+      {
+        "file": "esp32_p4_h264_spi/main/h264d_spi_transport.c",
+        "line": 21,
+        "excerpt": "#define SPI_TASK_STACK 4096"
+      },
+      {
+        "file": "esp32_p4_h264_spi/sdkconfig.defaults",
+        "line": 7,
+        "excerpt": "CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192"
+      },
+      {
+        "file": "esp32_p4_h264_spi/sdkconfig.defaults",
+        "line": 2,
+        "excerpt": "CONFIG_ESP32P4_SELECTS_REV_LESS_V3=y"
+      },
+      {
+        "file": "esp32_p4_h264_spi/sdkconfig.defaults",
+        "line": 22,
+        "excerpt": "CONFIG_CAMERA_OV2710_MIPI_DEFAULT_FMT_RAW10_1280X720_25FPS=y"
+      }
+    ]
+  },
+  "esp32_dma_variant": {
+    "variant": "DMA_Enabled",
+    "configuration": {
+      "capture_width": 1280,
+      "capture_height": 720,
+      "width": 1008,
+      "height": 576,
+      "fps": 10,
+      "bitrate": 300000,
+      "gop": 5
+    },
+    "spi_dma_mode": "SPI_DMA_CH_AUTO",
+    "spi_driver_transaction_queue_size": 2,
+    "known_allocations": {
+      "capture_buffers": {
+        "count": 3,
+        "each": {
+          "bytes": 1843200,
+          "KiB": 1800.0,
+          "MiB": 1.7578125
+        },
+        "combined": {
+          "bytes": 5529600,
+          "KiB": 5400.0,
+          "MiB": 5.2734375
+        },
+        "format": "1280x720 ISP output YUV422/UYVY, 2 bytes/pixel"
+      },
+      "encoder_input": {
+        "bytes": 870912,
+        "KiB": 850.5,
+        "MiB": 0.83056640625
+      },
+      "h264_output_reserved": {
+        "bytes": 870912,
+        "KiB": 850.5,
+        "MiB": 0.83056640625
+      },
+      "packet_scratch": {
+        "bytes": 870912,
+        "KiB": 850.5,
+        "MiB": 0.83056640625
+      },
+      "h264d_queue_data": {
+        "elements": 2048,
+        "bytes_per_element": 64,
+        "bytes": 131072,
+        "KiB": 128.0,
+        "MiB": 0.125
+      },
+      "explicit_psram_buffers_subtotal": {
+        "bytes": 8273408,
+        "KiB": 8079.5,
+        "MiB": 7.89013671875
+      },
+      "internal_spi_tx_rx_buffers": {
+        "count": 2,
+        "each_bytes": 64,
+        "bytes": 128,
+        "KiB": 0.125,
+        "MiB": 0.0001220703125
+      },
+      "configured_main_and_spi_task_stacks": {
+        "main_bytes": 8192,
+        "spi_bytes": 4096,
+        "bytes": 12288,
+        "KiB": 12.0,
+        "MiB": 0.01171875
+      },
+      "selected_buffers_and_configured_stacks_subtotal": {
+        "bytes": 8285824,
+        "KiB": 8091.625,
+        "MiB": 7.9019775390625
+      }
+    },
+    "source_citations": [
+      {
+        "file": "DMA_Enabled/main/camera_h264_stream.h",
+        "line": 23,
+        "excerpt": "#define CAMERA_H264_STREAM_DEFAULT_CONFIG() \\\n    {                                      \\\n        .capture_width = 1280,             \\\n        .capture_height = 720,             \\\n        .width = 1008,                     \\\n        .height = 576,                     \\\n        .fps = 10,                         \\\n        .bitrate = 300000,                 \\\n        .gop = 5,                          \\\n        .frame_count = 0,                  \\\n        .qp_min = 30,                      \\\n        .qp_max = 44,                      \\\n    }"
+      },
+      {
+        "file": "DMA_Enabled/main/camera_h264_stream.c",
+        "line": 39,
+        "excerpt": "#define CAMERA_BUFFER_COUNT 3"
+      },
+      {
+        "file": "DMA_Enabled/main/camera_h264_stream.c",
+        "line": 233,
+        "excerpt": "ctx->camera_buffer_len = align_cache((size_t)width * height * 2U);"
+      },
+      {
+        "file": "DMA_Enabled/main/camera_h264_stream.c",
+        "line": 254,
+        "excerpt": "for (size_t i = 0; i < CAMERA_BUFFER_COUNT; i++) {\n        ctx->camera_buffers[i] = esp_cam_ctlr_alloc_buffer(\n            ctx->cam_ctlr,\n            ctx->camera_buffer_len,\n            MALLOC_CAP_SPIRAM | MALLOC_CAP_DMA | MALLOC_CAP_8BIT\n        );\n        ESP_RETURN_ON_FALSE(ctx->camera_buffers[i] != NULL, ESP_ERR_NO_MEM, TAG, \"camera buffer allocation failed\");"
+      },
+      {
+        "file": "DMA_Enabled/main/camera_h264_stream.c",
+        "line": 342,
+        "excerpt": "ctx->encoder_input_len = align_cache((size_t)width * height * 3U / 2U);\n    ctx->h264_buffer_len = ctx->encoder_input_len;"
+      },
+      {
+        "file": "DMA_Enabled/main/camera_h264_stream.c",
+        "line": 345,
+        "excerpt": "ctx->encoder_input = heap_caps_aligned_alloc(\n        CACHE_LINE_SIZE,\n        ctx->encoder_input_len,\n        MALLOC_CAP_SPIRAM | MALLOC_CAP_8BIT\n    );"
+      },
+      {
+        "file": "DMA_Enabled/main/camera_h264_stream.c",
+        "line": 352,
+        "excerpt": "ctx->h264_buffer = heap_caps_aligned_alloc(\n        CACHE_LINE_SIZE,\n        ctx->h264_buffer_len,\n        MALLOC_CAP_SPIRAM | MALLOC_CAP_8BIT\n    );"
+      },
+      {
+        "file": "DMA_Enabled/main/camera_h264_stream.c",
+        "line": 359,
+        "excerpt": "ctx->packet_scratch = heap_caps_aligned_alloc(\n        CACHE_LINE_SIZE,\n        ctx->h264_buffer_len,\n        MALLOC_CAP_SPIRAM | MALLOC_CAP_8BIT\n    );"
+      },
+      {
+        "file": "DMA_Enabled/main/h264d_spi_transport.c",
+        "line": 180,
+        "excerpt": "s_queue = xQueueCreateWithCaps(\n        config->queue_len,\n        sizeof(h264d_spi_packet_t),\n        MALLOC_CAP_SPIRAM | MALLOC_CAP_8BIT\n    );"
+      },
+      {
+        "file": "DMA_Enabled/main/h264d_spi_transport.h",
+        "line": 30,
+        "excerpt": ".queue_len = 2048"
+      },
+      {
+        "file": "DMA_Enabled/main/h264d_spi_transport.c",
+        "line": 133,
+        "excerpt": "s_tx_dma = heap_caps_aligned_calloc(\n        64,\n        H264D_PACKET_SIZE,\n        sizeof(uint8_t),\n        MALLOC_CAP_DMA | MALLOC_CAP_INTERNAL\n    );"
+      },
+      {
+        "file": "DMA_Enabled/main/h264d_spi_transport.c",
+        "line": 139,
+        "excerpt": "s_rx_dma = heap_caps_aligned_calloc(\n        64,\n        H264D_PACKET_SIZE,\n        sizeof(uint8_t),\n        MALLOC_CAP_DMA | MALLOC_CAP_INTERNAL\n    );"
+      },
+      {
+        "file": "DMA_Enabled/main/h264d_spi_transport.c",
+        "line": 22,
+        "excerpt": "#define SPI_TASK_STACK 4096"
+      },
+      {
+        "file": "DMA_Enabled/sdkconfig.defaults",
+        "line": 7,
+        "excerpt": "CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192"
+      },
+      {
+        "file": "DMA_Enabled/sdkconfig.defaults",
+        "line": 2,
+        "excerpt": "CONFIG_ESP32P4_SELECTS_REV_LESS_V3=y"
+      },
+      {
+        "file": "DMA_Enabled/sdkconfig.defaults",
+        "line": 22,
+        "excerpt": "CONFIG_CAMERA_OV2710_MIPI_DEFAULT_FMT_RAW10_1280X720_25FPS=y"
+      }
+    ]
+  },
+  "nrf9151_tx": {
+    "role": "TX",
+    "abi_assumption": "uint16_t is 2 bytes; uint8_t is 1 byte; ordinary 2-byte struct alignment. K_MSGQ buffer alignment applies to the array start, not padding each 702-byte item.",
+    "dect_bundle_structure_bytes": 702,
+    "tx_queue": {
+      "elements": 128,
+      "each_bytes": 702,
+      "bytes": 89856,
+      "KiB": 87.75,
+      "MiB": 0.085693359375
+    },
+    "pending_bundle": {
+      "bytes": 702,
+      "KiB": 0.685546875,
+      "MiB": 0.0006694793701171875
+    },
+    "spi_rx_tx_buffers": {
+      "count": 2,
+      "each_bytes": 64,
+      "bytes": 128,
+      "KiB": 0.125,
+      "MiB": 0.0001220703125
+    },
+    "selected_persistent_buffers_subtotal": {
+      "bytes": 90686,
+      "KiB": 88.560546875,
+      "MiB": 0.08648490905761719
+    },
+    "configured_stacks_and_heap": {
+      "main_stack_bytes": 8192,
+      "workqueue_stack_bytes": 4096,
+      "tx_dect_stack_bytes": 4096,
+      "tx_spi_stack_bytes": 4096,
+      "heap_pool_bytes": 4096,
+      "bytes": 24576,
+      "KiB": 24.0,
+      "MiB": 0.0234375
+    },
+    "selected_buffers_and_configured_stacks_heap_subtotal": {
+      "bytes": 115262,
+      "KiB": 112.560546875,
+      "MiB": 0.10992240905761719
+    },
+    "not_double_counted": "The tx_dect_thread local bundle resides within its configured stack.",
+    "rx_only_excluded": [
+      "16384-byte UART output ring",
+      "65536-byte NAL reassembly buffer",
+      "RX queue and RX task stacks"
+    ],
+    "source_citations": [
+      {
+        "file": "nrf9151_dect_video/src/main.c",
+        "line": 70,
+        "excerpt": "struct dect_bundle {\n\tuint16_t len;\n\tuint8_t data[DECT_VIDEO_PHY_MAX_SIZE];\n};"
+      },
+      {
+        "file": "nrf9151_dect_video/src/main.c",
+        "line": 99,
+        "excerpt": "K_MSGQ_DEFINE(tx_bundle_queue, sizeof(struct dect_bundle), CONFIG_H264D_DECT_TX_QUEUE_LEN, 4);"
+      },
+      {
+        "file": "nrf9151_dect_video/Kconfig",
+        "line": 46,
+        "excerpt": "config H264D_DECT_TX_QUEUE_LEN\n\tint \"TX DECT bundle queue length\"\n\tdefault 128"
+      },
+      {
+        "file": "nrf9151_dect_video/src/main.c",
+        "line": 109,
+        "excerpt": "static uint8_t spi_rx_packet[H264D_PACKET_SIZE] __aligned(4);\nstatic uint8_t spi_tx_dummy[H264D_PACKET_SIZE] __aligned(4);\nstatic struct dect_bundle tx_pending_bundle;"
+      },
+      {
+        "file": "nrf9151_dect_video/src/main.c",
+        "line": 741,
+        "excerpt": "K_THREAD_DEFINE(tx_dect_thread_id, 4096, tx_dect_thread, NULL, NULL, NULL, TX_DECT_THREAD_PRIORITY, 0, 0);\nK_THREAD_DEFINE(tx_spi_thread_id, 4096, tx_spi_thread, NULL, NULL, NULL, TX_SPI_THREAD_PRIORITY, 0, 0);"
+      },
+      {
+        "file": "nrf9151_dect_video/prj.conf",
+        "line": 19,
+        "excerpt": "CONFIG_MAIN_STACK_SIZE=8192\nCONFIG_SYSTEM_WORKQUEUE_STACK_SIZE=4096\nCONFIG_HEAP_MEM_POOL_SIZE=4096"
+      },
+      {
+        "file": "nrf9151_dect_video/prj_tx.conf",
+        "line": 1,
+        "excerpt": "CONFIG_H264D_DECT_ROLE_TX=y"
+      },
+      {
+        "file": "nrf9151_dect_video/src/main.c",
+        "line": 464,
+        "excerpt": "nrf_modem_dect_phy_activate(NRF_MODEM_DECT_PHY_RADIO_MODE_LOW_LATENCY)"
+      }
+    ]
+  },
+  "dma_comparison": {
+    "selected_buffer_and_stack_totals_identical": true,
+    "changes": [
+      "SPI DMA disabled -> automatic DMA channel",
+      "SPI driver transaction queue depth 1 -> 2"
+    ],
+    "unquantified": "Driver/descriptor allocations may change; equal explicit buffers do not establish equal total RAM or power."
+  },
+  "source_manifest": [
+    {
+      "relative_path": "esp32_p4_h264_spi/main/camera_h264_stream.c",
+      "absolute_path": "/Users/antonio/Documents/Embedded_Variant_Comparison_2026-11-25/firmware_source/esp32_p4_h264_spi/main/camera_h264_stream.c",
+      "sha256": "261fddfdd852bf3edff2bf19712f08a067a2f923c2820fc582a8ee76c4303179"
+    },
+    {
+      "relative_path": "esp32_p4_h264_spi/main/camera_h264_stream.h",
+      "absolute_path": "/Users/antonio/Documents/Embedded_Variant_Comparison_2026-11-25/firmware_source/esp32_p4_h264_spi/main/camera_h264_stream.h",
+      "sha256": "d1c07ccf95544e6d072ba6e64632ae3effe7f3a8b12c79a8b531baa21779e799"
+    },
+    {
+      "relative_path": "esp32_p4_h264_spi/main/h264d_spi_transport.c",
+      "absolute_path": "/Users/antonio/Documents/Embedded_Variant_Comparison_2026-11-25/firmware_source/esp32_p4_h264_spi/main/h264d_spi_transport.c",
+      "sha256": "8a54a0709e9e2387fc66bcc4be09e0e8f1d46efc16ea5e2390453c6707537373"
+    },
+    {
+      "relative_path": "esp32_p4_h264_spi/main/h264d_spi_transport.h",
+      "absolute_path": "/Users/antonio/Documents/Embedded_Variant_Comparison_2026-11-25/firmware_source/esp32_p4_h264_spi/main/h264d_spi_transport.h",
+      "sha256": "22760241bf414536a2abb312a3ff2290f6c25779306b597e7e2f8e07dbbf8ae6"
+    },
+    {
+      "relative_path": "esp32_p4_h264_spi/main/h264d_packet.h",
+      "absolute_path": "/Users/antonio/Documents/Embedded_Variant_Comparison_2026-11-25/firmware_source/esp32_p4_h264_spi/main/h264d_packet.h",
+      "sha256": "9e116a3dabf42e13b353c7554aed5e5184119ae9e76e4c2e175d879d4cc402c3"
+    },
+    {
+      "relative_path": "esp32_p4_h264_spi/sdkconfig.defaults",
+      "absolute_path": "/Users/antonio/Documents/Embedded_Variant_Comparison_2026-11-25/firmware_source/esp32_p4_h264_spi/sdkconfig.defaults",
+      "sha256": "d9d05943a72149eafb321a1babc0c55d53c739ef94cedfaa8d67d409b0ca3f3d"
+    },
+    {
+      "relative_path": "DMA_Enabled/main/camera_h264_stream.c",
+      "absolute_path": "/Users/antonio/Documents/Embedded_Variant_Comparison_2026-11-25/firmware_source/DMA_Enabled/main/camera_h264_stream.c",
+      "sha256": "261fddfdd852bf3edff2bf19712f08a067a2f923c2820fc582a8ee76c4303179"
+    },
+    {
+      "relative_path": "DMA_Enabled/main/camera_h264_stream.h",
+      "absolute_path": "/Users/antonio/Documents/Embedded_Variant_Comparison_2026-11-25/firmware_source/DMA_Enabled/main/camera_h264_stream.h",
+      "sha256": "810213271bf1b244063745e345491dc48deb9e96ae0306914b3c844838d94397"
+    },
+    {
+      "relative_path": "DMA_Enabled/main/h264d_spi_transport.c",
+      "absolute_path": "/Users/antonio/Documents/Embedded_Variant_Comparison_2026-11-25/firmware_source/DMA_Enabled/main/h264d_spi_transport.c",
+      "sha256": "12b3cb24bfdb50c2988121913070c023d610b496a2f03598e0d99eee0b85bdfd"
+    },
+    {
+      "relative_path": "DMA_Enabled/main/h264d_spi_transport.h",
+      "absolute_path": "/Users/antonio/Documents/Embedded_Variant_Comparison_2026-11-25/firmware_source/DMA_Enabled/main/h264d_spi_transport.h",
+      "sha256": "22760241bf414536a2abb312a3ff2290f6c25779306b597e7e2f8e07dbbf8ae6"
+    },
+    {
+      "relative_path": "DMA_Enabled/main/h264d_packet.h",
+      "absolute_path": "/Users/antonio/Documents/Embedded_Variant_Comparison_2026-11-25/firmware_source/DMA_Enabled/main/h264d_packet.h",
+      "sha256": "9e116a3dabf42e13b353c7554aed5e5184119ae9e76e4c2e175d879d4cc402c3"
+    },
+    {
+      "relative_path": "DMA_Enabled/sdkconfig.defaults",
+      "absolute_path": "/Users/antonio/Documents/Embedded_Variant_Comparison_2026-11-25/firmware_source/DMA_Enabled/sdkconfig.defaults",
+      "sha256": "d9d05943a72149eafb321a1babc0c55d53c739ef94cedfaa8d67d409b0ca3f3d"
+    },
+    {
+      "relative_path": "nrf9151_dect_video/src/main.c",
+      "absolute_path": "/Users/antonio/Documents/Embedded_Variant_Comparison_2026-11-25/firmware_source/nrf9151_dect_video/src/main.c",
+      "sha256": "e12509b3f8b26a247dbb91a34dbf60d514985aecc256c20ae25dd1bd8790799a"
+    },
+    {
+      "relative_path": "nrf9151_dect_video/prj.conf",
+      "absolute_path": "/Users/antonio/Documents/Embedded_Variant_Comparison_2026-11-25/firmware_source/nrf9151_dect_video/prj.conf",
+      "sha256": "b2ed1992d0920369be58d8f379b969f48ebf1835af24de4499de9c4366db248b"
+    },
+    {
+      "relative_path": "nrf9151_dect_video/Kconfig",
+      "absolute_path": "/Users/antonio/Documents/Embedded_Variant_Comparison_2026-11-25/firmware_source/nrf9151_dect_video/Kconfig",
+      "sha256": "c9b15d0cd997fe70bc1e1934c60d8932e0ca1d64c385b5d9370977d4a7ab2c55"
+    },
+    {
+      "relative_path": "nrf9151_dect_video/prj_tx.conf",
+      "absolute_path": "/Users/antonio/Documents/Embedded_Variant_Comparison_2026-11-25/firmware_source/nrf9151_dect_video/prj_tx.conf",
+      "sha256": "7b09135414aebca29c2613a7e3d624f9aa0a67b0bab09ef02d97556b1fc62915"
+    }
+  ],
+  "semantic_checks": "Passed: exact buffer sizes, stack/heap configuration, TX-only partition, and standard/DMA difference assertions."
+}

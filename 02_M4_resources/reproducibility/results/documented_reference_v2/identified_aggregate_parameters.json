@@ -1,0 +1,34 @@
+{
+  "method": "Closed-form aggregate moment matching plus one shared nonnegative latency offset",
+  "new_reference_experiment": true,
+  "not_identified": [
+    "IDR/P class means and variances",
+    "H4DX unit reliability",
+    "saturation service capacity",
+    "off-nominal encoder response",
+    "separate capture, radio scheduling and decoder delays"
+  ],
+  "pooled_latency_target_ms": 481.4,
+  "pooling_weights_provenance": "Assumed equal scenario weights; original latency observation counts are unavailable",
+  "scenario_latency_pooling_weights": [
+    0.5,
+    0.5
+  ],
+  "scenarios": [
+    {
+      "available_image_fraction": 0.82,
+      "decoded_image_mean_bytes": 2522.8658536585367,
+      "duration_s": 60.0,
+      "name": "static",
+      "reference_psnr_y_db": 38.5
+    },
+    {
+      "available_image_fraction": 0.8099999999999999,
+      "decoded_image_mean_bytes": 4035.493827160494,
+      "duration_s": 180.0,
+      "name": "dynamic",
+      "reference_psnr_y_db": 32.5
+    }
+  ],
+  "shared_latency_offset_ms": 350.4126206752743
+}

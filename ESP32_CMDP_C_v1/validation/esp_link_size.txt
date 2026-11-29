@@ -1,0 +1,29 @@
+ESP-IDF size tool output for the standalone benchmark; NOT runtime peak RAM.
+Memory Type Usage Summary                            
+┏━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Memory            ┃              ┃          ┃                ┃               ┃
+┃ Type/Section      ┃ Used [bytes] ┃ Used [%] ┃ Remain [bytes] ┃ Total [bytes] ┃
+┡━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ Flash             │       150398 │          │                │               │
+│    .text          │       108834 │          │                │               │
+│    .rodata        │        41028 │          │                │               │
+│    .init_array    │          264 │          │                │               │
+│    .appdesc       │          256 │          │                │               │
+│    .tdata         │           16 │          │                │               │
+│ DIRAM             │        83308 │    14.45 │         493156 │        576464 │
+│    .text          │        56572 │     9.81 │                │               │
+│    .bss           │        14936 │     2.59 │                │               │
+│    .data          │        11800 │     2.05 │                │               │
+│ HP core RAM       │          144 │     1.76 │           8048 │          8192 │
+│    .text          │           84 │     1.03 │                │               │
+│    .data          │           60 │     0.73 │                │               │
+│ LP RAM            │           24 │     0.07 │          32744 │         32768 │
+│    .rtc_reserved  │           24 │     0.07 │                │               │
+└───────────────────┴──────────────┴──────────┴────────────────┴───────────────┘
+Total image size: 218650 bytes (.bin may be padded larger)
+Note: The reported total sizes may be smaller than those in the technical 
+reference manual due to reserved memory and application configuration. The total
+flash size available for the application is not included by default, as it 
+cannot be reliably determined due to the presence of other data like the 
+bootloader, partition table, and application partition size.
+

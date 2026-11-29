@@ -1,0 +1,19 @@
+\begin{table*}[!t]
+\centering
+\caption{\hl{Matched model-based horizon comparison with beam width eight. Times are local Apple M4 Python decision times across twelve decisions, not drone measurements; quality is the specified proxy.}}
+\label{tab:reviewer2_horizons}
+\small
+\renewcommand{\arraystretch}{1.13}
+\begin{tabularx}{\textwidth}{lrrrrrX}
+\hline
+\hl{Scenario} & \hl{H} & \hl{Images/s} & \hl{Latency (ms)} & \hl{Quality (dB)} & \hl{Evaluations} & \hl{Local median / p95 (ms)}\\
+\hline
+\hl{Static} & \hl{1} & \hl{5.2} & \hl{462.8} & \hl{42.7} & \hl{5,184} & \hl{114.8 / 119.6}\\
+\hl{Static} & \hl{2} & \hl{6.2} & \hl{462.5} & \hl{42.9} & \hl{43,200} & \hl{1043.0 / 1088.4}\\
+\hl{Static} & \hl{3} & \hl{6.2} & \hl{459.5} & \hl{42.9} & \hl{77,760} & \hl{1996.6 / 2063.0}\\
+\hl{Dynamic} & \hl{1} & \hl{7.0} & \hl{464.8} & \hl{32.9} & \hl{5,184} & \hl{336.4 / 369.9}\\
+\hl{Dynamic} & \hl{2} & \hl{6.1} & \hl{465.5} & \hl{33.0} & \hl{43,200} & \hl{3034.8 / 3076.3}\\
+\hl{Dynamic} & \hl{3} & \hl{6.6} & \hl{465.6} & \hl{33.0} & \hl{77,760} & \hl{5745.3 / 6053.3}\\
+\hline
+\end{tabularx}
+\end{table*}

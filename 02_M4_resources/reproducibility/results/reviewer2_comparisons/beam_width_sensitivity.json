@@ -1,0 +1,50 @@
+[
+  {
+    "scenario": "static",
+    "strategy": "H1",
+    "identical_action_sequence": true,
+    "decoded_fps_difference_B8_minus_B4": 0.0,
+    "latency_ms_difference_B8_minus_B4": 0.0,
+    "psnr_y_db_difference_B8_minus_B4": 0.0
+  },
+  {
+    "scenario": "static",
+    "strategy": "H2",
+    "identical_action_sequence": true,
+    "decoded_fps_difference_B8_minus_B4": 0.0,
+    "latency_ms_difference_B8_minus_B4": 0.0,
+    "psnr_y_db_difference_B8_minus_B4": 0.0
+  },
+  {
+    "scenario": "static",
+    "strategy": "H3",
+    "identical_action_sequence": true,
+    "decoded_fps_difference_B8_minus_B4": 0.0,
+    "latency_ms_difference_B8_minus_B4": 0.0,
+    "psnr_y_db_difference_B8_minus_B4": 0.0
+  },
+  {
+    "scenario": "dynamic",
+    "strategy": "H1",
+    "identical_action_sequence": true,
+    "decoded_fps_difference_B8_minus_B4": 0.0,
+    "latency_ms_difference_B8_minus_B4": 0.0,
+    "psnr_y_db_difference_B8_minus_B4": 0.0
+  },
+  {
+    "scenario": "dynamic",
+    "strategy": "H2",
+    "identical_action_sequence": false,
+    "decoded_fps_difference_B8_minus_B4": 0.0,
+    "latency_ms_difference_B8_minus_B4": -0.024561308706438467,
+    "psnr_y_db_difference_B8_minus_B4": 0.0
+  },
+  {
+    "scenario": "dynamic",
+    "strategy": "H3",
+    "identical_action_sequence": false,
+    "decoded_fps_difference_B8_minus_B4": -0.4055555555555559,
+    "latency_ms_difference_B8_minus_B4": 0.84085263245953,
+    "psnr_y_db_difference_B8_minus_B4": 0.08789875223186527
+  }
+]

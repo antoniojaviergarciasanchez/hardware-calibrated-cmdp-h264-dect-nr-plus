@@ -1,0 +1,36 @@
+{
+  "version": "2.0-reference-2026-10-21",
+  "evidence_scope": "New explicitly specified reference experiment, not recovered historical controller settings or new hardware measurements",
+  "reward": {
+    "weights": {"quality": 1.0, "latency": 0.2, "age": 0.2, "undecodable": 2.0, "change": 0.05},
+    "normalizers": {"quality_db": 40.0, "latency_ms": 500.0, "age_ms": 500.0},
+    "discount": 0.95,
+    "provenance": "Prespecified design preferences for the new reference experiment, not fitted or recovered historical weights"
+  },
+  "action_change": {
+    "component_weights": [0.2, 0.2, 0.2, 0.2, 0.2],
+    "numeric_rule": "absolute difference divided by catalog range",
+    "categorical_rule": "Hamming distance, zero for equal recovery modes and one otherwise"
+  },
+  "closure_assumptions": {
+    "offered_h4dx_service_bps": 450000.0,
+    "h4dx_delivery_ratio": 1.0,
+    "idr_to_p_size_ratio": 3.0,
+    "within_class_size_cv": 0.0,
+    "frame_rate_size_exponent": 0.5,
+    "quality_gain_db_per_bitrate_doubling": 6.0,
+    "freshness_limit_ms": 500.0,
+    "parameter_sets_present": true,
+    "provenance": "Explicit unmeasured closure assumptions. Aggregate hardware targets do not identify these quantities."
+  },
+  "execution": {
+    "planning_loss_seed": 20261021,
+    "execution_loss_seed": 20261022,
+    "latency_offset_ms": 0.0,
+    "latency_offset_rule": "Fit one shared nonnegative offset to the pooled 481.4-ms target after baseline network propagation; equal scenario weights are a stated assumption",
+    "cpu_model": "432-candidate algorithmic budget only; no processor-time or energy normalization is available",
+    "candidate_evaluation_budget": 432,
+    "empty_feasible_set": "Apply explicit recovery fallback and log feasible=false; never call fallback safe",
+    "tie_order": ["maximum queue pressure", "video age", "action change", "stable catalog order"]
+  }
+}

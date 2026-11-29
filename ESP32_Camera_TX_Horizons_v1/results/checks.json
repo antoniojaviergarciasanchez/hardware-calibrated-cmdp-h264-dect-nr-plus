@@ -1,0 +1,12 @@
+{
+  "cases": 6,
+  "sensitivity_cases": 18,
+  "all_records_transmitted_exactly_once": true,
+  "tx_intervals_nonoverlapping": true,
+  "no_source_skip_purge_overflow_or_radio_overflow": true,
+  "means_decompose_as_spi_plus_radio_tail": true,
+  "all_packets_fit_MCS4_TBS_and_700byte_limit": true,
+  "capture_and_encoding_time_measured": false,
+  "physical_planner_schedule_integrated": false,
+  "full_board_electrical_energy_measured": false
+}

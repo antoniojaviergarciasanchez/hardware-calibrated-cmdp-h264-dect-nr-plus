@@ -1,0 +1,16 @@
+{
+  "scene": "dynamic",
+  "horizon": 1,
+  "repeat": 3,
+  "wall_process_work_s": 3.9724957500002347,
+  "cpu_user_s": 3.9604649999999997,
+  "cpu_system_s": 0.007350000000000001,
+  "peak_rss_bytes": 22200320,
+  "peak_rss_MiB": 21.171875,
+  "rss_scope": "macOS ru_maxrss process lifetime high-water resident set, includes Python, imports, input loading, planning, execution, retained output rows and export; not incremental planner memory",
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "platform": "macOS-15.5-arm64-arm-64bit",
+  "cpu": "Apple M4",
+  "energy_joules": null,
+  "energy_status": "Not measured; powermetrics requires administrator privileges unavailable in this session."
+}

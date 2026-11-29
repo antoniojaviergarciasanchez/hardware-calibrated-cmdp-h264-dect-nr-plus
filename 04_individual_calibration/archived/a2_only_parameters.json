@@ -1,0 +1,52 @@
+{
+  "latency_fit_observations": [
+    {
+      "action": "a2",
+      "measured_ms": 453.2934,
+      "scene": "static",
+      "service_prediction_no_offset_ms": 95.76536462387686
+    },
+    {
+      "action": "a2",
+      "measured_ms": 529.3066,
+      "scene": "dynamic",
+      "service_prediction_no_offset_ms": 173.6813540319442
+    }
+  ],
+  "latency_offset_ms": 356.72296337400877,
+  "moment_diagnostics": [
+    {
+      "alpha": 0.8272727272727272,
+      "beta": 2031.7833747019174,
+      "mu": 2456.0018815078124,
+      "q0": 38.380942001925625,
+      "scene": "static"
+    },
+    {
+      "alpha": 0.8181818181818181,
+      "beta": 3234.9623563689743,
+      "mu": 3953.8428800065244,
+      "q0": 32.280942001925624,
+      "scene": "dynamic"
+    }
+  ],
+  "scenes": [
+    {
+      "available_image_fraction": 0.8272727272727272,
+      "decoded_image_mean_bytes": 2456.0018815078124,
+      "duration_s": 60.0,
+      "name": "static",
+      "reference_psnr_y_db": 38.380942001925625
+    },
+    {
+      "available_image_fraction": 0.8181818181818181,
+      "decoded_image_mean_bytes": 3953.8428800065244,
+      "duration_s": 180.0,
+      "name": "dynamic",
+      "reference_psnr_y_db": 32.280942001925624
+    }
+  ],
+  "training_actions": [
+    "a2"
+  ]
+}

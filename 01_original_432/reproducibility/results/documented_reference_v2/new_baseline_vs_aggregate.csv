@@ -1,0 +1,9 @@
+scenario,metric,hardware_aggregate,new_reference_output,relative_difference_percent,interpretation
+static,decoded_fps,8.2,8.2,0.0,"in-sample closure diagnostic, not independent validation or historical 2.8-percent result"
+static,bitrate_kbps,165.5,165.5088,0.005317220543811427,"in-sample closure diagnostic, not independent validation or historical 2.8-percent result"
+static,psnr_y_db,38.5,38.5,0.0,"in-sample closure diagnostic, not independent validation or historical 2.8-percent result"
+static,latency_ms,481.4,444.1571838245512,-7.736355665859733,"in-sample closure diagnostic, not independent validation or historical 2.8-percent result"
+dynamic,decoded_fps,8.1,8.094444444444445,-0.06858710562413145,"in-sample closure diagnostic, not independent validation or historical 2.8-percent result"
+dynamic,bitrate_kbps,261.5,261.382,-0.04512428298278967,"in-sample closure diagnostic, not independent validation or historical 2.8-percent result"
+dynamic,psnr_y_db,32.5,32.5,0.0,"in-sample closure diagnostic, not independent validation or historical 2.8-percent result"
+dynamic,latency_ms,481.4,518.6428161754486,7.736355665859709,"in-sample closure diagnostic, not independent validation or historical 2.8-percent result"

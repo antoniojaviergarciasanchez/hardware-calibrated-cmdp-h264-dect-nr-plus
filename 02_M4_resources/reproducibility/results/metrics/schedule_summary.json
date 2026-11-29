@@ -1,0 +1,11 @@
+{
+  "candidate_evaluations": 5616,
+  "catalog_size": 432,
+  "epochs": 13,
+  "fixed_latency_violation_percent": 38.46153846153846,
+  "fixed_mean_latency_ms": 493.46153846153845,
+  "fixed_mean_psnr_y_db": 32.746153846153845,
+  "schedule_latency_violation_percent": 0.0,
+  "schedule_mean_latency_ms": 454.0,
+  "schedule_mean_psnr_y_db": 33.323076923076925
+}

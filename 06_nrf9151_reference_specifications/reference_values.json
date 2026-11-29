@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "prepared_date": "2026-11-25",
+  "title": "nRF9151 manufacturer reference specifications and arithmetic",
+  "evidence_class": "manufacturer_reference_and_derived_arithmetic",
+  "platform_identification": {
+    "modem_platform": "Qartia DECT NR+",
+    "device": "Nordic Semiconductor nRF9151",
+    "identity_provenance": "Platform-author confirmation for this revision",
+    "configured_power_level_code": 13,
+    "configured_power_level_provenance": "Platform-author confirmation; manufacturer mapping in source current_dect_nr",
+    "rf_output_dbm": 19,
+    "rf_output_mw_rounded_4dp": 79.4328,
+    "rf_output_conversion": "P_mW = 10 ** (P_dBm / 10)",
+    "not_electrical_supply_power": true
+  },
+  "sources": {
+    "memory": {
+      "title": "Nordic Semiconductor nRF9151 Product Specification: Memory",
+      "url": "https://docs.nordicsemi.com/r/bundle/ps_nrf9151/page/memory.html",
+      "accessed_date": "2026-11-25"
+    },
+    "current_dect_nr": {
+      "title": "Nordic Semiconductor nRF9151 Product Specification: DECT NR+ current consumption",
+      "url": "https://docs.nordicsemi.com/r/bundle/ps_nrf9151/page/_tmp/alta.nrf9151/autodita/application.current/parameters.id_current_dect_nr.html",
+      "accessed_date": "2026-11-25"
+    },
+    "current_common_conditions": {
+      "title": "Nordic Semiconductor nRF9151 Product Specification: Current consumption, common conditions Table 1",
+      "url": "https://docs.nordicsemi.com/r/bundle/ps_nrf9151/page/chapters/current_consumption/doc/frontpage.html",
+      "accessed_date": "2026-11-25"
+    }
+  },
+  "application_memory_capacity": {
+    "ram_kib": 256,
+    "ram_bytes": 262144,
+    "flash_mib": 1,
+    "flash_bytes": 1048576,
+    "source_id": "memory",
+    "scope": "Installed application-microcontroller capacities; not firmware allocation, process usage, peak memory, or free memory"
+  },
+  "reference_current_conditions": {
+    "supply_voltage_v": 3.7,
+    "temperature_c": 25,
+    "dect_bands": [1, 2, 9, 22],
+    "modem_mode": "minimum_latency",
+    "statistic": "typical",
+    "common_application_cpu": "WFI or WFE sleep",
+    "common_peripherals": "Idle except for a peripheral addressed by the scenario",
+    "common_clocks": "HFCLK=HFINT not running; LFCLK not running",
+    "common_ram_retention": "none",
+    "common_cache_enabled": true,
+    "common_conditions_qualification": "Defaults apply unless overridden by the individual scenario; minimum-latency mode keeps selected modem blocks powered",
+    "source_ids": ["current_dect_nr", "current_common_conditions"],
+    "conditions_verified_on_experimental_board": false
+  },
+  "reference_states": [
+    {
+      "id": "tx",
+      "condition": "Active transmission, any modulation, power-level code 13 (19 dBm)",
+      "typical_current_ma": 235,
+      "derived_supply_power_mw": 869.5,
+      "derived_energy_coefficient_j_per_s": 0.8695
+    },
+    {
+      "id": "rx",
+      "condition": "Active reception, received signal -90 dBm",
+      "typical_current_ma": 47,
+      "derived_supply_power_mw": 173.9,
+      "derived_energy_coefficient_j_per_s": 0.1739
+    },
+    {
+      "id": "idle",
+      "condition": "DECT NR+ enabled, waiting for TX or RX operation",
+      "typical_current_ma": 37,
+      "derived_supply_power_mw": 136.9,
+      "derived_energy_coefficient_j_per_s": 0.1369
+    }
+  ],
+  "conditional_energy": {
+    "formula": "E_ref_J = 0.8695*t_tx_s + 0.1739*t_rx_s + 0.1369*t_idle_s",
+    "requirements": [
+      "Mutually exclusive state dwell times in seconds",
+      "Applicability of the manufacturer's stated operating conditions"
+    ],
+    "state_durations_measured_for_this_supplement": false,
+    "actual_drone_energy_j": null,
+    "embedded_controller_energy_per_decision_j": null,
+    "excluded_effects": [
+      "State transitions and other modem operating modes",
+      "Additional application workload and board losses",
+      "ESP32-P4, camera, other payload electronics, and propulsion"
+    ]
+  },
+  "logical_queue_capacities": {
+    "provenance": "Manuscript record formats and physical queue limits; original paper_config.json interfaces and queues fields",
+    "h264d": {
+      "location": "airborne",
+      "capacity_records": 2048,
+      "record_bytes": 64,
+      "logical_bytes": 131072,
+      "logical_kib": 128
+    },
+    "h4dx": {
+      "location": "airborne",
+      "capacity_units": 128,
+      "header_bytes": 8,
+      "max_records_per_unit": 10,
+      "max_unit_bytes": 648,
+      "logical_bytes_at_max_unit_size": 82944,
+      "logical_kib_at_max_unit_size": 81
+    },
+    "airborne_logical_sum_bytes": 214016,
+    "airborne_logical_sum_kib": 209,
+    "uart": {
+      "location": "ground_receiver",
+      "logical_bytes": 16384,
+      "logical_kib": 16
+    },
+    "firmware_allocations_verified": false,
+    "per_processor_storage_mapping_verified": false,
+    "synchronized_hardware_occupancy_recorded": false,
+    "not_a_process_memory_measurement": true,
+    "cannot_infer_free_nrf9151_ram": true
+  },
+  "archive_preservation": {
+    "known_field": "../01_original_432/reproducibility/configs/paper_config.json: radio.transmit_power_field",
+    "archived_value": 13,
+    "confirmed_interpretation": "Modem transmit-power level code 13 corresponds to 19 dBm; historical wording 13 dBm is corrected in the revised presentation",
+    "unverified_other_fields_reinterpreted": false,
+    "original_configurations_modified": false,
+    "archived_results_modified": false,
+    "archived_checksums_modified": false,
+    "numerical_simulations_rerun": false,
+    "calibration_changed": false
+  },
+  "measurement_boundary": {
+    "new_drone_measurements": false,
+    "m4_resources_location": "../02_M4_resources",
+    "m4_resource_evidence_replaced": false,
+    "embedded_controller_peak_memory_measured": false,
+    "reference_values_are_guaranteed_upper_bounds": false
+  }
+}

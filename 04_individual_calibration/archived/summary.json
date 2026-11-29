@@ -1,0 +1,98 @@
+{
+  "a0_control": {
+    "a0": {
+      "max_linear_relative_error_percent": 0.06858710562413145,
+      "max_psnr_error_db": 7.105427357601002e-15,
+      "max_relative_residual_percent": 0.06858710562413145,
+      "observation_count": 7,
+      "role": "fit",
+      "sum_squared_normalized_residuals": 6.768664806918175e-07,
+      "worst_metric": "decoded_fps",
+      "worst_scene": "dynamic"
+    },
+    "a1": {
+      "max_linear_relative_error_percent": 1.8831162591207602,
+      "max_psnr_error_db": 0.053494522816265544,
+      "max_relative_residual_percent": 1.8831162591207602,
+      "observation_count": 8,
+      "role": "held_out",
+      "sum_squared_normalized_residuals": 0.0007697975868875334,
+      "worst_metric": "latency_ms",
+      "worst_scene": "dynamic"
+    },
+    "a2": {
+      "max_linear_relative_error_percent": 1.5883798882681541,
+      "max_psnr_error_db": 0.21905799807443316,
+      "max_relative_residual_percent": 1.5883798882681541,
+      "observation_count": 8,
+      "role": "held_out",
+      "sum_squared_normalized_residuals": 0.0006726253245576387,
+      "worst_metric": "bitrate_kbps",
+      "worst_scene": "static"
+    }
+  },
+  "a1_only": {
+    "a0": {
+      "max_linear_relative_error_percent": 1.6182880161127933,
+      "max_psnr_error_db": 0.05349452281631528,
+      "max_relative_residual_percent": 1.6182880161127933,
+      "observation_count": 7,
+      "role": "held_out",
+      "sum_squared_normalized_residuals": 0.0005478989035256891,
+      "worst_metric": "bitrate_kbps",
+      "worst_scene": "static"
+    },
+    "a1": {
+      "max_linear_relative_error_percent": 0.5290980894560775,
+      "max_psnr_error_db": 7.105427357601002e-15,
+      "max_relative_residual_percent": 0.5290980894560775,
+      "observation_count": 8,
+      "role": "fit",
+      "sum_squared_normalized_residuals": 5.310172322439071e-05,
+      "worst_metric": "latency_ms",
+      "worst_scene": "dynamic"
+    },
+    "a2": {
+      "max_linear_relative_error_percent": 2.3456790123456708,
+      "max_psnr_error_db": 0.16556347525811077,
+      "max_relative_residual_percent": 2.3456790123456708,
+      "observation_count": 8,
+      "role": "held_out",
+      "sum_squared_normalized_residuals": 0.0011527487488105887,
+      "worst_metric": "decoded_fps",
+      "worst_scene": "dynamic"
+    }
+  },
+  "a2_only": {
+    "a0": {
+      "max_linear_relative_error_percent": 2.0435045317220575,
+      "max_psnr_error_db": 0.21905799807430526,
+      "max_relative_residual_percent": 2.0435045317220575,
+      "observation_count": 7,
+      "role": "held_out",
+      "sum_squared_normalized_residuals": 0.0007789543515960688,
+      "worst_metric": "bitrate_kbps",
+      "worst_scene": "static"
+    },
+    "a1": {
+      "max_linear_relative_error_percent": 3.1733914170712088,
+      "max_psnr_error_db": 0.16556347525816406,
+      "max_relative_residual_percent": 3.1733914170712088,
+      "observation_count": 8,
+      "role": "held_out",
+      "sum_squared_normalized_residuals": 0.0019964532974458093,
+      "worst_metric": "latency_ms",
+      "worst_scene": "dynamic"
+    },
+    "a2": {
+      "max_linear_relative_error_percent": 0.2073878175623575,
+      "max_psnr_error_db": 9.237055564881302e-14,
+      "max_relative_residual_percent": 0.2073878175623575,
+      "observation_count": 8,
+      "role": "fit",
+      "sum_squared_normalized_residuals": 1.5111218773149385e-05,
+      "worst_metric": "latency_ms",
+      "worst_scene": "dynamic"
+    }
+  }
+}

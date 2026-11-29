@@ -1,0 +1,51 @@
+test_budget (test_bounded_planning.BoundedPlanningTests.test_budget) ... ok
+test_counts (test_bounded_planning.BoundedPlanningTests.test_counts) ... ok
+test_domain_one_step_matches_reference_selector (test_bounded_planning.BoundedPlanningTests.test_domain_one_step_matches_reference_selector) ... ok
+test_empty_feasible_set (test_bounded_planning.BoundedPlanningTests.test_empty_feasible_set) ... ok
+test_feasible_pruning (test_bounded_planning.BoundedPlanningTests.test_feasible_pruning) ... ok
+test_invalid_inputs (test_bounded_planning.BoundedPlanningTests.test_invalid_inputs) ... ok
+test_one_step (test_bounded_planning.BoundedPlanningTests.test_one_step) ... ok
+test_repeatability (test_bounded_planning.BoundedPlanningTests.test_repeatability) ... ok
+test_unpruned_small_tree (test_bounded_planning.BoundedPlanningTests.test_unpruned_small_tree) ... ok
+test_fragmentation_and_aggregation (test_model.ModelEquationTests.test_fragmentation_and_aggregation) ... ok
+test_goodput_and_loss_probability (test_model.ModelEquationTests.test_goodput_and_loss_probability) ... ok
+test_h4dx_size_at_paper_aggregation (test_model.ModelEquationTests.test_h4dx_size_at_paper_aggregation) ... ok
+test_queue_pressure_uses_largest_normalized_queue (test_model.ModelEquationTests.test_queue_pressure_uses_largest_normalized_queue) ... ok
+test_service_is_bounded_by_request_pacing (test_model.ModelEquationTests.test_service_is_bounded_by_request_pacing) ... ok
+test_uart_serialization (test_model.ModelEquationTests.test_uart_serialization) ... ok
+test_action_catalog_and_schedule (test_paper_results.PaperResultRegressionTests.test_action_catalog_and_schedule) ... ok
+test_calibration_residual (test_paper_results.PaperResultRegressionTests.test_calibration_residual) ... ok
+test_original_qarc_matched_workload (test_paper_results.PaperResultRegressionTests.test_original_qarc_matched_workload) ... ok
+test_qarc_inspired_sensitivity (test_paper_results.PaperResultRegressionTests.test_qarc_inspired_sensitivity) ... ok
+test_empty_feasible_set_is_not_safe_claim (test_planning.PlanningTests.test_empty_feasible_set_is_not_safe_claim) ... ok
+test_horizon_changes_choice_on_toy_problem (test_planning.PlanningTests.test_horizon_changes_choice_on_toy_problem) ... ok
+test_invalid_discount (test_planning.PlanningTests.test_invalid_discount) ... ok
+test_one_step_matches_greedy (test_planning.PlanningTests.test_one_step_matches_greedy) ... ok
+test_prunes_infeasible_branch (test_planning.PlanningTests.test_prunes_infeasible_branch) ... ok
+test_shared_prefix_counts (test_planning.PlanningTests.test_shared_prefix_counts) ... ok
+test_action_change_endpoints (test_reference_dynamics.ReferenceDynamicsTests.test_action_change_endpoints) ... ok
+test_all_432_actions_have_finite_bounded_transitions (test_reference_dynamics.ReferenceDynamicsTests.test_all_432_actions_have_finite_bounded_transitions) ... ok
+test_change_is_bounded_symmetric_over_catalog (test_reference_dynamics.ReferenceDynamicsTests.test_change_is_bounded_symmetric_over_catalog) ... ok
+test_complete_idr_restores_recovery_after_loss (test_reference_dynamics.ReferenceDynamicsTests.test_complete_idr_restores_recovery_after_loss) ... ok
+test_continuous_and_split_propagation_match (test_reference_dynamics.ReferenceDynamicsTests.test_continuous_and_split_propagation_match) ... ok
+test_design_and_paper_inputs_not_mutated (test_reference_dynamics.ReferenceDynamicsTests.test_design_and_paper_inputs_not_mutated) ... ok
+test_empty_feasible_set_is_explicit (test_reference_dynamics.ReferenceDynamicsTests.test_empty_feasible_set_is_explicit) ... ok
+test_identified_combinations (test_reference_dynamics.ReferenceDynamicsTests.test_identified_combinations) ... ok
+test_invalid_action_rejected (test_reference_dynamics.ReferenceDynamicsTests.test_invalid_action_rejected) ... ok
+test_loss_realization_is_repeatable (test_reference_dynamics.ReferenceDynamicsTests.test_loss_realization_is_repeatable) ... ok
+test_missing_idr_cannot_restore_decoder (test_reference_dynamics.ReferenceDynamicsTests.test_missing_idr_cannot_restore_decoder) ... ok
+test_missing_parameter_sets_prevent_decoding (test_reference_dynamics.ReferenceDynamicsTests.test_missing_parameter_sets_prevent_decoding) ... ok
+test_numerical_reward_terms (test_reference_dynamics.ReferenceDynamicsTests.test_numerical_reward_terms) ... ok
+test_pure_and_repeatable (test_reference_dynamics.ReferenceDynamicsTests.test_pure_and_repeatable) ... ok
+test_queue_overflow_is_counted (test_reference_dynamics.ReferenceDynamicsTests.test_queue_overflow_is_counted) ... ok
+test_queued_work_keeps_original_aggregation (test_reference_dynamics.ReferenceDynamicsTests.test_queued_work_keeps_original_aggregation) ... ok
+test_radio_overflow_is_counted (test_reference_dynamics.ReferenceDynamicsTests.test_radio_overflow_is_counted) ... ok
+test_reward_preferences_are_monotone (test_reference_dynamics.ReferenceDynamicsTests.test_reward_preferences_are_monotone) ... ok
+test_selector_calls_real_transition_for_every_candidate (test_reference_dynamics.ReferenceDynamicsTests.test_selector_calls_real_transition_for_every_candidate) ... ok
+test_uart_overflow_is_counted (test_reference_dynamics.ReferenceDynamicsTests.test_uart_overflow_is_counted) ... ok
+test_zero_loss_idr_gate_forwards_only_decodable_images (test_reference_dynamics.ReferenceDynamicsTests.test_zero_loss_idr_gate_forwards_only_decodable_images) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 0.328s
+
+OK

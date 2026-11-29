@@ -1,0 +1,370 @@
+{
+  "status": "pass",
+  "scope": "Host C transition parity and error/allocator behavior; not an ESP timing, memory-capacity, energy, or deployment validation.",
+  "compiler_command": [
+    "cc",
+    "-std=c11",
+    "-O2",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-fPIC",
+    "-shared",
+    "-I/Users/antonio/Documents/ESP32_CMDP_C_v1/include",
+    "/Users/antonio/Documents/ESP32_CMDP_C_v1/src/cmdp_calibrations.c",
+    "/Users/antonio/Documents/ESP32_CMDP_C_v1/src/cmdp_config.c",
+    "/Users/antonio/Documents/ESP32_CMDP_C_v1/src/cmdp_planner.c",
+    "/Users/antonio/Documents/ESP32_CMDP_C_v1/src/cmdp_transition.c",
+    "/Users/antonio/Documents/ESP32_CMDP_C_v1/tests/abi.c",
+    "-lm",
+    "-o",
+    "/Users/antonio/Documents/ESP32_CMDP_C_v1/build/libcmdp_edges.dylib"
+  ],
+  "drop_and_recovery": {
+    "transitions": 30,
+    "scalar_comparisons": 1306,
+    "maximum_absolute_float_difference": 0.0,
+    "scenarios": [
+      {
+        "variant": "source_overflow",
+        "recovery_mode": "retain",
+        "transitions": 2,
+        "drops": {
+          "source_overflow": 243,
+          "radio_overflow": 0,
+          "uart_overflow": 0,
+          "stale": 0,
+          "incomplete": 0,
+          "recovery_gate": 0
+        },
+        "invalid_forwarded": 0
+      },
+      {
+        "variant": "source_overflow",
+        "recovery_mode": "drop_old",
+        "transitions": 2,
+        "drops": {
+          "source_overflow": 243,
+          "radio_overflow": 0,
+          "uart_overflow": 0,
+          "stale": 0,
+          "incomplete": 0,
+          "recovery_gate": 0
+        },
+        "invalid_forwarded": 0
+      },
+      {
+        "variant": "source_overflow",
+        "recovery_mode": "idr_gated",
+        "transitions": 2,
+        "drops": {
+          "source_overflow": 243,
+          "radio_overflow": 0,
+          "uart_overflow": 0,
+          "stale": 0,
+          "incomplete": 0,
+          "recovery_gate": 0
+        },
+        "invalid_forwarded": 0
+      },
+      {
+        "variant": "radio_overflow",
+        "recovery_mode": "retain",
+        "transitions": 2,
+        "drops": {
+          "source_overflow": 0,
+          "radio_overflow": 243,
+          "uart_overflow": 0,
+          "stale": 0,
+          "incomplete": 0,
+          "recovery_gate": 0
+        },
+        "invalid_forwarded": 0
+      },
+      {
+        "variant": "radio_overflow",
+        "recovery_mode": "drop_old",
+        "transitions": 2,
+        "drops": {
+          "source_overflow": 0,
+          "radio_overflow": 243,
+          "uart_overflow": 0,
+          "stale": 0,
+          "incomplete": 0,
+          "recovery_gate": 0
+        },
+        "invalid_forwarded": 0
+      },
+      {
+        "variant": "radio_overflow",
+        "recovery_mode": "idr_gated",
+        "transitions": 2,
+        "drops": {
+          "source_overflow": 0,
+          "radio_overflow": 243,
+          "uart_overflow": 0,
+          "stale": 0,
+          "incomplete": 0,
+          "recovery_gate": 0
+        },
+        "invalid_forwarded": 0
+      },
+      {
+        "variant": "uart_overflow",
+        "recovery_mode": "retain",
+        "transitions": 2,
+        "drops": {
+          "source_overflow": 0,
+          "radio_overflow": 0,
+          "uart_overflow": 243,
+          "stale": 0,
+          "incomplete": 0,
+          "recovery_gate": 0
+        },
+        "invalid_forwarded": 0
+      },
+      {
+        "variant": "uart_overflow",
+        "recovery_mode": "drop_old",
+        "transitions": 2,
+        "drops": {
+          "source_overflow": 0,
+          "radio_overflow": 0,
+          "uart_overflow": 243,
+          "stale": 0,
+          "incomplete": 0,
+          "recovery_gate": 0
+        },
+        "invalid_forwarded": 0
+      },
+      {
+        "variant": "uart_overflow",
+        "recovery_mode": "idr_gated",
+        "transitions": 2,
+        "drops": {
+          "source_overflow": 0,
+          "radio_overflow": 0,
+          "uart_overflow": 81,
+          "stale": 0,
+          "incomplete": 0,
+          "recovery_gate": 162
+        },
+        "invalid_forwarded": 0
+      },
+      {
+        "variant": "stale",
+        "recovery_mode": "retain",
+        "transitions": 2,
+        "drops": {
+          "source_overflow": 0,
+          "radio_overflow": 0,
+          "uart_overflow": 0,
+          "stale": 0,
+          "incomplete": 0,
+          "recovery_gate": 0
+        },
+        "invalid_forwarded": 0
+      },
+      {
+        "variant": "stale",
+        "recovery_mode": "drop_old",
+        "transitions": 2,
+        "drops": {
+          "source_overflow": 0,
+          "radio_overflow": 0,
+          "uart_overflow": 0,
+          "stale": 162,
+          "incomplete": 0,
+          "recovery_gate": 0
+        },
+        "invalid_forwarded": 0
+      },
+      {
+        "variant": "stale",
+        "recovery_mode": "idr_gated",
+        "transitions": 2,
+        "drops": {
+          "source_overflow": 0,
+          "radio_overflow": 0,
+          "uart_overflow": 0,
+          "stale": 0,
+          "incomplete": 0,
+          "recovery_gate": 0
+        },
+        "invalid_forwarded": 0
+      },
+      {
+        "variant": "missing_parameter_sets",
+        "recovery_mode": "retain",
+        "transitions": 2,
+        "drops": {
+          "source_overflow": 0,
+          "radio_overflow": 0,
+          "uart_overflow": 0,
+          "stale": 0,
+          "incomplete": 0,
+          "recovery_gate": 0
+        },
+        "invalid_forwarded": 242
+      },
+      {
+        "variant": "missing_parameter_sets",
+        "recovery_mode": "drop_old",
+        "transitions": 2,
+        "drops": {
+          "source_overflow": 0,
+          "radio_overflow": 0,
+          "uart_overflow": 0,
+          "stale": 0,
+          "incomplete": 0,
+          "recovery_gate": 0
+        },
+        "invalid_forwarded": 242
+      },
+      {
+        "variant": "missing_parameter_sets",
+        "recovery_mode": "idr_gated",
+        "transitions": 2,
+        "drops": {
+          "source_overflow": 0,
+          "radio_overflow": 0,
+          "uart_overflow": 0,
+          "stale": 0,
+          "incomplete": 0,
+          "recovery_gate": 243
+        },
+        "invalid_forwarded": 0
+      }
+    ]
+  },
+  "error_preservation": [
+    {
+      "case": "unsupported_delivery_ratio",
+      "status": -3,
+      "input_and_outputs_unchanged": true
+    },
+    {
+      "case": "nonfinite_duration",
+      "status": -1,
+      "input_and_outputs_unchanged": true
+    },
+    {
+      "case": "action_outside_catalog",
+      "status": -1,
+      "input_and_outputs_unchanged": true
+    }
+  ],
+  "allocation_failure": {
+    "cases": [
+      {
+        "fail_on_allocation": 1,
+        "status": -2,
+        "leaked_allocations": 0,
+        "invalid_frees": 0
+      },
+      {
+        "fail_on_allocation": 2,
+        "status": -2,
+        "leaked_allocations": 0,
+        "invalid_frees": 0
+      },
+      {
+        "fail_on_allocation": 3,
+        "status": -2,
+        "leaked_allocations": 0,
+        "invalid_frees": 0
+      },
+      {
+        "fail_on_allocation": 4,
+        "status": -2,
+        "leaked_allocations": 0,
+        "invalid_frees": 0
+      },
+      {
+        "fail_on_allocation": 5,
+        "status": 0,
+        "leaked_allocations": 0,
+        "invalid_frees": 0
+      },
+      {
+        "fail_on_allocation": 6,
+        "status": 0,
+        "leaked_allocations": 0,
+        "invalid_frees": 0
+      },
+      {
+        "fail_on_allocation": 7,
+        "status": 0,
+        "leaked_allocations": 0,
+        "invalid_frees": 0
+      },
+      {
+        "fail_on_allocation": 8,
+        "status": 0,
+        "leaked_allocations": 0,
+        "invalid_frees": 0
+      },
+      {
+        "fail_on_allocation": 9,
+        "status": 0,
+        "leaked_allocations": 0,
+        "invalid_frees": 0
+      },
+      {
+        "fail_on_allocation": 10,
+        "status": 0,
+        "leaked_allocations": 0,
+        "invalid_frees": 0
+      },
+      {
+        "fail_on_allocation": 11,
+        "status": 0,
+        "leaked_allocations": 0,
+        "invalid_frees": 0
+      },
+      {
+        "fail_on_allocation": 12,
+        "status": 0,
+        "leaked_allocations": 0,
+        "invalid_frees": 0
+      },
+      {
+        "fail_on_allocation": 13,
+        "status": 0,
+        "leaked_allocations": 0,
+        "invalid_frees": 0
+      },
+      {
+        "fail_on_allocation": 14,
+        "status": 0,
+        "leaked_allocations": 0,
+        "invalid_frees": 0
+      },
+      {
+        "fail_on_allocation": 15,
+        "status": 0,
+        "leaked_allocations": 0,
+        "invalid_frees": 0
+      }
+    ],
+    "forced_failures": 4,
+    "successful_completions": 11
+  },
+  "tolerance": {
+    "relative": 2e-11,
+    "absolute": 2e-08
+  },
+  "sha256": {
+    "src/cmdp_calibrations.c": "8bccaa49793043b2d67f1dadfa65db47a48c77e4de7d3507046fd85be4755de4",
+    "src/cmdp_config.c": "455925974d64fa1a11132f35d449ac71a5eab1ba13d08a36119e2827679d2e07",
+    "src/cmdp_planner.c": "be2be58b160533920b0c1b7e99b846f19c91bf4feabe14c4ee928687e00e4189",
+    "src/cmdp_transition.c": "c17da986f19c8909d43ad190b5058e0557a8357c63473a3d593ba32d2b45b48d",
+    "tests/abi.c": "d8b0749316a211af70be9517c4854e45a8c7b9fbf95948250e8652704f12c900",
+    "include/cmdp.h": "176d928b04f8b89f8f234651d615c1cb83b3266c9f30fb46aefe94a671eb2f17",
+    "tests/compare_edges.py": "7720d322d8fd86e42a26359dc8bd04f3ea50a595abe014b415a906d7a11d2a23",
+    "reference/run_integration.py": "ff32ff55b9abf66c7d91db2d59e3cfe578c111101ce932c5925f8cb5068725c9",
+    "reference/reproducibility/src/dect_cmdp/reference_dynamics_fixed_extension.py": "e0799c2547dca6dc672ac7534441d4a62e4a59114722aa94245133ff047cd76b"
+  }
+}
