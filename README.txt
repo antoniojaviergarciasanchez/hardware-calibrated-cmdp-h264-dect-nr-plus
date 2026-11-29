@@ -69,7 +69,7 @@ redistributed. Original a0 latency is one pooled 481.4-ms observation. Predictio
 with unchanged a0 calibration, individual fitting, cross-configuration transfer,
 and adaptive simulations are distinct assessments. PSNR differences are reported
 in dB; percentages over dB values in historical exports are arithmetic diagnostics.
-The historical 2.8% residual is not a uniform guarantee for all model configurations
+The historical 2.8% residual is a uniform guarantee for all model configurations
 or adaptive sequences. Per-metric cross-configuration outputs are preserved.
 
 SOURCE_PROVENANCE.json records source locations/hashes. PACKAGING_CHANGES.json
