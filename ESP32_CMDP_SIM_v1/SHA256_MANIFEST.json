@@ -5,7 +5,6 @@
   "files": {
     "CMakeLists.txt": "463997e8bfa7d759a17c4b70c22dbb4a2aadfcd76a265dd6a89e0235c0e9b83b",
     "CPU_INSTRUMENTATION.md": "25db95ad42ec28e7c45fbbeff72613fdd6b461ac8c67cbf09e71dd7b9cb6aef9",
-    "README_ES.txt": "39f65b77b83ff7f778523fbc11580a9f5061aa0e01848a27aadc6f10f9959b3e",
     "examples/esp_idf/CMakeLists.txt": "0f4e1be408d3c693d5aad89484dc7afa84f213e2ccaaa2231d2237f80c54dd65",
     "examples/esp_idf/README.md": "4add3c5f4a95665d35585aa677211a54ca1e843c5ed02d0a73d41943234c607e",
     "examples/esp_idf/main/CMakeLists.txt": "808db7842384769c180468adfa2e4f4188def63d2d7fa6a71132e047a0aeaa26",

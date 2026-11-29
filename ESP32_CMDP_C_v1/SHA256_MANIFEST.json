@@ -4,7 +4,6 @@
   "scope": "C planner source and reproducible validation; no measured ESP32 results included",
   "files": {
     "CMakeLists.txt": "463997e8bfa7d759a17c4b70c22dbb4a2aadfcd76a265dd6a89e0235c0e9b83b",
-    "README_ES.txt": "f22d3cc2a468edb26a559c420303f5d04ca4544c6a3053c876452e24f8215899",
     "examples/esp_idf/CMakeLists.txt": "0f4e1be408d3c693d5aad89484dc7afa84f213e2ccaaa2231d2237f80c54dd65",
     "examples/esp_idf/README.md": "fc5d3c7adb6ae8d87b783fd44bb1f5db6008d623ba47c60ddbc8bf2e478c88f4",
     "examples/esp_idf/main/CMakeLists.txt": "808db7842384769c180468adfa2e4f4188def63d2d7fa6a71132e047a0aeaa26",

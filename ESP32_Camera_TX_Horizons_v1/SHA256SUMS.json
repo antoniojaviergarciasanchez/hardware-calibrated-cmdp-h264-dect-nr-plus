@@ -1,7 +1,4 @@
 {
-  "Informe_captura_ESP_Nordic_H_ES.txt": "fb06530863077cafbca89e5ce1fe69f896495ddda09bf0c3f45ca829636f04ed",
-  "README_ES.txt": "6aeebddd456e88f213874e66297cd421c01ba66050edd33721d6fdc1acface8b",
-  "Resultados_resumidos.csv": "0d76ee9f3432503505f34e18a32d0ee038a718ef47c65ba0451479d124903f1b",
   "build_report.py": "558ea28096cfbcff4d871cecccf5620819fd507d069af566a71fbe93fdd81a97",
   "firmware_source/esp32_p4_h264_spi/main/camera_h264_stream.c": "261fddfdd852bf3edff2bf19712f08a067a2f923c2820fc582a8ee76c4303179",
   "firmware_source/esp32_p4_h264_spi/main/camera_h264_stream.h": "d1c07ccf95544e6d072ba6e64632ae3effe7f3a8b12c79a8b531baa21779e799",
