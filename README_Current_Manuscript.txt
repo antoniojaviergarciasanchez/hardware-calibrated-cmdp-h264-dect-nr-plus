@@ -12,7 +12,7 @@ archival documentation; this index describes the current manuscript.
 06_nrf9151_reference_specifications: component specifications and arithmetic.
 Embedded_Resource_Comparison_v2: standard/DMA firmware analysis and reference power.
 ESP32_CMDP_C_v1: C planner source and equivalence evidence.
-ESP32_CMDP_SIM_v1: ESP32-P4 target compilation.
+ESP32_CMDP_v1: ESP32-P4 target compilation.
 ESP32_Camera_TX_Horizons_v1: separate image/packet transport and energy.
 
 29 November 2026 addition
